@@ -41,12 +41,12 @@
       ],
       "halfLength": 8.39,
       "halfWidth": 13.49,
-      "height": 43.863,
+      "height": 43.983,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.03,
+      "minLift": -1.81,
       "maxLift": -0.01
     },
     {
@@ -60,9 +60,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 14.99,
-      "height": 45.013,
+      "height": 45.073,
       "gradient": [
-        -0.0125,
+        -0.01749,
         0
       ],
       "minLift": 0.05,
@@ -79,9 +79,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 14.99,
-      "height": 44.959,
+      "height": 44.957,
       "gradient": [
-        -0.01699,
+        -0.01677,
         0
       ],
       "minLift": 0.05,
@@ -111,11 +111,19 @@
         "id": "way/563919503",
         "tags": {
           "bridge": "yes",
-          "bridge:ref": "29",
-          "highway": "pedestrian",
+          "electrified": "contact_line",
+          "frequency": "0",
+          "gauge": "1435",
           "layer": "1",
-          "lit": "yes",
-          "surface": "paving_stones",
+          "maxspeed": "50",
+          "oneway": "yes",
+          "railway": "tram",
+          "railway:atb": "no",
+          "railway:etcs": "no",
+          "railway:lzb": "no",
+          "railway:pzb": "no",
+          "voltage": "600",
+          "bridge:ref": "29",
           "bridge:structure": "humpback",
           "loc_ref": "29",
           "man_made": "bridge",
@@ -126,7 +134,7 @@
       "fis": {
         "id": 1021203,
         "naam": "Koningssluisbrug (Brug 29)",
-        "afstand": 8,
+        "afstand": 6,
         "beweegbaar": false,
         "doorvaarthoogteGesloten": 2.2
       },
@@ -135,10 +143,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": 2.2,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-koningssluis --plaats amsterdam --punt 121018,486660",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.42,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 28.8,
       "dekBreedte": 26,
       "brugLengte": 28.8,
@@ -153,14 +162,14 @@
       ],
       "spoorhoogteBron": "pdok",
       "oprithelling": 24,
-      "bolling": 2.5,
+      "bolling": 0.31,
       "doorstekend": [
         {
           "gmlId": "G0363.933e4089281645e5906debd69686c943",
           "klasse": "Road",
           "oppervlak": 69.2,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.03,
+          "bovenDekOnderkant": 0.81,
           "actie": "verlagen"
         },
         {
@@ -168,7 +177,7 @@
           "klasse": "Terrain",
           "oppervlak": 11.8,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.45,
+          "bovenDekOnderkant": 0.21,
           "actie": "verlagen"
         }
       ],
@@ -182,6 +191,6 @@
       "oprit +: geen ProRail PVS-element op het dekeinde, PDOK-profiel gebruikt",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

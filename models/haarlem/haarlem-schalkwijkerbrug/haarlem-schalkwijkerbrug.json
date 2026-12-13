@@ -45,12 +45,12 @@
       ],
       "halfLength": 4.12,
       "halfWidth": 19.43,
-      "height": 43.468,
+      "height": 43.441,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.94,
+      "minLift": -1.81,
       "maxLift": -0.01
     },
     {
@@ -64,9 +64,9 @@
       ],
       "halfLength": 8.23,
       "halfWidth": 20.93,
-      "height": 44.618,
+      "height": 44.605,
       "gradient": [
-        -0.01822,
+        -0.01657,
         0
       ],
       "minLift": 0.05,
@@ -83,9 +83,9 @@
       ],
       "halfLength": 8.23,
       "halfWidth": 20.93,
-      "height": 44.492,
+      "height": 44.501,
       "gradient": [
-        -0.03347,
+        -0.03453,
         0
       ],
       "minLift": 0.05,
@@ -131,17 +131,20 @@
       "osm": {
         "id": "way/490972201",
         "tags": {
+          "bicycle": "no",
           "bridge": "yes",
-          "foot": "yes",
-          "highway": "cycleway",
+          "foot": "no",
+          "highway": "busway",
           "layer": "1",
           "lit": "yes",
+          "maxspeed": "50",
+          "name": "Schalkwijkerbrug",
           "oneway": "yes",
-          "traffic_sign": "NL:G11",
+          "psv": "yes",
+          "surface": "asphalt",
           "bridge:name": "Schalkwijkerbrug",
           "bridge:structure": "humpback",
           "man_made": "bridge",
-          "name": "Schalkwijkerbrug",
           "website:map": "https://gemeentebestuur-haarlem.notubiz.nl/document/12290084/1/20210358360+2_+Bijlage+%21_+Definitief+Ontwerp",
           "wikidata": "Q98382138",
           "wikimedia_commons": "Category:Schalkwijkerbrug (Haarlem)",
@@ -154,10 +157,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map haarlem-schalkwijkerbrug --plaats haarlem --punt 104246,487906",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.273,
       "dekdikte": 1,
+      "dekprofiel": "AHN6 puntenwolk",
       "dekLengte": 16.5,
       "dekBreedte": 37.9,
       "brugLengte": 16.5,
@@ -171,14 +175,14 @@
         9.9
       ],
       "oprithelling": 16.5,
-      "bolling": 1.98,
+      "bolling": 0.03,
       "doorstekend": [
         {
           "gmlId": "G0392.ca1b24574324482b81c287441f4db17f",
           "klasse": "Separation",
           "oppervlak": 8.7,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.94,
+          "bovenDekOnderkant": 0.81,
           "actie": "verlagen"
         }
       ],
@@ -191,6 +195,6 @@
       "as gedraaid naar de kortste wateroverspanning (dek breder dan lang)",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

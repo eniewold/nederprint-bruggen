@@ -30,25 +30,6 @@
   "terrainCorrections": [
     {
       "centre": [
-        114674.16,
-        485990.07
-      ],
-      "axis": [
-        0.305866,
-        -0.952075
-      ],
-      "halfLength": 14.29,
-      "halfWidth": 1.75,
-      "height": 41.419,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": -1.6,
-      "maxLift": -0.01
-    },
-    {
-      "centre": [
         114664.29,
         486020.81
       ],
@@ -58,9 +39,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 1.88,
-      "height": 42.569,
+      "height": 42.746,
       "gradient": [
-        -0.0125,
+        -0.02726,
         0
       ],
       "minLift": 0.05,
@@ -77,9 +58,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 1.88,
-      "height": 42.504,
+      "height": 42.249,
       "gradient": [
-        -0.01789,
+        0.00339,
         0
       ],
       "minLift": 0.05,
@@ -98,7 +79,7 @@
         }
       ],
       "osm": {
-        "id": "way/1157300918",
+        "id": "way/1157300919",
         "tags": {
           "bridge": "yes",
           "highway": "footway",
@@ -115,10 +96,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-8a6c54f8 --plaats amsterdam --punt 114674,485990",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.654,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 40.6,
       "dekBreedte": 2.5,
       "brugLengte": 40.6,
@@ -132,25 +114,8 @@
         20
       ],
       "oprithelling": 24,
-      "bolling": 2.5,
-      "doorstekend": [
-        {
-          "gmlId": "G0363.f43c15b4e9004595b27b4e30efccd692",
-          "klasse": "Forest",
-          "oppervlak": 104.3,
-          "onderDek": 0.01,
-          "bovenDekOnderkant": 0.6,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G0363.e2d34a38cbb045f3b968d579f15cd814",
-          "klasse": "Forest",
-          "oppervlak": 121.9,
-          "onderDek": 0.06,
-          "bovenDekOnderkant": 0.44,
-          "actie": "verlagen"
-        }
-      ],
+      "bolling": 1.03,
+      "doorstekend": [],
       "opritHoogtes": [
         42.419,
         42.29
@@ -158,9 +123,8 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

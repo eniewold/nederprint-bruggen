@@ -13,7 +13,7 @@
     0.919778
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 41.854,
+  "groundHeight": 41.85,
   "groundSamplePoints": [
     [
       -17.54,
@@ -39,12 +39,12 @@
       ],
       "halfLength": 3.99,
       "halfWidth": 7.12,
-      "height": 41.489,
+      "height": 41.567,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.63,
+      "minLift": -1.25,
       "maxLift": -0.01
     },
     {
@@ -58,9 +58,9 @@
       ],
       "halfLength": 7.97,
       "halfWidth": 8.62,
-      "height": 42.639,
+      "height": 42.678,
       "gradient": [
-        -0.01881,
+        -0.02373,
         0
       ],
       "minLift": 0.05,
@@ -77,9 +77,9 @@
       ],
       "halfLength": 7.97,
       "halfWidth": 8.62,
-      "height": 42.321,
+      "height": 42.356,
       "gradient": [
-        -0.05863,
+        -0.06345,
         0
       ],
       "minLift": 0.05,
@@ -100,17 +100,17 @@
       "osm": {
         "id": "way/958776822",
         "tags": {
-          "bicycle": "use_sidepath",
           "bridge": "yes",
-          "bridge:name": "Julianabrug",
-          "foot": "use_sidepath",
-          "highway": "unclassified",
+          "foot": "yes",
+          "highway": "cycleway",
           "layer": "1",
-          "maxaxleload": "10",
-          "maxspeed": "50",
-          "mofa": "use_sidepath",
+          "mofa": "designated",
+          "moped": "designated",
           "name": "Julianabrug",
+          "oneway": "no",
+          "sidewalk": "right",
           "surface": "asphalt",
+          "traffic_sign": "NL:G12a",
           "bridge:structure": "humpback",
           "man_made": "bridge",
           "wikidata": "Q107360842"
@@ -122,10 +122,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,420000,100000,440000 --run nl-4_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-julianabrug-2 --plaats rotterdam --punt 95273,438046",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.378,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 15.9,
       "dekBreedte": 13.2,
       "brugLengte": 15.9,
@@ -139,14 +140,14 @@
         9.6
       ],
       "oprithelling": 15.9,
-      "bolling": 1.91,
+      "bolling": 0.41,
       "doorstekend": [
         {
           "gmlId": "G0599.16fd016aadeefcac9e050210a7e24119",
           "klasse": "Terrain",
           "oppervlak": 60.2,
           "onderDek": 0.08,
-          "bovenDekOnderkant": 0.63,
+          "bovenDekOnderkant": 0.25,
           "actie": "verlagen"
         },
         {
@@ -154,19 +155,19 @@
           "klasse": "Terrain",
           "oppervlak": 55.1,
           "onderDek": 0.03,
-          "bovenDekOnderkant": 0.57,
+          "bovenDekOnderkant": 0.19,
           "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
         42.489,
-        41.854
+        41.85
       ]
     },
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

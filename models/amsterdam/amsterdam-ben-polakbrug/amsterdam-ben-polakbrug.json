@@ -39,9 +39,9 @@
       ],
       "halfLength": 5.03,
       "halfWidth": 10.47,
-      "height": 45.291,
+      "height": 45.376,
       "gradient": [
-        -0.0298,
+        -0.04658,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +58,9 @@
       ],
       "halfLength": 5.03,
       "halfWidth": 10.47,
-      "height": 45.21,
+      "height": 45.294,
       "gradient": [
-        -0.04597,
+        -0.06266,
         0
       ],
       "minLift": 0.05,
@@ -82,21 +82,19 @@
         "id": "way/766653297",
         "tags": {
           "bridge": "yes",
-          "electrified": "contact_line",
-          "frequency": "0",
-          "gauge": "1435",
+          "embedded_rails": "tram",
+          "highway": "tertiary",
+          "lane_markings": "yes",
+          "lanes": "2",
           "layer": "1",
-          "maxspeed": "50",
-          "oneway": "yes",
-          "railway": "tram",
-          "railway:atb": "no",
-          "railway:etcs": "no",
-          "railway:lzb": "no",
-          "railway:pzb": "no",
-          "voltage": "600",
+          "lit": "yes",
+          "maxspeed": "30",
+          "maxweight:signed": "no",
+          "name": "Ben Polakbrug",
+          "sidewalk": "both",
+          "surface": "asphalt",
           "bridge:structure": "humpback",
           "man_made": "bridge",
-          "name": "Ben Polakbrug",
           "wikidata": "Q29058579",
           "wikimedia_commons": "Category:Brug 258, BenPolakbrug"
         }
@@ -104,7 +102,7 @@
       "fis": {
         "id": 3375858,
         "naam": "Ben Polakbrug (Brug 258)",
-        "afstand": 6,
+        "afstand": 8,
         "beweegbaar": false,
         "doorvaarthoogteGesloten": 2.4
       },
@@ -113,10 +111,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": 2.4,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-ben-polakbrug --plaats amsterdam --punt 122558,486375",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.469,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 10.1,
       "dekBreedte": 16.9,
       "brugLengte": 10.1,
@@ -131,7 +130,7 @@
       ],
       "spoorhoogteBron": "pdok",
       "oprithelling": 10.1,
-      "bolling": 1.21,
+      "bolling": 0.04,
       "doorstekend": [],
       "opritHoogtes": [
         45.141,
@@ -143,6 +142,6 @@
       "oprit +: geen ProRail PVS-element op het dekeinde, PDOK-profiel gebruikt",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

@@ -30,25 +30,6 @@
   "terrainCorrections": [
     {
       "centre": [
-        172358.8,
-        545431.65
-      ],
-      "axis": [
-        -0.997794,
-        0.066393
-      ],
-      "halfLength": 7.22,
-      "halfWidth": 5.02,
-      "height": 42.532,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": -1.43,
-      "maxLift": -0.01
-    },
-    {
-      "centre": [
         172383.97,
         545429.98
       ],
@@ -58,9 +39,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 6.52,
-      "height": 43.682,
+      "height": 44.46,
       "gradient": [
-        -0.0125,
+        -0.07729,
         0
       ],
       "minLift": 0.05,
@@ -77,9 +58,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 6.52,
-      "height": 43.394,
+      "height": 43.933,
       "gradient": [
-        -0.03652,
+        -0.08143,
         0
       ],
       "minLift": 0.05,
@@ -112,7 +93,7 @@
       "fis": {
         "id": 34151353,
         "naam": "Brug bolwerk Noord",
-        "afstand": 1,
+        "afstand": 3,
         "beweegbaar": false,
         "doorvaarthoogteGesloten": 3.53
       },
@@ -121,10 +102,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": 3.53,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,540000,180000,560000 --run nl-8_12 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map sloten-brug-bolwerk-noord --plaats sloten --punt 172359,545432",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 1.855,
       "dekdikte": 1,
+      "dekprofiel": "AHN4 DSM 0,5 m",
       "dekLengte": 26.4,
       "dekBreedte": 9,
       "brugLengte": 26.4,
@@ -138,26 +120,16 @@
         15.9
       ],
       "oprithelling": 24,
-      "bolling": 2.5,
-      "doorstekend": [
-        {
-          "gmlId": "G1940.6e11cd97c3bb4e9eaf47c5f5c0c82940",
-          "klasse": "Forest",
-          "oppervlak": 107,
-          "onderDek": 0.4,
-          "bovenDekOnderkant": 0.43,
-          "actie": "verlagen"
-        }
-      ],
+      "bolling": 0.97,
+      "doorstekend": [],
       "opritHoogtes": [
         43.532,
         42.956
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

@@ -13,7 +13,7 @@
     0.772955
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 43.337,
+  "groundHeight": 43.332,
   "groundSamplePoints": [
     [
       -16.31,
@@ -32,6 +32,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        90362.93,
+        462942.72
+      ],
+      "axis": [
+        0.63446,
+        0.772955
+      ],
+      "halfLength": 3.71,
+      "halfWidth": 3.08,
+      "height": 42.267,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.52,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
         90353.52,
         462931.25
       ],
@@ -41,9 +60,9 @@
       ],
       "halfLength": 7.42,
       "halfWidth": 3.87,
-      "height": 43.897,
+      "height": 43.449,
       "gradient": [
-        -0.07543,
+        -0.01585,
         0
       ],
       "minLift": 0.05,
@@ -60,9 +79,9 @@
       ],
       "halfLength": 7.42,
       "halfWidth": 3.87,
-      "height": 44.306,
+      "height": 44.108,
       "gradient": [
-        -0.02023,
+        0.0065,
         0
       ],
       "minLift": 0.05,
@@ -105,10 +124,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 90100,459364,95921,466645 --run leiden-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leiden-brug-4481876c --plaats leiden --punt 90363,462943",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": -0.589,
       "dekdikte": 1,
+      "dekprofiel": "AHN4 DSM 0,5 m",
       "dekLengte": 14.8,
       "dekBreedte": 5.2,
       "brugLengte": 14.8,
@@ -122,16 +142,26 @@
         17.8
       ],
       "oprithelling": 14.8,
-      "bolling": 1.78,
-      "doorstekend": [],
+      "bolling": 0,
+      "doorstekend": [
+        {
+          "gmlId": "W0616.5da1c70f966d4ff095179a6fc7c518e3",
+          "klasse": "Terrain",
+          "oppervlak": 58.6,
+          "onderDek": 0.13,
+          "bovenDekOnderkant": 0.52,
+          "actie": "verlagen"
+        }
+      ],
       "opritHoogtes": [
-        43.337,
+        43.332,
         44.156
       ]
     },
     "waarschuwingen": [
-      "oprit + pas op 17.8 m gemeten"
+      "oprit + pas op 17.8 m gemeten",
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

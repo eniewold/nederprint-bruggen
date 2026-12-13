@@ -48,25 +48,6 @@
   "terrainCorrections": [
     {
       "centre": [
-        140483.63,
-        485005.77
-      ],
-      "axis": [
-        -0.999916,
-        -0.012966
-      ],
-      "halfLength": 62.84,
-      "halfWidth": 8.01,
-      "height": 42.578,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": -2.01,
-      "maxLift": -0.01
-    },
-    {
-      "centre": [
         140564.46,
         485006.82
       ],
@@ -76,9 +57,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 9.51,
-      "height": 43.728,
+      "height": 43.614,
       "gradient": [
-        -0.0125,
+        -0.00297,
         0
       ],
       "minLift": 0.05,
@@ -95,9 +76,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 9.51,
-      "height": 43.701,
+      "height": 44.14,
       "gradient": [
-        -0.01478,
+        -0.05138,
         0
       ],
       "minLift": 0.05,
@@ -191,8 +172,14 @@
       "osm": {
         "id": "way/603893041",
         "tags": {
-          "bridge:structure": "humpback",
+          "bridge": "yes",
+          "emergency": "yes",
+          "highway": "busway",
+          "lanes": "2",
           "layer": "1",
+          "maxspeed": "50",
+          "zone:traffic": "NL:urban",
+          "bridge:structure": "humpback",
           "man_made": "bridge"
         }
       },
@@ -202,10 +189,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-26bcb1b4 --plaats almere --punt 140484,485006",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.071,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 137.7,
       "dekBreedte": 15,
       "brugLengte": 137.7,
@@ -216,58 +204,16 @@
         20
       ],
       "oprithelling": 24,
-      "bolling": 2.5,
-      "doorstekend": [
-        {
-          "gmlId": "G0034.8abeacd54c5b7500047c4e35b49e0afa",
-          "klasse": "Terrain",
-          "oppervlak": 1050.6,
-          "onderDek": 0.16,
-          "bovenDekOnderkant": 1.01,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G0034.05d2016e29fd46f589663ca1cc957d74",
-          "klasse": "Terrain",
-          "oppervlak": 129.7,
-          "onderDek": 0.32,
-          "bovenDekOnderkant": 0.61,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "P0024.cec0f27f2de34ec3bfe74df678531298",
-          "klasse": "Terrain",
-          "oppervlak": 226.4,
-          "onderDek": 0.04,
-          "bovenDekOnderkant": 0.44,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G0034.8abeacd54c5b7500047c4e35b49e2598",
-          "klasse": "Forest",
-          "oppervlak": 757,
-          "onderDek": 0.28,
-          "bovenDekOnderkant": 0.32,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "P0024.8c6b78d185614736a4233597d9676239",
-          "klasse": "Terrain",
-          "oppervlak": 2478.6,
-          "onderDek": 0,
-          "bovenDekOnderkant": 0.08,
-          "actie": "verlagen"
-        }
-      ],
+      "bolling": 1.24,
+      "doorstekend": [],
       "opritHoogtes": [
         43.578,
         43.524
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m",
-      "5 PDOK-vorm(en) door het dek: 0 verborgen, 5 verlaagd"
+      "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

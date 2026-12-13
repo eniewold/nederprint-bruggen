@@ -39,12 +39,12 @@
       ],
       "halfLength": 2.76,
       "halfWidth": 6.43,
-      "height": 41.314,
+      "height": 41.103,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.4,
+      "minLift": -1.59,
       "maxLift": -0.01
     },
     {
@@ -58,9 +58,9 @@
       ],
       "halfLength": 5.53,
       "halfWidth": 7.93,
-      "height": 42.446,
+      "height": 42.341,
       "gradient": [
-        -0.03028,
+        -0.01123,
         0
       ],
       "minLift": 0.05,
@@ -77,9 +77,9 @@
       ],
       "halfLength": 5.53,
       "halfWidth": 7.93,
-      "height": 42.464,
+      "height": 42.364,
       "gradient": [
-        -0.02713,
+        -0.00917,
         0
       ],
       "minLift": 0.05,
@@ -109,9 +109,10 @@
           "oneway": "yes",
           "source:maxspeed": "NL:zone30",
           "surface": "asphalt",
-          "bridge:name": "Spoorsingelbrug",
           "bridge:structure": "humpback",
           "man_made": "bridge",
+          "ref": "D241",
+          "start_date": "2017",
           "wikidata": "Q105956011",
           "wikimedia_commons": "Category:Spoorsingelbrug (Rotterdam)"
         }
@@ -122,10 +123,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,420000,100000,440000 --run nl-4_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-spoorsingelbrug --plaats rotterdam --punt 91818,437941",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.089,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 11.1,
       "dekBreedte": 11.9,
       "brugLengte": 11.1,
@@ -140,14 +142,14 @@
       ],
       "spoorhoogteBron": "pdok",
       "oprithelling": 11.1,
-      "bolling": 1.33,
+      "bolling": 0.01,
       "doorstekend": [
         {
           "gmlId": "G0599.603e541772364096ae4df189dc353192",
           "klasse": "Terrain",
           "oppervlak": 9,
           "onderDek": 0.4,
-          "bovenDekOnderkant": 0.4,
+          "bovenDekOnderkant": 0.59,
           "actie": "verlagen"
         },
         {
@@ -155,7 +157,7 @@
           "klasse": "Terrain",
           "oppervlak": 18,
           "onderDek": 0.23,
-          "bovenDekOnderkant": 0.19,
+          "bovenDekOnderkant": 0.41,
           "actie": "verlagen"
         }
       ],
@@ -171,6 +173,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

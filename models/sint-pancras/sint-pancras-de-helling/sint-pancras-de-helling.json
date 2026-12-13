@@ -32,25 +32,6 @@
   "terrainCorrections": [
     {
       "centre": [
-        113894.52,
-        519691.64
-      ],
-      "axis": [
-        0.958077,
-        -0.286511
-      ],
-      "halfLength": 5.58,
-      "halfWidth": 5.03,
-      "height": 41.395,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": -1.62,
-      "maxLift": -0.01
-    },
-    {
-      "centre": [
         113873.14,
         519698.03
       ],
@@ -60,9 +41,9 @@
       ],
       "halfLength": 11.16,
       "halfWidth": 6.53,
-      "height": 42.505,
+      "height": 42.692,
       "gradient": [
-        -0.01698,
+        -0.03373,
         0
       ],
       "minLift": 0.05,
@@ -79,9 +60,9 @@
       ],
       "halfLength": 11.16,
       "halfWidth": 6.53,
-      "height": 42.545,
+      "height": 42.723,
       "gradient": [
-        -0.01345,
+        -0.02939,
         0
       ],
       "minLift": 0.05,
@@ -133,10 +114,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,500000,120000,520000 --run nl-5_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map sint-pancras-de-helling --plaats sint-pancras --punt 113895,519692",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.674,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 22.3,
       "dekBreedte": 9.1,
       "brugLengte": 22.3,
@@ -150,34 +132,16 @@
         13.4
       ],
       "oprithelling": 22.3,
-      "bolling": 2.5,
-      "doorstekend": [
-        {
-          "gmlId": "G0416.9235b274fed5444b87abbedc5e53ecdd",
-          "klasse": "Forest",
-          "oppervlak": 6441.4,
-          "onderDek": 0.02,
-          "bovenDekOnderkant": 0.62,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G1980.8c0f5cab1d9144f5b22dc386a313c112",
-          "klasse": "Forest",
-          "oppervlak": 730.7,
-          "onderDek": 0.02,
-          "bovenDekOnderkant": 0.32,
-          "actie": "verlagen"
-        }
-      ],
+      "bolling": 0.41,
+      "doorstekend": [],
       "opritHoogtes": [
         42.316,
         42.395
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        132351.98,
+        455198.63
+      ],
+      "axis": [
+        -0.994275,
+        0.106855
+      ],
+      "halfLength": 2.78,
+      "halfWidth": 1.75,
+      "height": 43.115,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.2,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
         132363.05,
         455197.44
       ],
@@ -39,9 +58,9 @@
       ],
       "halfLength": 5.56,
       "halfWidth": 1.87,
-      "height": 44.586,
+      "height": 44.412,
       "gradient": [
-        -0.03196,
+        -0.00062,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +77,9 @@
       ],
       "halfLength": 5.56,
       "halfWidth": 1.87,
-      "height": 44.614,
+      "height": 44.447,
       "gradient": [
-        -0.02696,
+        0.00304,
         0
       ],
       "minLift": 0.05,
@@ -95,10 +114,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-1f11cd08 --plaats utrecht --punt 132352,455199",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": -0.049,
       "dekdikte": 1,
+      "dekprofiel": "AHN6 puntenwolk",
       "dekLengte": 11.1,
       "dekBreedte": 2.5,
       "brugLengte": 11.1,
@@ -112,16 +132,26 @@
         6.7
       ],
       "oprithelling": 11.1,
-      "bolling": 1.34,
-      "doorstekend": [],
+      "bolling": 0.02,
+      "doorstekend": [
+        {
+          "gmlId": "W0636.74373eacace640bfa238edd755d6977d",
+          "klasse": "Terrain",
+          "oppervlak": 219.8,
+          "onderDek": 0,
+          "bovenDekOnderkant": 0.2,
+          "actie": "verlagen"
+        }
+      ],
       "opritHoogtes": [
         44.408,
         44.464
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

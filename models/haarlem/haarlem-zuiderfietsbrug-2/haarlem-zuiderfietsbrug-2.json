@@ -41,9 +41,9 @@
       ],
       "halfLength": 4.17,
       "halfWidth": 15.62,
-      "height": 44.163,
+      "height": 44.075,
       "gradient": [
-        -0.03595,
+        -0.01482,
         0
       ],
       "minLift": 0.05,
@@ -60,9 +60,9 @@
       ],
       "halfLength": 4.17,
       "halfWidth": 15.62,
-      "height": 44.072,
+      "height": 43.918,
       "gradient": [
-        -0.05797,
+        -0.02114,
         0
       ],
       "minLift": 0.05,
@@ -102,10 +102,10 @@
           "oneway": "yes",
           "psv": "yes",
           "surface": "asphalt",
+          "bridge:structure": "beam",
           "man_made": "bridge",
           "wikidata": "Q98546124",
-          "wikimedia_commons": "Category:Zuiderbrug (Haarlem)",
-          "bridge:structure": "humpback"
+          "wikimedia_commons": "Category:Zuiderbrug (Haarlem)"
         }
       },
       "fis": null,
@@ -113,11 +113,14 @@
     },
     "type": "bolbrug",
     "doorvaarthoogte": null,
-    "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opties": {
+      "type": "bolbrug"
+    },
+    "opdracht": "node scripts/bridges/genereer.mjs --map haarlem-zuiderfietsbrug-2 --plaats haarlem --punt 104286,487873 --type bolbrug",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.124,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 8.3,
       "dekBreedte": 27.2,
       "brugLengte": 8.3,
@@ -131,7 +134,7 @@
         5
       ],
       "oprithelling": 8.3,
-      "bolling": 1,
+      "bolling": 0,
       "doorstekend": [],
       "opritHoogtes": [
         44.013,
@@ -141,6 +144,6 @@
     "waarschuwingen": [
       "as gedraaid naar de kortste wateroverspanning (dek breder dan lang)"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

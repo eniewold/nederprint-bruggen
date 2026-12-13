@@ -45,12 +45,12 @@
       ],
       "halfLength": 15.37,
       "halfWidth": 11.11,
-      "height": 42.948,
+      "height": 44.338,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.96,
+      "minLift": -1.74,
       "maxLift": -0.01
     },
     {
@@ -64,9 +64,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 12.61,
-      "height": 43.726,
+      "height": 44.422,
       "gradient": [
-        -0.04347,
+        -0.1014,
         0
       ],
       "minLift": 0.05,
@@ -83,9 +83,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 12.61,
-      "height": 44.098,
+      "height": 44.594,
       "gradient": [
-        -0.0125,
+        -0.0538,
         0
       ],
       "minLift": 0.05,
@@ -152,7 +152,7 @@
       "fis": {
         "id": 42434729,
         "naam": "Anton Jolingbrug (Brug 20)",
-        "afstand": 18,
+        "afstand": 12,
         "beweegbaar": false,
         "doorvaarthoogteGesloten": 2.2
       },
@@ -161,10 +161,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": 2.2,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-anton-jolingbrug --plaats amsterdam --punt 120994,487558",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 1.69,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 42.7,
       "dekBreedte": 21.2,
       "brugLengte": 42.7,
@@ -178,22 +179,14 @@
         20
       ],
       "oprithelling": 24,
-      "bolling": 2.5,
+      "bolling": 0.19,
       "doorstekend": [
         {
           "gmlId": "G0363.51a82882651b4cd38af8d2939fc38fc1",
           "klasse": "Separation",
           "oppervlak": 2.4,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.96,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G0363.469fa2da35c84140aa892948037845dc",
-          "klasse": "Road",
-          "oppervlak": 437.8,
-          "onderDek": 0,
-          "bovenDekOnderkant": 1.93,
+          "bovenDekOnderkant": 0.74,
           "actie": "verlagen"
         },
         {
@@ -201,7 +194,15 @@
           "klasse": "Road",
           "oppervlak": 5.1,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.93,
+          "bovenDekOnderkant": 0.69,
+          "actie": "verlagen"
+        },
+        {
+          "gmlId": "G0363.469fa2da35c84140aa892948037845dc",
+          "klasse": "Road",
+          "oppervlak": 437.8,
+          "onderDek": 0,
+          "bovenDekOnderkant": 0.65,
           "actie": "verlagen"
         },
         {
@@ -209,7 +210,7 @@
           "klasse": "Road",
           "oppervlak": 12.6,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.7,
+          "bovenDekOnderkant": 0.26,
           "actie": "verlagen"
         }
       ],
@@ -221,6 +222,6 @@
     "waarschuwingen": [
       "4 PDOK-vorm(en) door het dek: 0 verborgen, 4 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

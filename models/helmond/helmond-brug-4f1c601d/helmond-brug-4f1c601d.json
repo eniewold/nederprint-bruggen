@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        170824.31,
+        385617.14
+      ],
+      "axis": [
+        0.934076,
+        0.357073
+      ],
+      "halfLength": 2.81,
+      "halfWidth": 2.13,
+      "height": 59.795,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.2,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
         170813.83,
         385613.13
       ],
@@ -39,9 +58,9 @@
       ],
       "halfLength": 5.61,
       "halfWidth": 2.45,
-      "height": 61.427,
+      "height": 61.014,
       "gradient": [
-        -0.08802,
+        -0.01445,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +77,9 @@
       ],
       "halfLength": 5.61,
       "halfWidth": 2.45,
-      "height": 61.771,
+      "height": 61.369,
       "gradient": [
-        -0.02673,
+        0.04488,
         0
       ],
       "minLift": 0.05,
@@ -98,8 +117,9 @@
     "opties": {},
     "opdracht": "node scripts/bridges/genereer.mjs --map helmond-brug-4f1c601d --plaats helmond --punt 170824,385617",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": -0.526,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 11.2,
       "dekBreedte": 3.3,
       "brugLengte": 11.2,
@@ -113,16 +133,26 @@
         6.7
       ],
       "oprithelling": 11.2,
-      "bolling": 1.35,
-      "doorstekend": [],
+      "bolling": 0.33,
+      "doorstekend": [
+        {
+          "gmlId": "G0794.496df7faa07849da920f1f3a40b882ff",
+          "klasse": "Terrain",
+          "oppervlak": 121.6,
+          "onderDek": 0.01,
+          "bovenDekOnderkant": 0.2,
+          "actie": "verlagen"
+        }
+      ],
       "opritHoogtes": [
         60.933,
         61.621
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

@@ -30,25 +30,6 @@
   "terrainCorrections": [
     {
       "centre": [
-        188520.3,
-        429102.25
-      ],
-      "axis": [
-        -0.926955,
-        -0.375173
-      ],
-      "halfLength": 22.49,
-      "halfWidth": 1.74,
-      "height": 53.031,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": -1.36,
-      "maxLift": -0.01
-    },
-    {
-      "centre": [
         188557.83,
         429117.44
       ],
@@ -58,9 +39,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 1.86,
-      "height": 54.181,
+      "height": 54.588,
       "gradient": [
-        -0.0125,
+        -0.04642,
         0
       ],
       "minLift": 0.05,
@@ -77,9 +58,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 1.86,
-      "height": 54.058,
+      "height": 54.554,
       "gradient": [
-        -0.0227,
+        -0.06404,
         0
       ],
       "minLift": 0.05,
@@ -119,10 +100,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,420000,200000,440000 --run nl-9_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map nijmegen-ooypoort --plaats nijmegen --punt 188520,429102",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 1.114,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 57,
       "dekBreedte": 2.5,
       "brugLengte": 57,
@@ -136,17 +118,8 @@
         20
       ],
       "oprithelling": 24,
-      "bolling": 2.5,
-      "doorstekend": [
-        {
-          "gmlId": "G0268.586eb207cd18410da12df41b59ef65a6",
-          "klasse": "Forest",
-          "oppervlak": 3679.5,
-          "onderDek": 0,
-          "bovenDekOnderkant": 0.36,
-          "actie": "verlagen"
-        }
-      ],
+      "bolling": 7.48,
+      "doorstekend": [],
       "opritHoogtes": [
         54.031,
         53.786
@@ -154,9 +127,8 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

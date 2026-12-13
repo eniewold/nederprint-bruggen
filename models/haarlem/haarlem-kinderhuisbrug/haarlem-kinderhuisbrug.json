@@ -39,9 +39,9 @@
       ],
       "halfLength": 3,
       "halfWidth": 9.53,
-      "height": 44.663,
+      "height": 44.552,
       "gradient": [
-        -0.05128,
+        -0.01453,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +58,9 @@
       ],
       "halfLength": 3,
       "halfWidth": 9.53,
-      "height": 44.667,
+      "height": 44.582,
       "gradient": [
-        -0.05,
+        -0.02175,
         0
       ],
       "minLift": 0.05,
@@ -81,23 +81,13 @@
       "osm": {
         "id": "way/492207813",
         "tags": {
-          "bicycle": "use_sidepath",
           "bridge": "low_water_crossing",
-          "highway": "secondary",
-          "lanes": "2",
-          "layer": "1",
-          "lit": "yes",
-          "maxspeed": "50",
-          "maxweight:signed": "no",
-          "moped": "yes",
-          "name": "Kinderhuisbrug",
-          "operator": "Gemeente Haarlem",
-          "surface": "asphalt",
-          "zone:traffic": "NL:urban",
           "bridge:ref": "BR-018",
           "bridge:structure": "humpback",
           "description": "Infobron bridge:ref : https://kaart.haarlem.nl/app/map/18",
+          "layer": "1",
           "man_made": "bridge",
+          "name": "Kinderhuisbrug",
           "seamark:bridge:clearance_height": "1.35",
           "start_date": "1933"
         }
@@ -108,10 +98,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map haarlem-kinderhuisbrug --plaats haarlem --punt 103524,488891",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 0.079,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 5.3,
       "dekBreedte": 15.1,
       "brugLengte": 5.3,
@@ -125,7 +116,7 @@
         4
       ],
       "oprithelling": 6,
-      "bolling": 0.64,
+      "bolling": 0.01,
       "doorstekend": [],
       "opritHoogtes": [
         44.509,
@@ -136,6 +127,6 @@
       "as gedraaid naar de kortste wateroverspanning (dek breder dan lang)",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

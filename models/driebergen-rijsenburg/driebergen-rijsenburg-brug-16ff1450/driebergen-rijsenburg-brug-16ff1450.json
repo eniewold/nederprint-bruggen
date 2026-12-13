@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        148085.46,
+        453894.66
+      ],
+      "axis": [
+        -0.738746,
+        0.673984
+      ],
+      "halfLength": 2.05,
+      "halfWidth": 1.25,
+      "height": 47.015,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.14,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
         148091.53,
         453889.12
       ],
@@ -39,9 +58,9 @@
       ],
       "halfLength": 4.11,
       "halfWidth": 1.12,
-      "height": 48.808,
+      "height": 48.487,
       "gradient": [
-        -0.03652,
+        0.04174,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +77,9 @@
       ],
       "halfLength": 4.11,
       "halfWidth": 1.12,
-      "height": 48.595,
+      "height": 48.205,
       "gradient": [
-        -0.0884,
+        0.00653,
         0
       ],
       "minLift": 0.05,
@@ -99,8 +118,9 @@
     "opties": {},
     "opdracht": "node scripts/bridges/genereer.mjs --map driebergen-rijsenburg-brug-16ff1450 --plaats driebergen-rijsenburg --punt 148085,453895",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": -0.343,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 8.2,
       "dekBreedte": 1.5,
       "brugLengte": 8.2,
@@ -114,16 +134,26 @@
         4.9
       ],
       "oprithelling": 8.2,
-      "bolling": 0.99,
-      "doorstekend": [],
+      "bolling": 0.28,
+      "doorstekend": [
+        {
+          "gmlId": "W0636.06d9e43ca01d40ffbaca46ff3bcc66be",
+          "klasse": "Terrain",
+          "oppervlak": 926.9,
+          "onderDek": 0,
+          "bovenDekOnderkant": 0.14,
+          "actie": "verlagen"
+        }
+      ],
       "opritHoogtes": [
         48.658,
         48.232
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

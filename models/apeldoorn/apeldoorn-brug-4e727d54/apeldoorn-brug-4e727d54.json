@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        197656.54,
+        470052.66
+      ],
+      "axis": [
+        0.887179,
+        0.461426
+      ],
+      "halfLength": 3.52,
+      "halfWidth": 2.16,
+      "height": 49.693,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.11,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
         197644.05,
         470046.16
       ],
@@ -39,9 +58,9 @@
       ],
       "halfLength": 7.04,
       "halfWidth": 2.49,
-      "height": 51.229,
+      "height": 51.036,
       "gradient": [
-        -0.0213,
+        0.0061,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +77,9 @@
       ],
       "halfLength": 7.04,
       "halfWidth": 2.49,
-      "height": 51.133,
+      "height": 50.936,
       "gradient": [
-        -0.03499,
+        -0.00702,
         0
       ],
       "minLift": 0.05,
@@ -103,10 +122,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,460000,200000,480000 --run nl-9_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map apeldoorn-brug-4e727d54 --plaats apeldoorn --punt 197657,470053",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": -0.086,
       "dekdikte": 1,
+      "dekprofiel": "AHN6 puntenwolk",
       "dekLengte": 14.1,
       "dekBreedte": 3.3,
       "brugLengte": 14.1,
@@ -120,16 +140,26 @@
         8.5
       ],
       "oprithelling": 14.1,
-      "bolling": 1.69,
-      "doorstekend": [],
+      "bolling": 0.46,
+      "doorstekend": [
+        {
+          "gmlId": "G0200.42b3d392c9c10268e0530a0a28492340",
+          "klasse": "Forest",
+          "oppervlak": 240.9,
+          "onderDek": 0.01,
+          "bovenDekOnderkant": 0.11,
+          "actie": "verlagen"
+        }
+      ],
       "opritHoogtes": [
         51.079,
         50.887
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

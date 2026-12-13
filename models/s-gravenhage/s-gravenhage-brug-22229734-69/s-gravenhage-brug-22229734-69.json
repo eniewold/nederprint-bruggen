@@ -41,12 +41,12 @@
       ],
       "halfLength": 14.02,
       "halfWidth": 6.79,
-      "height": 39.575,
+      "height": 39.222,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.59,
+      "minLift": -1.5,
       "maxLift": -0.01
     },
     {
@@ -60,9 +60,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 8.29,
-      "height": 40.7,
+      "height": 40.523,
       "gradient": [
-        -0.01457,
+        0.00016,
         0
       ],
       "minLift": 0.05,
@@ -79,9 +79,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 8.29,
-      "height": 40.725,
+      "height": 40.569,
       "gradient": [
-        -0.0125,
+        0.00049,
         0
       ],
       "minLift": 0.05,
@@ -119,10 +119,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map s-gravenhage-brug-22229734-69 --plaats s-gravenhage --punt 84739,450136",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": -0.054,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 40,
       "dekBreedte": 12.6,
       "brugLengte": 40,
@@ -136,14 +137,14 @@
         20
       ],
       "oprithelling": 24,
-      "bolling": 2.5,
+      "bolling": 0.91,
       "doorstekend": [
         {
           "gmlId": "G0518.2222973724269258e053530a0b0ac95b",
           "klasse": "Road",
           "oppervlak": 108.6,
           "onderDek": 0.62,
-          "bovenDekOnderkant": 0.59,
+          "bovenDekOnderkant": 0.5,
           "actie": "verlagen"
         },
         {
@@ -151,15 +152,7 @@
           "klasse": "Road",
           "oppervlak": 55.8,
           "onderDek": 0.47,
-          "bovenDekOnderkant": 0.56,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G0518.222297375cc99258e053530a0b0ac95b",
-          "klasse": "Forest",
-          "oppervlak": 322.7,
-          "onderDek": 0,
-          "bovenDekOnderkant": 0.48,
+          "bovenDekOnderkant": 0.44,
           "actie": "verlagen"
         },
         {
@@ -167,7 +160,7 @@
           "klasse": "Forest",
           "oppervlak": 75.1,
           "onderDek": 1,
-          "bovenDekOnderkant": 0.48,
+          "bovenDekOnderkant": 0.26,
           "actie": "verbergen"
         },
         {
@@ -175,8 +168,16 @@
           "klasse": "Forest",
           "oppervlak": 37.9,
           "onderDek": 1,
-          "bovenDekOnderkant": 0.47,
+          "bovenDekOnderkant": 0.25,
           "actie": "verbergen"
+        },
+        {
+          "gmlId": "G0518.222297375cc99258e053530a0b0ac95b",
+          "klasse": "Forest",
+          "oppervlak": 322.7,
+          "onderDek": 0,
+          "bovenDekOnderkant": 0.22,
+          "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
@@ -189,6 +190,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "5 PDOK-vorm(en) door het dek: 2 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

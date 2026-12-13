@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        159371.38,
+        501063.03
+      ],
+      "axis": [
+        -0.129879,
+        0.99153
+      ],
+      "halfLength": 4.52,
+      "halfWidth": 1.95,
+      "height": 36.591,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.5,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
         159373.73,
         501045.11
       ],
@@ -39,9 +58,9 @@
       ],
       "halfLength": 9.03,
       "halfWidth": 2.18,
-      "height": 38.454,
+      "height": 38.097,
       "gradient": [
-        -0.01661,
+        0.02284,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +77,9 @@
       ],
       "halfLength": 9.03,
       "halfWidth": 2.18,
-      "height": 38.44,
+      "height": 38.081,
       "gradient": [
-        -0.0181,
+        0.02162,
         0
       ],
       "minLift": 0.05,
@@ -95,10 +114,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,500000,160000,520000 --run nl-7_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map lelystad-brug-cc2c3ae4 --plaats lelystad --punt 159371,501063",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": -0.413,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 18.1,
       "dekBreedte": 2.9,
       "brugLengte": 18.1,
@@ -112,16 +132,34 @@
         10.8
       ],
       "oprithelling": 18.1,
-      "bolling": 2.17,
-      "doorstekend": [],
+      "bolling": 0.26,
+      "doorstekend": [
+        {
+          "gmlId": "G0995.3070a1ecc0ff4865991aa5399d4e1c0b",
+          "klasse": "Forest",
+          "oppervlak": 643,
+          "onderDek": 0.01,
+          "bovenDekOnderkant": 0.5,
+          "actie": "verlagen"
+        },
+        {
+          "gmlId": "G0995.10a056390607447a8c3d96433122bf77",
+          "klasse": "Forest",
+          "oppervlak": 201.3,
+          "onderDek": 0.01,
+          "bovenDekOnderkant": 0.13,
+          "actie": "verlagen"
+        }
+      ],
       "opritHoogtes": [
         38.304,
         38.276
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-13"
   }
 }

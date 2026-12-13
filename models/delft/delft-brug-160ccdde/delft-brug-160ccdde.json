@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        85903.82,
+        446379.23
+      ],
+      "axis": [
+        0.991981,
+        0.126388
+      ],
+      "halfLength": 5.7,
+      "halfWidth": 4.64,
+      "height": 40.343,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.18,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
         85881.2,
         446376.35
       ],
@@ -39,9 +58,9 @@
       ],
       "halfLength": 11.4,
       "halfWidth": 6.14,
-      "height": 41.93,
+      "height": 41.64,
       "gradient": [
-        -0.02571,
+        -0.00027,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +77,9 @@
       ],
       "halfLength": 11.4,
       "halfWidth": 6.14,
-      "height": 42.073,
+      "height": 41.848,
       "gradient": [
-        -0.01316,
+        0.00658,
         0
       ],
       "minLift": 0.05,
@@ -101,10 +120,11 @@
     "type": "bolbrug",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map delft-brug-160ccdde --plaats delft --punt 85904,446379",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": -0.28,
       "dekdikte": 1,
+      "dekprofiel": "AHN4 DSM 0,5 m",
       "dekLengte": 22.8,
       "dekBreedte": 8.3,
       "brugLengte": 22.8,
@@ -118,8 +138,17 @@
         13.7
       ],
       "oprithelling": 22.8,
-      "bolling": 2.5,
-      "doorstekend": [],
+      "bolling": 0,
+      "doorstekend": [
+        {
+          "gmlId": "G0503.ee3e01930e8c4223b2b1936bad32530e",
+          "klasse": "Terrain",
+          "oppervlak": 13.9,
+          "onderDek": 0.4,
+          "bovenDekOnderkant": 0.18,
+          "actie": "verlagen"
+        }
+      ],
       "opritHoogtes": [
         41.637,
         41.923
@@ -127,8 +156,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }

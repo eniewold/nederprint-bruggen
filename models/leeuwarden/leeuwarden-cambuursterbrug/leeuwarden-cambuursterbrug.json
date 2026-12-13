@@ -43,12 +43,12 @@
       ],
       "halfLength": 53.37,
       "halfWidth": 42.3,
-      "height": 42.608,
+      "height": 43.747,
       "gradient": [
         0,
         0
       ],
-      "minLift": -3.86,
+      "minLift": -1.91,
       "maxLift": -0.01
     },
     {
@@ -62,9 +62,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 43.8,
-      "height": 43.758,
+      "height": 44.328,
       "gradient": [
-        -0.0125,
+        -0.05999,
         0
       ],
       "minLift": 0.05,
@@ -81,9 +81,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 43.8,
-      "height": 42.354,
+      "height": 43.432,
       "gradient": [
-        -0.12944,
+        -0.21922,
         0
       ],
       "minLift": 0.05,
@@ -122,22 +122,17 @@
           "bridge:structure": "humpback"
         }
       },
-      "fis": {
-        "id": 34616891,
-        "naam": "Cambuursterbrug",
-        "afstand": 33,
-        "beweegbaar": false,
-        "doorvaarthoogteGesloten": 2.92
-      },
+      "fis": null,
       "pdokBridgeVlakken": 3
     },
     "type": "bolbrug",
-    "doorvaarthoogte": 2.92,
+    "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,560000,200000,580000 --run nl-9_13 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leeuwarden-cambuursterbrug --plaats leeuwarden --punt 182724,579984",
     "parameters": {
-      "dekverhoging": 0.3,
+      "dekverhoging": 1.44,
       "dekdikte": 1,
+      "dekprofiel": "AHN5 DSM 0,5 m",
       "dekLengte": 118.7,
       "dekBreedte": 83.6,
       "brugLengte": 118.7,
@@ -151,30 +146,14 @@
         20
       ],
       "oprithelling": 24,
-      "bolling": 2.5,
+      "bolling": 2.57,
       "doorstekend": [
         {
           "gmlId": "G0080.24e907aa2fb33789e0530d0957918266",
           "klasse": "Terrain",
           "oppervlak": 114.8,
           "onderDek": 0.81,
-          "bovenDekOnderkant": 2.9,
-          "actie": "verbergen"
-        },
-        {
-          "gmlId": "G0080.24e907a8c9503789e0530d0957918266",
-          "klasse": "Forest",
-          "oppervlak": 88.2,
-          "onderDek": 0,
-          "bovenDekOnderkant": 2.86,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G0080.24e907a547fe3789e0530d0957918266",
-          "klasse": "Terrain",
-          "oppervlak": 3552.5,
-          "onderDek": 1,
-          "bovenDekOnderkant": 2.84,
+          "bovenDekOnderkant": 0.92,
           "actie": "verbergen"
         },
         {
@@ -182,31 +161,23 @@
           "klasse": "Road",
           "oppervlak": 293.5,
           "onderDek": 0,
-          "bovenDekOnderkant": 2.84,
+          "bovenDekOnderkant": 0.91,
           "actie": "verlagen"
         },
         {
-          "gmlId": "G0080.24e907a5bcef3789e0530d0957918266",
-          "klasse": "Road",
-          "oppervlak": 708,
+          "gmlId": "G0080.24e907a547fe3789e0530d0957918266",
+          "klasse": "Terrain",
+          "oppervlak": 3552.5,
+          "onderDek": 1,
+          "bovenDekOnderkant": 0.85,
+          "actie": "verbergen"
+        },
+        {
+          "gmlId": "G0080.24e907a8c9503789e0530d0957918266",
+          "klasse": "Forest",
+          "oppervlak": 88.2,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.11,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G0080.24e907a7c5913789e0530d0957918266",
-          "klasse": "Road",
-          "oppervlak": 40.3,
-          "onderDek": 0.22,
-          "bovenDekOnderkant": 0.07,
-          "actie": "verlagen"
-        },
-        {
-          "gmlId": "G0080.24e907a5c84f3789e0530d0957918266",
-          "klasse": "Road",
-          "oppervlak": 67.6,
-          "onderDek": 0,
-          "bovenDekOnderkant": 0.05,
+          "bovenDekOnderkant": 0.72,
           "actie": "verlagen"
         }
       ],
@@ -216,9 +187,10 @@
       ]
     },
     "waarschuwingen": [
+      "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "7 PDOK-vorm(en) door het dek: 2 verborgen, 5 verlaagd"
+      "4 PDOK-vorm(en) door het dek: 2 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-13"
   }
 }
