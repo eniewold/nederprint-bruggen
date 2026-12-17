@@ -31,6 +31,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        158204.52858,
+        467183.97941
+      ],
+      "axis": [
+        0.71862,
+        0.6954
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 46.24228,
+      "gradient": [
+        0.01036,
+        -0.00459
+      ],
+      "minLift": -0.30741,
+      "maxLift": -0.18741
+    },
+    {
+      "centre": [
+        158207.38873,
+        467176.19392
+      ],
+      "axis": [
+        0.71862,
+        0.6954
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 46.24228,
+      "gradient": [
+        0.01036,
+        -0.00459
+      ],
+      "minLift": -0.27423,
+      "maxLift": -0.15423
+    },
+    {
+      "centre": [
+        158184.32274,
+        467159.0697
+      ],
+      "axis": [
+        -0.71862,
+        -0.6954
+      ],
+      "halfLength": 1.44885,
+      "halfWidth": 3.89123,
+      "height": 46.24,
+      "gradient": [
+        0.03254,
+        -0.01145
+      ],
+      "minLift": -0.86948,
+      "maxLift": -0.59885
+    },
+    {
+      "centre": [
         158195.76,
         467169.03
       ],
@@ -38,8 +95,8 @@
         0.718625,
         0.695398
       ],
-      "halfLength": 12.07,
-      "halfWidth": 8.23,
+      "halfLength": 11.31,
+      "halfWidth": 7.23,
       "height": 44.967,
       "gradient": [
         0,
@@ -47,44 +104,6 @@
       ],
       "minLift": -2.73,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        158174.12,
-        467148.08
-      ],
-      "axis": [
-        -0.718625,
-        -0.695398
-      ],
-      "halfLength": 12,
-      "halfWidth": 9.73,
-      "height": 46.266,
-      "gradient": [
-        -0.00006,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        158217.37,
-        467189.94
-      ],
-      "axis": [
-        0.718625,
-        0.695398
-      ],
-      "halfLength": 12,
-      "halfWidth": 9.73,
-      "height": 46.267,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -109,7 +128,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,460000,160000,480000 --run nl-7_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map hooglanderveen-brug-5c88ecc5 --plaats hooglanderveen --punt 158196,467169 --startdek L0004.5c88ecc59a5847b78eb960aae4e9f61f --type ligger --naam hooglanderveen-brug-5c88ecc5",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -123,6 +142,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -14.5,
+            "dwars": 2.78,
+            "dip": 0,
+            "sprong": 0.019,
+            "dwarsverschil": 0.153,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -15.96,
+            "dwars": -1.36,
+            "dip": 0,
+            "sprong": 0.019,
+            "dwarsverschil": 0.021,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.82,
+            "dwars": 2.79,
+            "dip": 0.021,
+            "sprong": 0.178,
+            "dwarsverschil": 0.178,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.99,
+            "dwars": -1.35,
+            "dip": 0.015,
+            "sprong": 0.201,
+            "dwarsverschil": 0.201,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -176,8 +248,8 @@
         {
           "gmlId": "G0307.853cbd135f78413295ab2efb6012a059",
           "klasse": "Road",
-          "oppervlak": 2387.9,
-          "onderDek": 0.04,
+          "oppervlak": 1826.2,
+          "onderDek": 0.06,
           "bovenDekOnderkant": 0.76,
           "actie": "verlagen"
         }
@@ -191,6 +263,6 @@
       "geen FIS-brug binnen 35 m",
       "7 PDOK-vorm(en) door het dek: 0 verborgen, 7 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

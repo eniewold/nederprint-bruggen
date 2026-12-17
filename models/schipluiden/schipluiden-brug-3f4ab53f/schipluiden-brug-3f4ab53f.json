@@ -32,41 +32,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        85723.82,
-        442220.4
+        85725.82565,
+        442210.16063
       ],
       "axis": [
-        -0.300775,
-        0.953695
+        0.30078,
+        -0.9537
       ],
-      "halfLength": 3,
-      "halfWidth": 6.43,
-      "height": 42.585,
+      "halfLength": 3.88673,
+      "halfWidth": 5.74932,
+      "height": 42.41738,
       "gradient": [
-        -0.00023,
-        0
+        -0.03837,
+        0.0001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.48919,
+      "maxLift": 1.09538
     },
     {
       "centre": [
-        85726.96,
-        442210.44
+        85731.9023,
+        442214.473
       ],
       "axis": [
-        0.300775,
-        -0.953695
+        0.30078,
+        -0.9537
       ],
-      "halfLength": 3,
-      "halfWidth": 6.43,
-      "height": 42.586,
+      "halfLength": 1.60338,
+      "halfWidth": 0.91337,
+      "height": 42.50576,
       "gradient": [
-        0,
-        0
+        -0.03837,
+        0.0001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.70681,
+      "maxLift": 1.0319
+    },
+    {
+      "centre": [
+        85721.99481,
+        442226.30323
+      ],
+      "axis": [
+        -0.30078,
+        0.9537
+      ],
+      "halfLength": 10.29825,
+      "halfWidth": 6.84271,
+      "height": 42.33601,
+      "gradient": [
+        -0.02218,
+        -0.00005
+      ],
+      "minLift": -0.22347,
+      "maxLift": 2.30646
     }
   ],
   "generated": {
@@ -127,7 +146,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map schipluiden-brug-3f4ab53f --plaats schipluiden --punt 85725,442215 --startdek L0004.3f4ab53fd9aa45f58c507e49a9ad06c9 --type ligger --naam \"Oude Lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -144,6 +163,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -1.33,
+            "dwars": 2.21,
+            "dip": 0.184,
+            "sprong": 0.031,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -1.32,
+            "dwars": -1.81,
+            "dip": 0.203,
+            "sprong": 0.031,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.35,
+            "dwars": 2.21,
+            "dip": 0.313,
+            "sprong": 0.035,
+            "dwarsverschil": 0.004,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.34,
+            "dwars": -1.81,
+            "dip": 0.333,
+            "sprong": 0.035,
+            "dwarsverschil": 0.004,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -154,6 +226,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

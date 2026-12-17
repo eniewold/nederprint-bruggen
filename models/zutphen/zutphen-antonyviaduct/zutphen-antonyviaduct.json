@@ -30,41 +30,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        211110.32,
-        463192.96
+        211147.31264,
+        463242.15871
       ],
       "axis": [
-        -0.600062,
-        -0.799953
+        0.60006,
+        0.79995
       ],
-      "halfLength": 11.43,
-      "halfWidth": 9.96,
-      "height": 53.698,
+      "halfLength": 27.61293,
+      "halfWidth": 8.11035,
+      "height": 52.82201,
       "gradient": [
-        -0.00332,
-        0
+        -0.03238,
+        -0.00017
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.44817,
+      "maxLift": 4.01696
     },
     {
       "centre": [
-        211137.76,
-        463229.54
+        211110.82341,
+        463193.09425
       ],
       "axis": [
-        0.600062,
-        0.799953
+        -0.60006,
+        -0.79995
       ],
-      "halfLength": 11.43,
-      "halfWidth": 9.96,
-      "height": 53.736,
+      "halfLength": 11.46899,
+      "halfWidth": 7.84111,
+      "height": 53.67882,
       "gradient": [
-        0,
-        0
+        -0.0029,
+        0.00008
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.10725,
+      "maxLift": 3.55269
+    },
+    {
+      "centre": [
+        211112.37344,
+        463206.15563
+      ],
+      "axis": [
+        -0.60006,
+        -0.79995
+      ],
+      "halfLength": 0.14137,
+      "halfWidth": 0.13063,
+      "height": 53.71128,
+      "gradient": [
+        -0.0029,
+        0.00008
+      ],
+      "minLift": -0.11636,
+      "maxLift": 2.9287
     }
   ],
   "generated": {
@@ -118,7 +137,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map zutphen-antonyviaduct --plaats zutphen --punt 211124,463211 --startdek L0004.a7f3538a557544d482ef05255bf375b9 --type ligger --naam Antonyviaduct",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -132,6 +151,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.11,
+            "dwars": 4.59,
+            "dip": 0,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -11.33,
+            "dwars": -4.16,
+            "dip": 0,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.2,
+            "dwars": 4.72,
+            "dip": 0.173,
+            "sprong": 0.033,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.25,
+            "dwars": -4.27,
+            "dip": 0.329,
+            "sprong": 0.033,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 22.9,
       "doorstekend": [],
       "opritHoogtes": [
@@ -143,6 +215,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

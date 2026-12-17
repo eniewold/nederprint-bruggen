@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        242427.07821,
+        484365.63155
+      ],
+      "axis": [
+        0.764,
+        -0.64522
+      ],
+      "halfLength": 7.17023,
+      "halfWidth": 5.93254,
+      "height": 55.27649,
+      "gradient": [
+        -0.00528,
+        0.00103
+      ],
+      "minLift": -0.06357,
+      "maxLift": 0.9648
+    },
+    {
+      "centre": [
+        242408.29758,
+        484381.27705
+      ],
+      "axis": [
+        -0.764,
+        0.64522
+      ],
+      "halfLength": 11.68994,
+      "halfWidth": 6.91953,
+      "height": 55.32879,
+      "gradient": [
+        0.00196,
+        -0.00039
+      ],
+      "minLift": -0.34312,
+      "maxLift": 1.88399
+    },
+    {
+      "centre": [
         242419.23,
         484372.18
       ],
@@ -39,8 +77,8 @@
         0.764,
         -0.645216
       ],
-      "halfLength": 3.17,
-      "halfWidth": 8,
+      "halfLength": 2.18,
+      "halfWidth": 7.25,
       "height": 54.033,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.44,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        242409.55,
-        484380.35
-      ],
-      "axis": [
-        -0.764,
-        0.645216
-      ],
-      "halfLength": 6.33,
-      "halfWidth": 9.5,
-      "height": 55.311,
-      "gradient": [
-        -0.00358,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        242428.89,
-        484364.02
-      ],
-      "axis": [
-        0.764,
-        -0.645216
-      ],
-      "halfLength": 6.33,
-      "halfWidth": 9.5,
-      "height": 55.333,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -143,7 +143,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map almelo-brug-6101b992 --plaats almelo --punt 242419,484372",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almelo-brug-6101b992 --plaats almelo --punt 242419,484372 --startdek L0004.6101b992c2c24ed897b705495f2c65dd --type ligger --naam almelo-brug-6101b992",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -157,6 +157,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.31,
+            "dwars": 1.85,
+            "dip": 0.02,
+            "sprong": 0.025,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.07,
+            "dwars": -1.98,
+            "dip": 0,
+            "sprong": 0.025,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.57,
+            "dwars": 1.86,
+            "dip": 0.071,
+            "sprong": 0.028,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.82,
+            "dwars": -1.98,
+            "dip": 0.028,
+            "sprong": 0.028,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 12.7,
       "doorstekend": [
         {
@@ -185,6 +238,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

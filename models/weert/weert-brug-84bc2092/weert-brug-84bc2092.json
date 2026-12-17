@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        178705.67,
-        362051.2
-      ],
-      "axis": [
-        -0.99337,
-        0.114959
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.91,
-      "height": 77.185,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        178763.84,
-        362044.47
+        178762.42689,
+        362044.48754
       ],
       "axis": [
         0.99337,
-        -0.114959
+        -0.11496
       ],
-      "halfLength": 12,
-      "halfWidth": 7.91,
-      "height": 77.105,
+      "halfLength": 10.8091,
+      "halfWidth": 7.06297,
+      "height": 76.89285,
       "gradient": [
-        -0.00661,
+        -0.01071,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.16022,
+      "maxLift": 0.66628
+    },
+    {
+      "centre": [
+        178706.01769,
+        362050.95999
+      ],
+      "axis": [
+        -0.99337,
+        0.11496
+      ],
+      "halfLength": 11.66891,
+      "halfWidth": 7.45369,
+      "height": 77.12065,
+      "gradient": [
+        -0.00395,
+        0
+      ],
+      "minLift": -0.17588,
+      "maxLift": 0.18111
     }
   ],
   "generated": {
@@ -102,8 +102,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "ref": "059",
-          "ref:ProRailID": "2881988.0",
-          "ref:ProRailSpoortak": "518_193BV_64.8",
+          "ref:ProRailID": "2881983.0",
+          "ref:ProRailSpoortak": "518_191BV_64.9",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -119,7 +119,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,360000,180000,380000 --run nl-8_3 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map weert-brug-84bc2092 --plaats weert --punt 178735,362048 --startdek L0004.84bc20925e7f48be8cb2386c68dfed2d --type ligger --naam \"IJzeren Rijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -133,6 +133,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -17.28,
+            "dwars": -1.98,
+            "dip": 0.098,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -17.28,
+            "dwars": 2.08,
+            "dip": 0.088,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.28,
+            "dwars": -2.03,
+            "dip": 0.066,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.28,
+            "dwars": 2.03,
+            "dip": 0.076,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -144,6 +197,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

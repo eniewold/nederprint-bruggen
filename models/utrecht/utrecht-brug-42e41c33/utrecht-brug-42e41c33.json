@@ -9,8 +9,8 @@
     452892.84
   ],
   "xAxis": [
-    0.517398,
-    -0.855745
+    -0.51741,
+    0.855738
   ],
   "groundOffsetMetres": 0,
   "groundHeight": 46.339,
@@ -42,37 +42,151 @@
   "terrainCorrections": [
     {
       "centre": [
+        138455.98214,
+        452857.23402
+      ],
+      "axis": [
+        0.51741,
+        -0.85574
+      ],
+      "halfLength": 0.89455,
+      "halfWidth": 2.43767,
+      "height": 46.31815,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 4.01184,
+      "maxLift": 4.96338
+    },
+    {
+      "centre": [
+        138452.32853,
+        452851.36758
+      ],
+      "axis": [
+        0.51741,
+        -0.85574
+      ],
+      "halfLength": 0.1229,
+      "halfWidth": 0.12639,
+      "height": 46.31815,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 3.84383,
+      "maxLift": 3.96484
+    },
+    {
+      "centre": [
+        138462.95416,
+        452847.73146
+      ],
+      "axis": [
+        0.51741,
+        -0.85574
+      ],
+      "halfLength": 11.13104,
+      "halfWidth": 2.86396,
+      "height": 46.22146,
+      "gradient": [
+        -0.00774,
+        0
+      ],
+      "minLift": -0.14391,
+      "maxLift": 4.84271
+    },
+    {
+      "centre": [
+        138452.52898,
+        452843.50583
+      ],
+      "axis": [
+        0.51741,
+        -0.85574
+      ],
+      "halfLength": 1.39272,
+      "halfWidth": 2.30137,
+      "height": 46.20453,
+      "gradient": [
+        -0.04,
+        -0.04051
+      ],
+      "minLift": 1.58338,
+      "maxLift": 4.05252
+    },
+    {
+      "centre": [
+        138450.72929,
+        452834.65131
+      ],
+      "axis": [
+        0.51741,
+        -0.85574
+      ],
+      "halfLength": 0.33388,
+      "halfWidth": 0.15079,
+      "height": 46.18665,
+      "gradient": [
+        -0.04,
+        -0.04051
+      ],
+      "minLift": 4.71107,
+      "maxLift": 4.99119
+    },
+    {
+      "centre": [
+        138451.7557,
+        452848.98202
+      ],
+      "axis": [
+        0.51741,
+        -0.85574
+      ],
+      "halfLength": 0.12307,
+      "halfWidth": 0.12314,
+      "height": 46.32001,
+      "gradient": [
+        -0.04,
+        -0.04051
+      ],
+      "minLift": 2.83158,
+      "maxLift": 2.97366
+    },
+    {
+      "centre": [
+        138449.00855,
+        452837.48689
+      ],
+      "axis": [
+        0.51741,
+        -0.85574
+      ],
+      "halfLength": 0.12268,
+      "halfWidth": 0.12035,
+      "height": 46.31954,
+      "gradient": [
+        -0.04,
+        -0.04051
+      ],
+      "minLift": 5.8375,
+      "maxLift": 5.97499
+    },
+    {
+      "centre": [
         138389.1,
         452954.7
       ],
       "axis": [
-        -0.517398,
-        0.855745
+        -0.51741,
+        0.855738
       ],
       "halfLength": 12,
       "halfWidth": 12.63,
       "height": 46.341,
       "gradient": [
         -0.00016,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        138463.9,
-        452830.98
-      ],
-      "axis": [
-        0.517398,
-        -0.855745
-      ],
-      "halfLength": 12,
-      "halfWidth": 12.63,
-      "height": 46.343,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -141,8 +255,26 @@
       "osm": {
         "id": "way/500272485",
         "tags": {
-          "bridge:structure": "beam",
+          "axle_load": "22.5",
+          "bridge": "yes",
+          "description": "Lunetten - Geldermalsen",
+          "electrified": "contact_line",
+          "frequency": "0",
+          "gauge": "1435",
           "layer": "1",
+          "loading_gauge": "TSI_GB",
+          "maxspeed": "140",
+          "operator": "ProRail",
+          "passenger_lines": "4",
+          "railway": "rail",
+          "railway:atb": "yes",
+          "railway:maximum_current": "4000",
+          "railway:track_class": "D4",
+          "railway:traffic_mode": "mixed",
+          "ref": "117",
+          "usage": "main",
+          "voltage": "1500",
+          "bridge:structure": "beam",
           "man_made": "bridge"
         }
       },
@@ -155,7 +287,7 @@
       "naam": "utrecht-brug-42e41c33",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-42e41c33 --plaats utrecht --punt 138427,452893 --startdek L0004.42e41c33692045678921223b1c2f3b4e --type ligger --naam utrecht-brug-42e41c33",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -169,16 +301,102 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -46.73,
+            "dwars": -2.79,
+            "dip": 0.601,
+            "sprong": 1.413,
+            "dwarsverschil": 1.161,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -44.97,
+            "dwars": -7.04,
+            "dip": 0.073,
+            "sprong": 0.025,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -56.87,
+            "dwars": 7.23,
+            "dip": 0.922,
+            "sprong": 0.979,
+            "dwarsverschil": 0.723,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -52.55,
+            "dwars": 2.96,
+            "dip": 0.196,
+            "sprong": 0.073,
+            "dwarsverschil": 0.104,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 52.97,
+            "dwars": -2.79,
+            "dip": 4.226,
+            "sprong": 5.03,
+            "dwarsverschil": 4.761,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 56.94,
+            "dwars": -7.04,
+            "dip": 5.211,
+            "sprong": 5.743,
+            "dwarsverschil": 5.474,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 43.64,
+            "dwars": 7.22,
+            "dip": 4.573,
+            "sprong": 5.042,
+            "dwarsverschil": 5.102,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 47.61,
+            "dwars": 2.96,
+            "dip": 4.309,
+            "sprong": 4.568,
+            "dwarsverschil": 4.568,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 7
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
-        46.339,
-        46.343
+        46.343,
+        46.339
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

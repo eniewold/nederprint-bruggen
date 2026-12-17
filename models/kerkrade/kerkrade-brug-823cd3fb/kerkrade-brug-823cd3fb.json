@@ -31,6 +31,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        204093.40278,
+        321408.3164
+      ],
+      "axis": [
+        -0.97673,
+        0.21446
+      ],
+      "halfLength": 5.14184,
+      "halfWidth": 3.35079,
+      "height": 149.05276,
+      "gradient": [
+        -0.0163,
+        0
+      ],
+      "minLift": -0.02479,
+      "maxLift": 0.29742
+    },
+    {
+      "centre": [
         204121.56,
         321403.71
       ],
@@ -43,25 +62,6 @@
       "height": 149.16,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        204088.79,
-        321410.91
-      ],
-      "axis": [
-        -0.976732,
-        0.214463
-      ],
-      "halfLength": 8.39,
-      "halfWidth": 6.47,
-      "height": 149.123,
-      "gradient": [
-        -0.00444,
         0
       ],
       "minLift": 0.05,
@@ -121,7 +121,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,320000,220000,340000 --run nl-10_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map kerkrade-brug-823cd3fb --plaats kerkrade --punt 204106,321407 --startdek L0004.823cd3fbfede4bccbfcccabdae309632 --type ligger --naam kerkrade-brug-823cd3fb",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -138,6 +138,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -7.54,
+            "dwars": 1.51,
+            "dip": 0,
+            "sprong": 0,
+            "dwarsverschil": 0,
+            "ontbrekend": 60
+          },
+          {
+            "kant": 1,
+            "start": 7.46,
+            "dwars": 1.83,
+            "dip": 0.056,
+            "sprong": 0.029,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 16.8,
       "doorstekend": [],
       "opritHoogtes": [
@@ -145,7 +176,9 @@
         149.085
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

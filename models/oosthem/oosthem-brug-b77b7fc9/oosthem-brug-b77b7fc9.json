@@ -34,41 +34,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        168951.25,
-        557495.95
+        168966.51907,
+        557505.95972
       ],
       "axis": [
-        -0.751935,
-        -0.659237
+        0.75193,
+        0.65924
       ],
-      "halfLength": 6.72,
-      "halfWidth": 5.03,
-      "height": 43.669,
+      "halfLength": 0.8107,
+      "halfWidth": 1.3858,
+      "height": 43.64441,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.21663,
+      "maxLift": 0.02109
     },
     {
       "centre": [
-        168971.47,
-        557513.67
+        168966.0082,
+        557507.13002
       ],
       "axis": [
-        0.751935,
-        0.659237
+        0.75193,
+        0.65924
       ],
-      "halfLength": 6.72,
-      "halfWidth": 5.03,
-      "height": 43.662,
+      "halfLength": 2.19844,
+      "halfWidth": 3.77204,
+      "height": 43.67011,
       "gradient": [
-        -0.00115,
+        0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.21646,
+      "maxLift": 0.18717
+    },
+    {
+      "centre": [
+        168961.03326,
+        557501.425
+      ],
+      "axis": [
+        -0.75193,
+        -0.65924
+      ],
+      "halfLength": 0.73772,
+      "halfWidth": 1.36027,
+      "height": 43.64441,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 0.11786,
+      "maxLift": 0.95276
+    },
+    {
+      "centre": [
+        168955.81571,
+        557497.48046
+      ],
+      "axis": [
+        -0.75193,
+        -0.65924
+      ],
+      "halfLength": 7.34014,
+      "halfWidth": 4.22715,
+      "height": 43.49457,
+      "gradient": [
+        -0.02261,
+        0
+      ],
+      "minLift": -0.1434,
+      "maxLift": 0.48468
     }
   ],
   "generated": {
@@ -129,7 +167,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,540000,180000,560000 --run nl-8_12 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map oosthem-brug-b77b7fc9 --plaats oosthem --punt 168961,557504 --startdek L0004.b77b7fc95fc142d9a24e270ba54707f0 --type ligger --naam oosthem-brug-b77b7fc9",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -146,6 +184,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -1.66,
+            "dwars": -2.28,
+            "dip": 0.209,
+            "sprong": 0.147,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.1,
+            "dwars": -2.45,
+            "dip": 0,
+            "sprong": 0.181,
+            "dwarsverschil": 0.181,
+            "ontbrekend": 1
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 13.4,
       "doorstekend": [],
       "opritHoogtes": [
@@ -153,7 +226,9 @@
         43.654
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

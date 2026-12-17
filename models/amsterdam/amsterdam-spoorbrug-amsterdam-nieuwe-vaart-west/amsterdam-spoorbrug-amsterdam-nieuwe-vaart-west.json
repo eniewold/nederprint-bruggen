@@ -47,8 +47,8 @@
         0.352508,
         0.935809
       ],
-      "halfLength": 28.73,
-      "halfWidth": 17.98,
+      "halfLength": 27.66,
+      "halfWidth": 1.98,
       "height": 47.671,
       "gradient": [
         0,
@@ -191,7 +191,7 @@
     "type": "ligger",
     "doorvaarthoogte": 2.5,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-spoorbrug-amsterdam-nieuwe-vaart-west --plaats amsterdam --punt 124017,486701 --startdek L0004.4ce1c5cc82204088b94f27a144a67b3a --type ligger --naam \"Spoorbrug Amsterdam (Nieuwe Vaart West)\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -208,12 +208,18 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [],
+        "reden": "onzeker spoorprofiel of meer niveaus"
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.bdb2a6e8fe5d4489a22e4484fdb30a37",
           "klasse": "Road",
-          "oppervlak": 74719.2,
+          "oppervlak": 17111.8,
           "onderDek": 0,
           "bovenDekOnderkant": 0.66,
           "actie": "verlagen"
@@ -225,8 +231,9 @@
       ]
     },
     "waarschuwingen": [
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: onzeker spoorprofiel of meer niveaus"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

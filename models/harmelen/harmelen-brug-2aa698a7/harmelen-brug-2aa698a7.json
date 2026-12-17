@@ -13,7 +13,7 @@
     -0.129869
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 45.535,
+  "groundHeight": 45.527,
   "groundSamplePoints": [
     [
       -7.14,
@@ -34,41 +34,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        126800,
-        457566.44
+        126820.51887,
+        457563.68762
       ],
       "axis": [
-        -0.991531,
-        0.129869
+        0.99153,
+        -0.12987
       ],
-      "halfLength": 7.14,
-      "halfWidth": 16.61,
-      "height": 45.538,
+      "halfLength": 0.81438,
+      "halfWidth": 13.40562,
+      "height": 45.49101,
       "gradient": [
-        -0.00046,
-        0
+        -0.00732,
+        -0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.03331,
+      "maxLift": 0.18995
     },
     {
       "centre": [
-        126828.31,
-        457562.73
+        126818.26083,
+        457564.09075
       ],
       "axis": [
-        0.991531,
-        -0.129869
+        0.99153,
+        -0.12987
       ],
-      "halfLength": 7.14,
-      "halfWidth": 16.61,
-      "height": 45.541,
+      "halfLength": 0.14474,
+      "halfWidth": 11.81116,
+      "height": 45.50779,
       "gradient": [
-        0,
-        0
+        -0.00732,
+        -0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.04687,
+      "maxLift": 0.24036
+    },
+    {
+      "centre": [
+        126801.59262,
+        457566.04139
+      ],
+      "axis": [
+        -0.99153,
+        0.12987
+      ],
+      "halfLength": 8.69864,
+      "halfWidth": 14.01963,
+      "height": 45.33896,
+      "gradient": [
+        -0.01971,
+        -0.00002
+      ],
+      "minLift": -0.04929,
+      "maxLift": 0.34321
     }
   ],
   "generated": {
@@ -107,7 +126,7 @@
       "naam": "harmelen-brug-2aa698a7",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map harmelen-brug-2aa698a7 --plaats harmelen --punt 126814,457565 --startdek L0004.2aa698a741f44b6999a0de7a424621eb --type ligger --naam harmelen-brug-2aa698a7",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -124,6 +143,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.08,
+            "dwars": 2.12,
+            "dip": 0.182,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.07,
+            "dwars": -9.18,
+            "dip": 0.173,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.08,
+            "dwars": -2.15,
+            "dip": 0.179,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.09,
+            "dwars": 9.15,
+            "dip": 0.155,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.14,
+            "dwars": 2.13,
+            "dip": 0.098,
+            "sprong": 0.027,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.15,
+            "dwars": -9.19,
+            "dip": 0.086,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.14,
+            "dwars": -2.13,
+            "dip": 0.082,
+            "sprong": 0.027,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.13,
+            "dwars": 9.17,
+            "dip": 0.055,
+            "sprong": 0.027,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 14.3,
       "doorstekend": [
         {
@@ -131,7 +239,7 @@
           "klasse": "Terrain",
           "oppervlak": 9.1,
           "onderDek": 1,
-          "bovenDekOnderkant": 1.34,
+          "bovenDekOnderkant": 1.35,
           "actie": "verbergen"
         },
         {
@@ -139,18 +247,18 @@
           "klasse": "Terrain",
           "oppervlak": 9.2,
           "onderDek": 1,
-          "bovenDekOnderkant": 1.3,
+          "bovenDekOnderkant": 1.31,
           "actie": "verbergen"
         }
       ],
       "opritHoogtes": [
-        45.535,
-        45.541
+        45.527,
+        45.533
       ]
     },
     "waarschuwingen": [
       "2 PDOK-vorm(en) door het dek: 2 verborgen, 0 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

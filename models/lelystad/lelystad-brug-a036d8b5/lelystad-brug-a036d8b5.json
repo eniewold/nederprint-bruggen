@@ -36,41 +36,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        159486.43,
-        498777.36
+        159439.85838,
+        498732.23156
       ],
       "axis": [
-        0.720489,
-        0.693466
+        -0.72049,
+        -0.69347
       ],
-      "halfLength": 12,
-      "halfWidth": 8.27,
-      "height": 44.077,
+      "halfLength": 11.27108,
+      "halfWidth": 7.34863,
+      "height": 43.7172,
       "gradient": [
-        -0.00002,
-        0
+        -0.03038,
+        -0.00053
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.15224,
+      "maxLift": 0.98313
     },
     {
       "centre": [
-        159438.93,
-        498731.63
+        159447.73162,
+        498739.97468
       ],
       "axis": [
-        -0.720489,
-        -0.693466
+        -0.72049,
+        -0.69347
       ],
-      "halfLength": 12,
-      "halfWidth": 8.27,
-      "height": 44.077,
+      "halfLength": 0.20783,
+      "halfWidth": 4.78851,
+      "height": 44.05274,
       "gradient": [
-        0,
-        0
+        -0.03038,
+        -0.00053
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 2.43745,
+      "maxLift": 2.57994
+    },
+    {
+      "centre": [
+        159447.7527,
+        498739.95325
+      ],
+      "axis": [
+        -0.72049,
+        -0.69347
+      ],
+      "halfLength": 0.19219,
+      "halfWidth": 4.79663,
+      "height": 44.05273,
+      "gradient": [
+        -0.03038,
+        -0.00053
+      ],
+      "minLift": 2.4139,
+      "maxLift": 2.53595
+    },
+    {
+      "centre": [
+        159483.3273,
+        498775.19749
+      ],
+      "axis": [
+        0.72049,
+        0.69347
+      ],
+      "halfLength": 8.43474,
+      "halfWidth": 6.74432,
+      "height": 43.90975,
+      "gradient": [
+        -0.01713,
+        0.00013
+      ],
+      "minLift": -0.1478,
+      "maxLift": 2.51407
     }
   ],
   "generated": {
@@ -132,8 +170,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "135",
-          "ref:ProRailID": "2889202.0",
-          "ref:ProRailSpoortak": "135_273BV_22.2",
+          "ref:ProRailID": "2889205.0",
+          "ref:ProRailSpoortak": "135_275BV_22.2",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -147,7 +185,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map lelystad-brug-a036d8b5 --plaats lelystad --punt 159463,498755 --startdek L0004.a036d8b52c474a8a9fcedc993490a02e --type ligger --naam Flevolijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -161,6 +199,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -20.9,
+            "dwars": -2.42,
+            "dip": 0.166,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -20.86,
+            "dwars": 2.21,
+            "dip": 0.157,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 20.94,
+            "dwars": -2.39,
+            "dip": 0.276,
+            "sprong": 0.033,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 20.85,
+            "dwars": 2.8,
+            "dip": 0.261,
+            "sprong": 0.033,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -171,6 +262,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

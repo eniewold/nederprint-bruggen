@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        89742.8821,
+        460255.66889
+      ],
+      "axis": [
+        0.62179,
+        0.78319
+      ],
+      "halfLength": 7.30018,
+      "halfWidth": 5.7543,
+      "height": 44.93095,
+      "gradient": [
+        -0.00703,
+        -0.00179
+      ],
+      "minLift": -0.06063,
+      "maxLift": 1.00636
+    },
+    {
+      "centre": [
+        89738.95335,
+        460250.92774
+      ],
+      "axis": [
+        0.62179,
+        0.78319
+      ],
+      "halfLength": 1.1575,
+      "halfWidth": 4.16266,
+      "height": 44.97403,
+      "gradient": [
+        -0.00703,
+        -0.00179
+      ],
+      "minLift": 2.95959,
+      "maxLift": 3.13428
+    },
+    {
+      "centre": [
         89714.54,
         460220.26
       ],
@@ -42,25 +80,6 @@
       "height": 44.999,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        89747.23,
-        460261.43
-      ],
-      "axis": [
-        0.621789,
-        0.783185
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.63,
-      "height": 44.993,
-      "gradient": [
-        -0.00053,
         0
       ],
       "minLift": 0.05,
@@ -114,7 +133,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,460000,100000,480000 --run nl-4_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map voorschoten-brug-845072b1 --plaats voorschoten --punt 89731,460241 --startdek L0004.845072b141d149bda025b6b1a66de9d1 --type ligger --naam \"Oude Lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +147,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -14.29,
+            "dwars": -1.99,
+            "dip": 0,
+            "sprong": 0.196,
+            "dwarsverschil": 0.04,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -14.27,
+            "dwars": 1.93,
+            "dip": 0,
+            "sprong": 0.233,
+            "dwarsverschil": 0.034,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.34,
+            "dwars": -2.07,
+            "dip": 0.003,
+            "sprong": 0.028,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.33,
+            "dwars": 1.94,
+            "dip": 0.07,
+            "sprong": 0.028,
+            "dwarsverschil": 0.029,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -139,6 +207,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

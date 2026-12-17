@@ -13,7 +13,7 @@
     -0.138186
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 50.35,
+  "groundHeight": 50.347,
   "groundSamplePoints": [
     [
       -18.25,
@@ -32,6 +32,120 @@
   "terrainCorrections": [
     {
       "centre": [
+        128834.23283,
+        457279.87631
+      ],
+      "axis": [
+        0.99041,
+        -0.13819
+      ],
+      "halfLength": 8.34987,
+      "halfWidth": 13.29488,
+      "height": 50.25256,
+      "gradient": [
+        -0.0189,
+        -0.00235
+      ],
+      "minLift": 0.00316,
+      "maxLift": 0.57237
+    },
+    {
+      "centre": [
+        128787.71965,
+        457286.36817
+      ],
+      "axis": [
+        -0.99041,
+        0.13819
+      ],
+      "halfLength": 6.13238,
+      "halfWidth": 13.2225,
+      "height": 50.26852,
+      "gradient": [
+        -0.01476,
+        -0.0019
+      ],
+      "minLift": -0.04338,
+      "maxLift": 0.33267
+    },
+    {
+      "centre": [
+        128792.62499,
+        457292.47817
+      ],
+      "axis": [
+        -0.99041,
+        0.13819
+      ],
+      "halfLength": 2.3984,
+      "halfWidth": 4.36158,
+      "height": 50.34056,
+      "gradient": [
+        -0.01476,
+        -0.0019
+      ],
+      "minLift": -0.47095,
+      "maxLift": 0.03044
+    },
+    {
+      "centre": [
+        128791.11856,
+        457276.01075
+      ],
+      "axis": [
+        -0.99041,
+        0.13819
+      ],
+      "halfLength": 0.12093,
+      "halfWidth": 0.12034,
+      "height": 50.32067,
+      "gradient": [
+        -0.01476,
+        -0.0019
+      ],
+      "minLift": -0.20342,
+      "maxLift": -0.07868
+    },
+    {
+      "centre": [
+        128794.19802,
+        457284.23701
+      ],
+      "axis": [
+        -0.99041,
+        0.13819
+      ],
+      "halfLength": 0.12021,
+      "halfWidth": 0.12231,
+      "height": 50.36522,
+      "gradient": [
+        -0.01476,
+        -0.0019
+      ],
+      "minLift": -0.43082,
+      "maxLift": -0.30812
+    },
+    {
+      "centre": [
+        128794.99882,
+        457285.99845
+      ],
+      "axis": [
+        -0.99041,
+        0.13819
+      ],
+      "halfLength": 0.36215,
+      "halfWidth": 1.97781,
+      "height": 50.37687,
+      "gradient": [
+        -0.01476,
+        -0.0019
+      ],
+      "minLift": -0.45846,
+      "maxLift": -0.31526
+    },
+    {
+      "centre": [
         128811.34,
         457283.69
       ],
@@ -40,52 +154,14 @@
         -0.138186
       ],
       "halfLength": 12.25,
-      "halfWidth": 14.16,
-      "height": 49.058,
+      "halfWidth": 13.41,
+      "height": 49.102,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.49,
+      "minLift": -1.45,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        128781.38,
-        457287.87
-      ],
-      "axis": [
-        -0.990406,
-        0.138186
-      ],
-      "halfLength": 12,
-      "halfWidth": 15.66,
-      "height": 50.358,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        128841.29,
-        457279.51
-      ],
-      "axis": [
-        0.990406,
-        -0.138186
-      ],
-      "halfLength": 12,
-      "halfWidth": 15.66,
-      "height": 50.354,
-      "gradient": [
-        -0.00036,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -117,14 +193,15 @@
           "maxspeed": "140",
           "name": "Goudse lijn",
           "operator": "ProRail",
+          "passenger_lines": "4",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "100",
-          "ref:ProRailID": "2888646.0",
-          "ref:ProRailSpoortak": "100_2021BV_3.0",
+          "ref:ProRailID": "2888649.0",
+          "ref:ProRailSpoortak": "100_2025AL_2.9",
           "source": "ProRail WMS: Geleidingssysteem 003",
           "source:date": "13-05-2017",
           "source:name": "http://www.commissiemer.nl/docs/mer/p24/p2426/2426-008vervolgwerkzaamheden.pdf",
@@ -144,7 +221,7 @@
       "naam": "Goudse lijn",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map vleuten-brug-82fec985 --plaats vleuten --punt 128811,457284 --startdek L0004.82fec985b85d4562ba2b1d8b5b90a19c --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -158,6 +235,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -16,
+            "dwars": -3.81,
+            "dip": 0.035,
+            "sprong": 0.2,
+            "dwarsverschil": 0.083,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -15.44,
+            "dwars": -8.12,
+            "dip": 0.057,
+            "sprong": 0.442,
+            "dwarsverschil": 0.083,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -17.54,
+            "dwars": 8.13,
+            "dip": 0.051,
+            "sprong": 0.077,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -16.99,
+            "dwars": 3.85,
+            "dip": 0.06,
+            "sprong": 0.077,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.01,
+            "dwars": -3.73,
+            "dip": 0.107,
+            "sprong": 0.033,
+            "dwarsverschil": 0.02,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.54,
+            "dwars": -8.04,
+            "dip": 0.203,
+            "sprong": 0.033,
+            "dwarsverschil": 0.006,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.52,
+            "dwars": 8.21,
+            "dip": 0.098,
+            "sprong": 0.033,
+            "dwarsverschil": 0.02,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.06,
+            "dwars": 3.93,
+            "dip": 0.064,
+            "sprong": 0.033,
+            "dwarsverschil": 0.02,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 5
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -165,7 +331,7 @@
           "klasse": "Terrain",
           "oppervlak": 523.6,
           "onderDek": 0.21,
-          "bovenDekOnderkant": 0.49,
+          "bovenDekOnderkant": 0.45,
           "actie": "verlagen"
         },
         {
@@ -173,19 +339,20 @@
           "klasse": "Road",
           "oppervlak": 3.4,
           "onderDek": 1,
-          "bovenDekOnderkant": 0.13,
+          "bovenDekOnderkant": 0.08,
           "actie": "verbergen"
         }
       ],
       "opritHoogtes": [
-        50.358,
-        50.35
+        50.347,
+        50.402
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "2 PDOK-vorm(en) door het dek: 1 verborgen, 1 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 1 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

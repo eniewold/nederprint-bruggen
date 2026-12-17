@@ -31,6 +31,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        158202.77504,
+        467194.28143
+      ],
+      "axis": [
+        0.72232,
+        0.69156
+      ],
+      "halfLength": 3.31919,
+      "halfWidth": 4.28542,
+      "height": 46.23136,
+      "gradient": [
+        -0.00054,
+        0
+      ],
+      "minLift": -0.09504,
+      "maxLift": 1.19452
+    },
+    {
+      "centre": [
+        158174.1688,
+        467169.32176
+      ],
+      "axis": [
+        -0.72232,
+        -0.69156
+      ],
+      "halfLength": 8.62111,
+      "halfWidth": 2.4268,
+      "height": 46.42207,
+      "gradient": [
+        0.02462,
+        0
+      ],
+      "minLift": -0.65788,
+      "maxLift": -0.01777
+    },
+    {
+      "centre": [
         158189.32,
         467186.58
       ],
@@ -39,7 +77,7 @@
         0.69156
       ],
       "halfLength": 10.15,
-      "halfWidth": 4.48,
+      "halfWidth": 3.73,
       "height": 44.957,
       "gradient": [
         0,
@@ -47,44 +85,6 @@
       ],
       "minLift": -2.25,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        158168.99,
-        467167.11
-      ],
-      "axis": [
-        -0.722319,
-        -0.69156
-      ],
-      "halfLength": 12,
-      "halfWidth": 5.96,
-      "height": 46.254,
-      "gradient": [
-        -0.00027,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        158209.66,
-        467206.05
-      ],
-      "axis": [
-        0.722319,
-        0.69156
-      ],
-      "halfLength": 12,
-      "halfWidth": 5.96,
-      "height": 46.257,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -109,7 +109,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,460000,160000,480000 --run nl-7_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amersfoort-brug-70623ddb --plaats amersfoort --punt 158189,467187 --startdek L0004.70623ddb402e402891c3b2d6f9092ac9 --type ligger --naam amersfoort-brug-70623ddb",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -123,12 +123,47 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -15.16,
+            "dwars": -1.43,
+            "dip": 0,
+            "sprong": 0.019,
+            "dwarsverschil": 0.141,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.87,
+            "dwars": -1.42,
+            "dip": 0.027,
+            "sprong": 0.338,
+            "dwarsverschil": 0.338,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "G0307.02b9fe23e7f74ea4ba842f62ba3433ed",
           "klasse": "Terrain",
-          "oppervlak": 183.6,
+          "oppervlak": 177,
           "onderDek": 0.04,
           "bovenDekOnderkant": 1.25,
           "actie": "verlagen"
@@ -136,7 +171,7 @@
         {
           "gmlId": "G0307.9d7e0524704048cf8491a38416517524",
           "klasse": "Terrain",
-          "oppervlak": 545.8,
+          "oppervlak": 528.2,
           "onderDek": 0.03,
           "bovenDekOnderkant": 1.24,
           "actie": "verlagen"
@@ -166,8 +201,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "4 PDOK-vorm(en) door het dek: 0 verborgen, 4 verlaagd"
+      "4 PDOK-vorm(en) door het dek: 0 verborgen, 4 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

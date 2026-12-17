@@ -30,41 +30,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        142924.43,
-        487344.01
+        142886.46803,
+        487335.4749
       ],
       "axis": [
-        0.971291,
-        0.237896
+        -0.97129,
+        -0.2379
       ],
-      "halfLength": 10.88,
-      "halfWidth": 8.74,
-      "height": 43.523,
+      "halfLength": 6.37294,
+      "halfWidth": 6.36826,
+      "height": 43.3911,
       "gradient": [
-        0,
-        0
+        -0.01705,
+        -0.00009
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.09621,
+      "maxLift": 2.43901
     },
     {
       "centre": [
-        142882.16,
-        487333.65
+        142922.38447,
+        487343.80492
       ],
       "axis": [
-        -0.971291,
-        -0.237896
+        0.97129,
+        0.2379
       ],
-      "halfLength": 10.88,
-      "halfWidth": 8.74,
-      "height": 43.497,
+      "halfLength": 9.18258,
+      "halfWidth": 6.83713,
+      "height": 43.679,
       "gradient": [
-        -0.00239,
-        0
+        0.02019,
+        -0.00031
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.40155,
+      "maxLift": 1.63054
+    },
+    {
+      "centre": [
+        142924.6315,
+        487351.64939
+      ],
+      "axis": [
+        0.97129,
+        0.2379
+      ],
+      "halfLength": 5.43854,
+      "halfWidth": 0.38062,
+      "height": 43.75855,
+      "gradient": [
+        0.02019,
+        -0.00031
+      ],
+      "minLift": -0.23282,
+      "maxLift": 0.18755
     }
   ],
   "generated": {
@@ -116,7 +135,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-02c21f13 --plaats almere --punt 142903,487339 --startdek L0004.02c21f1380dd4d50bbc096526e549688 --type ligger --naam Flevolijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -130,6 +149,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -10.77,
+            "dwars": 1.41,
+            "dip": 0,
+            "sprong": 0.02,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -10.83,
+            "dwars": -2.64,
+            "dip": 0,
+            "sprong": 0.02,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.83,
+            "dwars": 1.41,
+            "dip": 0.119,
+            "sprong": 0.029,
+            "dwarsverschil": 0.013,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.85,
+            "dwars": -2.65,
+            "dip": 0.144,
+            "sprong": 0.029,
+            "dwarsverschil": 0.013,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 21.8,
       "doorstekend": [],
       "opritHoogtes": [
@@ -141,6 +213,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

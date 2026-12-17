@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        126126.44,
-        478477.49
+        126140.6207,
+        478449.27321
       ],
       "axis": [
-        -0.471312,
-        0.881966
+        0.47131,
+        -0.88197
       ],
-      "halfLength": 9,
-      "halfWidth": 5.17,
-      "height": 47.444,
+      "halfLength": 4.78445,
+      "halfWidth": 4.71665,
+      "height": 47.37409,
       "gradient": [
-        -0.00082,
+        -0.01137,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.39102,
+      "maxLift": 2.63981
     },
     {
       "centre": [
-        126143.41,
-        478445.74
+        126124.48754,
+        478477.46549
       ],
       "axis": [
-        0.471312,
-        -0.881966
+        -0.47131,
+        0.88197
       ],
-      "halfLength": 9,
-      "halfWidth": 5.17,
-      "height": 47.451,
+      "halfLength": 9.98955,
+      "halfWidth": 4.1045,
+      "height": 47.29988,
       "gradient": [
-        0,
+        -0.01276,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.03987,
+      "maxLift": 1.80791
     }
   ],
   "generated": {
@@ -116,7 +116,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,460000,140000,480000 --run nl-6_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-e5e56372 --plaats amsterdam --punt 126135,478462 --startdek L0004.e5e56372c9c7424384a5de703ac4702b --type ligger --naam amsterdam-brug-e5e56372",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -130,6 +130,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.98,
+            "dwars": -0.73,
+            "dip": 0.101,
+            "sprong": 0.028,
+            "dwarsverschil": 0.013,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9,
+            "dwars": -0.75,
+            "dip": 0.119,
+            "sprong": 0.028,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 18,
       "doorstekend": [],
       "opritHoogtes": [
@@ -140,6 +175,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

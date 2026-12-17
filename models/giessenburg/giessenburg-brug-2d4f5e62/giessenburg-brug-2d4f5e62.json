@@ -34,22 +34,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        120515.35,
-        427394.45
+        120523.59791,
+        427395.35144
       ],
       "axis": [
-        -0.975817,
+        0.97582,
+        0.21859
+      ],
+      "halfLength": 0.15459,
+      "halfWidth": 6.80341,
+      "height": 44.01977,
+      "gradient": [
+        -0.02448,
+        -0.00005
+      ],
+      "minLift": 0.32958,
+      "maxLift": 0.63311
+    },
+    {
+      "centre": [
+        120515.09306,
+        427393.31611
+      ],
+      "axis": [
+        -0.97582,
         -0.21859
       ],
-      "halfLength": 3,
-      "halfWidth": 15.91,
-      "height": 44.024,
+      "halfLength": 4.0382,
+      "halfWidth": 6.92906,
+      "height": 43.92643,
       "gradient": [
-        0,
-        0
+        -0.01851,
+        -0.00004
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.09943,
+      "maxLift": 0.46813
     },
     {
       "centre": [
@@ -107,7 +126,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,420000,140000,440000 --run nl-6_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map giessenburg-brug-2d4f5e62 --plaats giessenburg --punt 120521,427396 --startdek L0004.2d4f5e62f6b1403281ff347f7c67feb4 --type ligger --naam giessenburg-brug-2d4f5e62",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -124,6 +143,63 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.43,
+            "dwars": 1.13,
+            "dip": 0.127,
+            "sprong": 0.03,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.42,
+            "dwars": -3.07,
+            "dip": 0.161,
+            "sprong": 0.03,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.42,
+            "dwars": 1.14,
+            "dip": 0.371,
+            "sprong": 0.028,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.43,
+            "dwars": -3.06,
+            "dip": 0.422,
+            "sprong": 0.028,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1,
+            "rand": 3.5,
+            "extra": [
+              "L0004.a0618d436e964a1ebd41069894f91ac9"
+            ]
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -132,6 +208,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

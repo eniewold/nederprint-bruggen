@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        147479.6425,
+        489515.72242
+      ],
+      "axis": [
+        0.68449,
+        0.72903
+      ],
+      "halfLength": 0.15362,
+      "halfWidth": 3.80597,
+      "height": 43.51906,
+      "gradient": [
+        0.00644,
+        -0.00006
+      ],
+      "minLift": -0.08049,
+      "maxLift": 0.14814
+    },
+    {
+      "centre": [
         147461.73,
         489496.86
       ],
@@ -42,25 +61,6 @@
       "height": 43.544,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        147485.57,
-        489522.26
-      ],
-      "axis": [
-        0.684486,
-        0.729026
-      ],
-      "halfLength": 8.71,
-      "halfWidth": 10.41,
-      "height": 43.537,
-      "gradient": [
-        -0.00081,
         0
       ],
       "minLift": 0.05,
@@ -117,7 +117,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-5ae98f37 --plaats almere --punt 147474,489510 --startdek L0004.5ae98f3773df4297a768ef8c8881fae8 --type ligger --naam Flevolijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +131,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.66,
+            "dwars": 1.91,
+            "dip": 0,
+            "sprong": 0.044,
+            "dwarsverschil": 0.013,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.68,
+            "dwars": -2.1,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0.015,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.66,
+            "dwars": 1.82,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.63,
+            "dwars": -2.19,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0.04,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 17.4,
       "doorstekend": [],
       "opritHoogtes": [
@@ -141,6 +190,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

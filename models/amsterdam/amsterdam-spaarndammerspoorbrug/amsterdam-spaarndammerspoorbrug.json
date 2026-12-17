@@ -48,6 +48,158 @@
   "terrainCorrections": [
     {
       "centre": [
+        120566.29788,
+        488860.81035
+      ],
+      "axis": [
+        -0.84694,
+        0.53168
+      ],
+      "halfLength": 13.59092,
+      "halfWidth": 14.32907,
+      "height": 48.92911,
+      "gradient": [
+        -0.04,
+        -0.04061
+      ],
+      "minLift": 1.56029,
+      "maxLift": 2.64747
+    },
+    {
+      "centre": [
+        120572.90476,
+        488840.13452
+      ],
+      "axis": [
+        -0.84694,
+        0.53168
+      ],
+      "halfLength": 0.12348,
+      "halfWidth": 0.12,
+      "height": 49.02416,
+      "gradient": [
+        -0.04,
+        -0.04061
+      ],
+      "minLift": 2.7393,
+      "maxLift": 2.86685
+    },
+    {
+      "centre": [
+        120558.8578,
+        488881.92905
+      ],
+      "axis": [
+        -0.84694,
+        0.53168
+      ],
+      "halfLength": 0.12028,
+      "halfWidth": 0.12659,
+      "height": 48.79364,
+      "gradient": [
+        -0.04,
+        -0.04061
+      ],
+      "minLift": 1.56101,
+      "maxLift": 1.68399
+    },
+    {
+      "centre": [
+        120569.26514,
+        488840.27049
+      ],
+      "axis": [
+        -0.84694,
+        0.53168
+      ],
+      "halfLength": 0.12383,
+      "halfWidth": 0.12625,
+      "height": 48.82406,
+      "gradient": [
+        -0.04,
+        -0.04061
+      ],
+      "minLift": 3.85877,
+      "maxLift": 3.98525
+    },
+    {
+      "centre": [
+        120563.66075,
+        488879.22741
+      ],
+      "axis": [
+        -0.84694,
+        0.53168
+      ],
+      "halfLength": 0.12202,
+      "halfWidth": 0.1213,
+      "height": 49.0246,
+      "gradient": [
+        -0.04,
+        -0.04061
+      ],
+      "minLift": 4.57119,
+      "maxLift": 4.69328
+    },
+    {
+      "centre": [
+        120619.98276,
+        488830.99916
+      ],
+      "axis": [
+        0.84694,
+        -0.53168
+      ],
+      "halfLength": 20.49236,
+      "halfWidth": 17.1532,
+      "height": 47.54036,
+      "gradient": [
+        -0.04,
+        -0.04274
+      ],
+      "minLift": -0.7133,
+      "maxLift": 4.60335
+    },
+    {
+      "centre": [
+        120591.08085,
+        488866.04134
+      ],
+      "axis": [
+        0.84694,
+        -0.53168
+      ],
+      "halfLength": 0.12203,
+      "halfWidth": 0.12013,
+      "height": 48.65309,
+      "gradient": [
+        -0.04,
+        -0.04274
+      ],
+      "minLift": 1.28474,
+      "maxLift": 1.40886
+    },
+    {
+      "centre": [
+        120582.44596,
+        488873.56813
+      ],
+      "axis": [
+        0.84694,
+        -0.53168
+      ],
+      "halfLength": 0.12052,
+      "halfWidth": 0.12036,
+      "height": 49.02946,
+      "gradient": [
+        -0.04,
+        -0.04274
+      ],
+      "minLift": 1.37885,
+      "maxLift": 1.50444
+    },
+    {
+      "centre": [
         120545.15,
         488874.13
       ],
@@ -60,25 +212,6 @@
       "height": 48.998,
       "gradient": [
         -0.00452,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        120611.33,
-        488832.59
-      ],
-      "axis": [
-        0.846944,
-        -0.531683
-      ],
-      "halfLength": 12,
-      "halfWidth": 20.36,
-      "height": 49.052,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -171,24 +304,28 @@
       "osm": {
         "id": "way/482815631",
         "tags": {
+          "axle_load": "22.5",
           "bridge": "viaduct",
           "description": "Amsterdam Singelgracht Aansl.",
           "electrified": "contact_line",
           "frequency": "0",
           "gauge": "1435",
           "layer": "1",
+          "loading_gauge": "TSI_GB",
           "maxspeed": "80",
           "operator": "ProRail",
+          "passenger_lines": "4",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:maximum_current": "4000",
+          "railway:track_class": "D4",
           "railway:traffic_mode": "passenger",
           "ref": "525b",
-          "ref:ProRailID": "2880305.0",
-          "ref:ProRailSpoortak": "525_497AR_79.2",
-          "service": "crossover",
+          "ref:ProRailID": "2880303.0",
+          "ref:ProRailSpoortak": "525_497AL_79.2",
           "source": "ProRail",
           "source:date": "2014-01-03",
+          "usage": "main",
           "voltage": "1500",
           "bridge:ref": "1S",
           "bridge:structure": "beam",
@@ -202,7 +339,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-spaarndammerspoorbrug --plaats amsterdam --punt 120578,488853 --startdek L0004.82c741e9b2124b67abcd464498d5170f --type ligger --naam Spaarndammerspoorbrug",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -216,6 +353,186 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 9,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -7.21,
+            "dwars": -4.22,
+            "dip": 0.123,
+            "sprong": 2.594,
+            "dwarsverschil": 2.519,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.28,
+            "dwars": -2.18,
+            "dip": 0.117,
+            "sprong": 0.046,
+            "dwarsverschil": 0.106,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -22.66,
+            "dwars": 11,
+            "dip": 0.046,
+            "sprong": 0.036,
+            "dwarsverschil": 0.106,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -2.93,
+            "dwars": -8.44,
+            "dip": 0.174,
+            "sprong": 0.142,
+            "dwarsverschil": 0.105,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.56,
+            "dwars": -7.82,
+            "dip": 0.175,
+            "sprong": 0.046,
+            "dwarsverschil": 0.106,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -13.09,
+            "dwars": 1.57,
+            "dip": 0.087,
+            "sprong": 0.046,
+            "dwarsverschil": 0.116,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -19.05,
+            "dwars": 7.43,
+            "dip": 0.092,
+            "sprong": 0.046,
+            "dwarsverschil": 0.159,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": 0.24,
+            "dwars": -11.57,
+            "dip": 0.224,
+            "sprong": 0.036,
+            "dwarsverschil": 0.106,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -22.7,
+            "dwars": 11.04,
+            "dip": 0.047,
+            "sprong": 0.036,
+            "dwarsverschil": 0.106,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 18.23,
+            "dwars": -4.21,
+            "dip": 0.408,
+            "sprong": 0.044,
+            "dwarsverschil": 0.126,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.33,
+            "dwars": -0.56,
+            "dip": 0.424,
+            "sprong": 0.036,
+            "dwarsverschil": 0.108,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 0.7,
+            "dwars": 12.19,
+            "dip": 0.374,
+            "sprong": 0.035,
+            "dwarsverschil": 0.108,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 22.49,
+            "dwars": -8.21,
+            "dip": 0.412,
+            "sprong": 0.044,
+            "dwarsverschil": 0.126,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 20.34,
+            "dwars": -6.19,
+            "dip": 0.435,
+            "sprong": 0.036,
+            "dwarsverschil": 0.108,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.33,
+            "dwars": 3.17,
+            "dip": 0.416,
+            "sprong": 0.036,
+            "dwarsverschil": 0.108,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.66,
+            "dwars": 9.42,
+            "dip": 0.398,
+            "sprong": 0.036,
+            "dwarsverschil": 0.109,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 24.33,
+            "dwars": -9.93,
+            "dip": 0.438,
+            "sprong": 0.036,
+            "dwarsverschil": 0.108,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": -0.11,
+            "dwars": 12.95,
+            "dip": 0.393,
+            "sprong": 0.036,
+            "dwarsverschil": 0.109,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 3
+          },
+          {
+            "kant": -1,
+            "vlakken": 5,
+            "herstel": true
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -224,8 +541,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

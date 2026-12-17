@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        169526.33,
-        463534.38
+        169528.60286,
+        463519.00342
       ],
       "axis": [
-        -0.176159,
-        0.984362
+        0.17616,
+        -0.98436
       ],
-      "halfLength": 3,
-      "halfWidth": 6.34,
-      "height": 54.839,
+      "halfLength": 8.61244,
+      "halfWidth": 3.38784,
+      "height": 54.78419,
       "gradient": [
-        0,
+        -0.0036,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.12278,
+      "maxLift": 0.24556
     },
     {
       "centre": [
-        169528.13,
-        463524.31
+        169525.29141,
+        463541.11912
       ],
       "axis": [
-        0.176159,
-        -0.984362
+        -0.17616,
+        0.98436
       ],
-      "halfLength": 3,
-      "halfWidth": 6.34,
-      "height": 54.839,
+      "halfLength": 9.94186,
+      "halfWidth": 4.6996,
+      "height": 54.97617,
       "gradient": [
-        -0.00006,
+        0.01644,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.36209,
+      "maxLift": 2.26778
     }
   ],
   "generated": {
@@ -79,10 +79,10 @@
         }
       ],
       "osm": {
-        "id": "way/556549509",
+        "id": "way/424918386",
         "tags": {
           "bridge": "yes",
-          "description": "Barneveld Noord",
+          "description": "Barneveld Noord - Ede=Wageningen",
           "electrified": "contact_line",
           "frequency": "0",
           "gauge": "1435",
@@ -96,7 +96,7 @@
           "railway:maximum_current": "2500",
           "railway:track_class": "D4",
           "railway:traffic_mode": "passenger",
-          "ref": "612a",
+          "ref": "211",
           "ref:ProRailID": "2878239.0",
           "ref:ProRailSpoortak": "612_9R_60.6",
           "source": "ProRail",
@@ -113,7 +113,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,460000,180000,480000 --run nl-8_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map barneveld-brug-4999941a --plaats barneveld --punt 169527,463529 --startdek L0004.4999941a26ce4ee9b0d460186d870319 --type ligger --naam barneveld-brug-4999941a",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -130,6 +130,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.09,
+            "dwars": -0.35,
+            "dip": 0,
+            "sprong": 0.021,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.04,
+            "dwars": -0.34,
+            "dip": 0.054,
+            "sprong": 0.139,
+            "dwarsverschil": 0.113,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -140,6 +175,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

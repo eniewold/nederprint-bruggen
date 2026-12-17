@@ -34,6 +34,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        138317.96267,
+        458471.6211
+      ],
+      "axis": [
+        -0.94095,
+        -0.33853
+      ],
+      "halfLength": 1.38868,
+      "halfWidth": 0.74046,
+      "height": 49.86908,
+      "gradient": [
+        0.01662,
+        0.00824
+      ],
+      "minLift": -0.08508,
+      "maxLift": 0.14166
+    },
+    {
+      "centre": [
+        138309.47776,
+        458480.55231
+      ],
+      "axis": [
+        -0.94095,
+        -0.33853
+      ],
+      "halfLength": 1.124,
+      "halfWidth": 0.24258,
+      "height": 49.85862,
+      "gradient": [
+        0.01662,
+        0.00824
+      ],
+      "minLift": -0.1795,
+      "maxLift": 0.07641
+    },
+    {
+      "centre": [
         138327.18,
         458481.13
       ],
@@ -42,33 +80,14 @@
         0.338532
       ],
       "halfLength": 9.96,
-      "halfWidth": 6.1,
-      "height": 48.639,
+      "halfWidth": 5.35,
+      "height": 48.35255740860186,
       "gradient": [
-        0,
+        -0.017576235255139155,
         0
       ],
       "minLift": -1.78,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        138300.87,
-        458471.66
-      ],
-      "axis": [
-        -0.940955,
-        -0.338532
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.6,
-      "height": 49.939,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -81,9 +100,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 7.6,
-      "height": 49.649,
+      "height": 49.16103843394405,
       "gradient": [
-        -0.02416,
+        -0.017577721120816864,
         0
       ],
       "minLift": 0.05,
@@ -154,7 +173,7 @@
       "naam": "utrecht-brug-dc9dfe4f",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-dc9dfe4f --plaats utrecht --punt 138327,458481 --startdek L0004.dc9dfe4f66824d7898721a9723799677 --type ligger --naam utrecht-brug-dc9dfe4f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -168,6 +187,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.23,
+            "dwars": -1.92,
+            "dip": 0.028,
+            "sprong": 0.164,
+            "dwarsverschil": 0.162,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -14.21,
+            "dwars": 2.08,
+            "dip": 0.071,
+            "sprong": 0.267,
+            "dwarsverschil": 0.265,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.58,
+            "dwars": -1.91,
+            "dip": 0.007,
+            "sprong": 0.231,
+            "dwarsverschil": 0.262,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.08,
+            "dwars": 2.08,
+            "dip": 0.02,
+            "sprong": 0.195,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -202,8 +270,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
+      "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

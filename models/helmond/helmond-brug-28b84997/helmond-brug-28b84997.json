@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        171972.55304,
+        386584.11116
+      ],
+      "axis": [
+        -0.92852,
+        -0.37127
+      ],
+      "halfLength": 0.92478,
+      "halfWidth": 3.63809,
+      "height": 62.72836,
+      "gradient": [
+        -0.01929,
+        0.00321
+      ],
+      "minLift": 0.2138,
+      "maxLift": 1.65575
+    },
+    {
+      "centre": [
+        171979.21956,
+        386586.77661
+      ],
+      "axis": [
+        0.92852,
+        0.37127
+      ],
+      "halfLength": 1.84337,
+      "halfWidth": 3.63216,
+      "height": 62.73764,
+      "gradient": [
+        0.01491,
+        -0.00732
+      ],
+      "minLift": -0.44895,
+      "maxLift": 3.44529
+    },
+    {
+      "centre": [
         171976.26,
         386583.76
       ],
@@ -37,8 +75,8 @@
         -0.928525,
         -0.371271
       ],
-      "halfLength": 2.83,
-      "halfWidth": 5.73,
+      "halfLength": 1.55,
+      "halfWidth": 2.98,
       "height": 61.464,
       "gradient": [
         0,
@@ -46,44 +84,6 @@
       ],
       "minLift": -3.18,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        171986.75,
-        386587.95
-      ],
-      "axis": [
-        0.928525,
-        0.371271
-      ],
-      "halfLength": 5.65,
-      "halfWidth": 7.23,
-      "height": 62.763,
-      "gradient": [
-        -0.00015,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        171965.76,
-        386579.56
-      ],
-      "axis": [
-        -0.928525,
-        -0.371271
-      ],
-      "halfLength": 5.65,
-      "halfWidth": 7.23,
-      "height": 62.764,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -135,7 +135,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map helmond-brug-28b84997 --plaats helmond --punt 171976,386584",
+    "opdracht": "node scripts/bridges/genereer.mjs --map helmond-brug-28b84997 --plaats helmond --punt 171976,386584 --startdek L0004.28b849978fc04e8e852124ad0c47cfaa --type ligger --naam Ashorst",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -149,12 +149,65 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.84,
+            "dwars": -3.54,
+            "dip": 0.022,
+            "sprong": 0.026,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.02,
+            "dwars": 0.15,
+            "dip": 0.026,
+            "sprong": 0.026,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.47,
+            "dwars": -3.54,
+            "dip": 0.055,
+            "sprong": 0.034,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.09,
+            "dwars": 0.15,
+            "dip": 0.056,
+            "sprong": 0.036,
+            "dwarsverschil": 0.034,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 11.3,
       "doorstekend": [
         {
           "gmlId": "L0004.0e856a2e07b04e8aa23278b32604b0e5",
           "klasse": "Separation",
-          "oppervlak": 563.8,
+          "oppervlak": 476.7,
           "onderDek": 0,
           "bovenDekOnderkant": 2.18,
           "actie": "verlagen"
@@ -162,7 +215,7 @@
         {
           "gmlId": "L0004.f7916ba7ecc843a18ca7a8074381eda6",
           "klasse": "Road",
-          "oppervlak": 1586.5,
+          "oppervlak": 911.8,
           "onderDek": 0,
           "bovenDekOnderkant": 1.36,
           "actie": "verlagen"
@@ -185,6 +238,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -34,6 +34,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        165018.45571,
+        577021.62833
+      ],
+      "axis": [
+        0.85368,
+        0.5208
+      ],
+      "halfLength": 12.15575,
+      "halfWidth": 3.51861,
+      "height": 43.57106,
+      "gradient": [
+        -0.00853,
+        0
+      ],
+      "minLift": -0.12226,
+      "maxLift": 0.16273
+    },
+    {
+      "centre": [
+        164997.73134,
+        577008.5715
+      ],
+      "axis": [
+        -0.85368,
+        -0.5208
+      ],
+      "halfLength": 6.1524,
+      "halfWidth": 3.61454,
+      "height": 43.64606,
+      "gradient": [
+        -0.00445,
+        0
+      ],
+      "minLift": -0.13632,
+      "maxLift": 0.14301
+    },
+    {
+      "centre": [
         165006.2,
         577012.54
       ],
@@ -48,46 +86,8 @@
         0,
         0
       ],
-      "minLift": -1.63,
+      "minLift": -1.62,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        164994.41,
-        577005.35
-      ],
-      "axis": [
-        -0.85368,
-        -0.520797
-      ],
-      "halfLength": 6.9,
-      "halfWidth": 4.26,
-      "height": 43.698,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        165017.97,
-        577019.72
-      ],
-      "axis": [
-        0.85368,
-        0.520797
-      ],
-      "halfLength": 6.9,
-      "halfWidth": 4.26,
-      "height": 43.691,
-      "gradient": [
-        -0.00093,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -149,7 +149,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,560000,180000,580000 --run nl-8_13 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map franeker-brug-115ed15a --plaats franeker --punt 165006,577013 --startdek L0004.115ed15a85ec4961aefe213aedc010bb --type ligger --naam franeker-brug-115ed15a",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -166,20 +166,56 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.28,
+            "dwars": 1.49,
+            "dip": 0.066,
+            "sprong": 0.026,
+            "dwarsverschil": 0.017,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.26,
+            "dwars": 1.54,
+            "dip": 0.078,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "reden": "geen veilige verkleining van de verlaging",
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 13.8,
       "doorstekend": [
         {
           "gmlId": "W0653.8abeacd54a6b7500047d6fcaddf646f3",
           "klasse": "Terrain",
-          "oppervlak": 9442.3,
+          "oppervlak": 576.9,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.63,
+          "bovenDekOnderkant": 0.62,
           "actie": "verlagen"
         },
         {
           "gmlId": "W0653.8abeacd54a6b7500047d6fcaddf6478f",
           "klasse": "Terrain",
-          "oppervlak": 2451,
+          "oppervlak": 568.2,
           "onderDek": 0,
           "bovenDekOnderkant": 0.32,
           "actie": "verlagen"
@@ -191,8 +227,9 @@
       ]
     },
     "waarschuwingen": [
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: geen veilige verkleining van de verlaging"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

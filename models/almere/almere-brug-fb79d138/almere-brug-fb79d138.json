@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        147521.04849,
+        489558.02501
+      ],
+      "axis": [
+        -0.72415,
+        -0.68964
+      ],
+      "halfLength": 8.80329,
+      "halfWidth": 4.04086,
+      "height": 43.54739,
+      "gradient": [
+        0.01024,
+        0.00016
+      ],
+      "minLift": -0.19039,
+      "maxLift": 0.02857
+    },
+    {
+      "centre": [
+        147600.47162,
+        489633.76397
+      ],
+      "axis": [
+        0.72415,
+        0.68964
+      ],
+      "halfLength": 10.37913,
+      "halfWidth": 4.08121,
+      "height": 43.5994,
+      "gradient": [
+        0.01387,
+        0.0002
+      ],
+      "minLift": -0.24978,
+      "maxLift": 0.02786
+    },
+    {
+      "centre": [
         147559.9,
         489595.72
       ],
@@ -142,7 +180,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-fb79d138 --plaats almere --punt 147560,489596 --startdek L0004.fb79d138075e4bf995da82f64a75be83 --type ligger --naam Flevolijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -156,6 +194,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -45.43,
+            "dwars": -1.77,
+            "dip": 0,
+            "sprong": 0.022,
+            "dwarsverschil": 0.048,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -45.49,
+            "dwars": 2.24,
+            "dip": 0,
+            "sprong": 0.022,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 45.49,
+            "dwars": -1.65,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 45.43,
+            "dwars": 2.35,
+            "dip": 0.007,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -192,6 +283,6 @@
       "geen FIS-brug binnen 35 m",
       "3 PDOK-vorm(en) door het dek: 1 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

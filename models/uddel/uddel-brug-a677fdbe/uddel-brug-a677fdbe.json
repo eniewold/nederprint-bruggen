@@ -32,41 +32,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        181795.97,
-        467639.07
+        181853.3213,
+        467646.27573
       ],
       "axis": [
-        -0.991891,
-        -0.127095
+        0.99189,
+        0.1271
       ],
-      "halfLength": 12,
-      "halfWidth": 7.84,
-      "height": 80.166,
+      "halfLength": 6.98062,
+      "halfWidth": 6.68857,
+      "height": 79.97394,
       "gradient": [
-        -0.0027,
-        0
+        -0.02765,
+        -0.0023
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.04231,
+      "maxLift": 1.26174
     },
     {
       "centre": [
-        181858.51,
-        467647.08
+        181845.24148,
+        467649.7467
       ],
       "axis": [
-        0.991891,
-        0.127095
+        0.99189,
+        0.1271
       ],
-      "halfLength": 12,
-      "halfWidth": 7.84,
-      "height": 80.199,
+      "halfLength": 0.13017,
+      "halfWidth": 0.13197,
+      "height": 80.17309,
       "gradient": [
-        0,
-        0
+        -0.02765,
+        -0.0023
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.53394,
+      "maxLift": 1.23748
+    },
+    {
+      "centre": [
+        181797.37234,
+        467639.05217
+      ],
+      "axis": [
+        -0.99189,
+        -0.1271
+      ],
+      "halfLength": 10.86815,
+      "halfWidth": 6.72582,
+      "height": 80.12688,
+      "gradient": [
+        -0.00425,
+        -0.00027
+      ],
+      "minLift": -0.65179,
+      "maxLift": 1.11192
+    },
+    {
+      "centre": [
+        181809.12561,
+        467636.27247
+      ],
+      "axis": [
+        -0.99189,
+        -0.1271
+      ],
+      "halfLength": 0.13886,
+      "halfWidth": 0.13532,
+      "height": 80.17373,
+      "gradient": [
+        -0.00425,
+        -0.00027
+      ],
+      "minLift": -0.59845,
+      "maxLift": 1.51149
     }
   ],
   "generated": {
@@ -89,7 +127,7 @@
         }
       ],
       "osm": {
-        "id": "way/13778746",
+        "id": "way/95875831",
         "tags": {
           "bridge": "yes",
           "description": "Barneveld Noord - Apeldoorn",
@@ -107,8 +145,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "021",
-          "ref:ProRailID": "2878275.0",
-          "ref:ProRailSpoortak": "021_11BL_86.6",
+          "ref:ProRailID": "2878270.0",
+          "ref:ProRailSpoortak": "021_11AV_86.5",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -121,7 +159,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,460000,200000,480000 --run nl-9_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map uddel-brug-a677fdbe --plaats uddel --punt 181827,467643 --startdek L0004.a677fdbee54f4228ae6e70cda14753ba --type ligger --naam uddel-brug-a677fdbe",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -135,6 +173,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -19.28,
+            "dwars": 1.95,
+            "dip": 0,
+            "sprong": 0.026,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -19.02,
+            "dwars": -2.06,
+            "dip": 0,
+            "sprong": 0.026,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 18.88,
+            "dwars": 1.94,
+            "dip": 0.184,
+            "sprong": 0.035,
+            "dwarsverschil": 0.006,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.21,
+            "dwars": -2.07,
+            "dip": 0.263,
+            "sprong": 0.035,
+            "dwarsverschil": 0.006,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -145,6 +236,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

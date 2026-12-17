@@ -31,6 +31,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        188672.32096,
+        419030.37164
+      ],
+      "axis": [
+        0.47739,
+        0.87869
+      ],
+      "halfLength": 5.61356,
+      "halfWidth": 4.05079,
+      "height": 62.61813,
+      "gradient": [
+        -0.00576,
+        0
+      ],
+      "minLift": -0.0149,
+      "maxLift": 0.30149
+    },
+    {
+      "centre": [
+        188665.03632,
+        419017.34549
+      ],
+      "axis": [
+        -0.47739,
+        -0.87869
+      ],
+      "halfLength": 4.97598,
+      "halfWidth": 4.11238,
+      "height": 62.55849,
+      "gradient": [
+        -0.02211,
+        0
+      ],
+      "minLift": -0.08991,
+      "maxLift": 0.67579
+    },
+    {
+      "centre": [
         188666.43,
         419025.83
       ],
@@ -38,8 +76,8 @@
         0.477389,
         0.878692
       ],
-      "halfLength": 3.42,
-      "halfWidth": 11.52,
+      "halfLength": 1.81,
+      "halfWidth": 5.27,
       "height": 61.367,
       "gradient": [
         0,
@@ -47,44 +85,6 @@
       ],
       "minLift": -1.9,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        188659.9,
-        419013.8
-      ],
-      "axis": [
-        -0.477389,
-        -0.878692
-      ],
-      "halfLength": 6.85,
-      "halfWidth": 13.02,
-      "height": 62.648,
-      "gradient": [
-        -0.00284,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        188672.97,
-        419037.86
-      ],
-      "axis": [
-        0.477389,
-        0.878692
-      ],
-      "halfLength": 6.85,
-      "halfWidth": 13.02,
-      "height": 62.667,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -105,7 +105,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,400000,200000,420000 --run nl-9_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map mook-brug-4635135d --plaats mook --punt 188666,419026 --startdek G0944.4635135db5e04fbdaf64896cad053050 --type ligger --naam mook-brug-4635135d",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -119,6 +119,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.34,
+            "dwars": -2.75,
+            "dip": 0.152,
+            "sprong": 0.042,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.64,
+            "dwars": -2.77,
+            "dip": 0.082,
+            "sprong": 0.029,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 13.7,
       "doorstekend": [
         {
@@ -140,9 +175,9 @@
         {
           "gmlId": "L0004.5dac6da9ee494e68b4864d081f2f4eb7",
           "klasse": "Forest",
-          "oppervlak": 11741.7,
+          "oppervlak": 1326.1,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.76,
+          "bovenDekOnderkant": 0.74,
           "actie": "verlagen"
         }
       ],
@@ -155,6 +190,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "3 PDOK-vorm(en) door het dek: 1 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

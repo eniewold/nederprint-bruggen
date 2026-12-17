@@ -30,6 +30,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        212912.76717,
+        464477.7025
+      ],
+      "axis": [
+        0.98162,
+        0.19087
+      ],
+      "halfLength": 0.15743,
+      "halfWidth": 0.3223,
+      "height": 53.15743,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 1.32135,
+      "maxLift": 1.67335
+    },
+    {
+      "centre": [
+        212921.07992,
+        464486.48127
+      ],
+      "axis": [
+        0.98162,
+        0.19087
+      ],
+      "halfLength": 8.47259,
+      "halfWidth": 0.22457,
+      "height": 52.76401,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.49656,
+      "maxLift": 0.12213
+    },
+    {
+      "centre": [
+        212905.1154,
+        464479.98365
+      ],
+      "axis": [
+        -0.98162,
+        -0.19087
+      ],
+      "halfLength": 0.86536,
+      "halfWidth": 3.76505,
+      "height": 53.12656,
+      "gradient": [
+        -0.00894,
+        0
+      ],
+      "minLift": 0.10757,
+      "maxLift": 0.23926
+    },
+    {
+      "centre": [
+        212883.0328,
+        464471.78509
+      ],
+      "axis": [
+        -0.98162,
+        -0.19087
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 52.91879,
+      "gradient": [
+        -0.00894,
+        0
+      ],
+      "minLift": -0.14573,
+      "maxLift": -0.02573
+    },
+    {
+      "centre": [
         212909.02,
         464482.73
       ],
@@ -38,7 +114,7 @@
         0.190866
       ],
       "halfLength": 2.58,
-      "halfWidth": 6.39,
+      "halfWidth": 5.64,
       "height": 51.851,
       "gradient": [
         0,
@@ -46,44 +122,6 @@
       ],
       "minLift": -1.98,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        212898.88,
-        464480.76
-      ],
-      "axis": [
-        -0.981616,
-        -0.190866
-      ],
-      "halfLength": 5.17,
-      "halfWidth": 7.89,
-      "height": 53.151,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        212919.16,
-        464484.7
-      ],
-      "axis": [
-        0.981616,
-        0.190866
-      ],
-      "halfLength": 5.17,
-      "halfWidth": 7.89,
-      "height": 53.149,
-      "gradient": [
-        -0.00045,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -104,7 +142,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map eefde-brug-0da04057 --plaats eefde --punt 212909,464483 --startdek L0004.0da04057daf6410e945b276cbf2f55fb --type ligger --naam eefde-brug-0da04057",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,6 +156,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.4,
+            "dwars": -2.11,
+            "dip": 0.102,
+            "sprong": 0.154,
+            "dwarsverschil": 0.127,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.49,
+            "dwars": -2.09,
+            "dip": 0.348,
+            "sprong": 0.055,
+            "dwarsverschil": 0.035,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 10.3,
       "doorstekend": [
         {
@@ -146,6 +219,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

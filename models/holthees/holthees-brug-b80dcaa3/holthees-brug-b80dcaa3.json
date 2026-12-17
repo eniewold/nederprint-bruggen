@@ -34,6 +34,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        197691.6184,
+        398062.08445
+      ],
+      "axis": [
+        0.16255,
+        -0.9867
+      ],
+      "halfLength": 12.04715,
+      "halfWidth": 4.35799,
+      "height": 60.75927,
+      "gradient": [
+        -0.01226,
+        0
+      ],
+      "minLift": -0.27544,
+      "maxLift": 1.18071
+    },
+    {
+      "centre": [
         197686.84,
         398085.85
       ],
@@ -46,25 +65,6 @@
       "height": 60.924,
       "gradient": [
         -0.00143,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        197689.8,
-        398067.87
-      ],
-      "axis": [
-        0.162547,
-        -0.986701
-      ],
-      "halfLength": 4.55,
-      "halfWidth": 3.68,
-      "height": 60.93,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -137,7 +137,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,380000,200000,400000 --run nl-9_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map holthees-brug-b80dcaa3 --plaats holthees --punt 197688,398077 --startdek L0004.b80dcaa38eb34eefada103b28c9ca3cb --type ligger --naam Maaslijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -154,6 +154,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.41,
+            "dwars": 1.16,
+            "dip": 0.076,
+            "sprong": 0.115,
+            "dwarsverschil": 0.042,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.39,
+            "dwars": 1.16,
+            "dip": 0.134,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 9.1,
       "doorstekend": [],
       "opritHoogtes": [
@@ -162,6 +193,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

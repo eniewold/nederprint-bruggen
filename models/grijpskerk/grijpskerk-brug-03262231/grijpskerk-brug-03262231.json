@@ -32,6 +32,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        216761.37298,
+        585866.02279
+      ],
+      "axis": [
+        -0.99998,
+        -0.00658
+      ],
+      "halfLength": 0.24626,
+      "halfWidth": 3.54439,
+      "height": 41.92233,
+      "gradient": [
+        -0.0166,
+        -0.00056
+      ],
+      "minLift": 0.09534,
+      "maxLift": 0.70343
+    },
+    {
+      "centre": [
+        216760.58424,
+        585861.52368
+      ],
+      "axis": [
+        -0.99998,
+        -0.00658
+      ],
+      "halfLength": 1.09088,
+      "halfWidth": 0.13224,
+      "height": 41.90624,
+      "gradient": [
+        -0.0166,
+        -0.00056
+      ],
+      "minLift": -0.19481,
+      "maxLift": 0.25218
+    },
+    {
+      "centre": [
+        216759.63341,
+        585869.6163
+      ],
+      "axis": [
+        -0.99998,
+        -0.00658
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 41.89587,
+      "gradient": [
+        -0.0166,
+        -0.00056
+      ],
+      "minLift": 0.07826,
+      "maxLift": 0.19826
+    },
+    {
+      "centre": [
+        216774.92882,
+        585865.65712
+      ],
+      "axis": [
+        0.99998,
+        0.00658
+      ],
+      "halfLength": 4.73923,
+      "halfWidth": 5.91443,
+      "height": 41.8657,
+      "gradient": [
+        -0.0127,
+        -0.0004
+      ],
+      "minLift": -0.30995,
+      "maxLift": 1.20607
+    },
+    {
+      "centre": [
         216756.6,
         585865.43
       ],
@@ -44,25 +120,6 @@
       "height": 41.948,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        216775.24,
-        585865.55
-      ],
-      "axis": [
-        0.999978,
-        0.00658
-      ],
-      "halfLength": 4.66,
-      "halfWidth": 7.69,
-      "height": 41.947,
-      "gradient": [
-        -0.0001,
         0
       ],
       "minLift": 0.05,
@@ -95,7 +152,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,580000,220000,600000 --run nl-10_14 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map grijpskerk-brug-03262231 --plaats grijpskerk --punt 216766,585865 --startdek L0004.03262231255549819cc9f75c79913835 --type ligger --naam grijpskerk-brug-03262231",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -112,6 +169,60 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.59,
+            "dwars": 2.08,
+            "dip": 0,
+            "sprong": 0.205,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.45,
+            "dwars": -1.92,
+            "dip": 0,
+            "sprong": 0.248,
+            "dwarsverschil": 0.35,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.46,
+            "dwars": 2.07,
+            "dip": 0.12,
+            "sprong": 0.172,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.59,
+            "dwars": -1.92,
+            "dip": 0.122,
+            "sprong": 0.172,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          },
+          {
+            "kant": -1,
+            "vlakken": 3,
+            "herstel": true
+          }
+        ]
+      },
       "oprithelling": 9.3,
       "doorstekend": [],
       "opritHoogtes": [
@@ -119,7 +230,9 @@
         41.947
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

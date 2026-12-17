@@ -35,6 +35,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        178130.57837,
+        319937.34278
+      ],
+      "axis": [
+        0.48376,
+        0.8752
+      ],
+      "halfLength": 4.11646,
+      "halfWidth": 12.26409,
+      "height": 93.03117,
+      "gradient": [
+        -0.04,
+        0.00136
+      ],
+      "minLift": -0.22344,
+      "maxLift": 0.36822
+    },
+    {
+      "centre": [
+        178115.29609,
+        319912.17179
+      ],
+      "axis": [
+        -0.48376,
+        -0.8752
+      ],
+      "halfLength": 9.42844,
+      "halfWidth": 12.9087,
+      "height": 93.14258,
+      "gradient": [
+        -0.00373,
+        0.00014
+      ],
+      "minLift": -0.15041,
+      "maxLift": 0.22193
+    },
+    {
+      "centre": [
         178117.07,
         319931.37
       ],
@@ -143,8 +181,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "063",
-          "ref:ProRailID": "2885721.0",
-          "ref:ProRailSpoortak": "063_1AV_5.7",
+          "ref:ProRailID": "2886047.0",
+          "ref:ProRailSpoortak": "520_147BV_0.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -158,7 +196,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,300000,180000,320000 --run nl-8_0 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map maastricht-brug-c9fb2033 --plaats maastricht --punt 178117,319931 --startdek G0935.c9fb2033a3374e3ca86c1ea01accb73d --type ligger --naam maastricht-brug-c9fb2033",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -175,12 +213,119 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 5,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.62,
+            "dwars": -3.31,
+            "dip": 0.056,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.49,
+            "dwars": 0.25,
+            "dip": 0.05,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.96,
+            "dwars": -12.45,
+            "dip": 0.05,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.1,
+            "dwars": -16.48,
+            "dip": 0.131,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.64,
+            "dwars": -3.73,
+            "dip": 0.056,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.34,
+            "dwars": -3.12,
+            "dip": 0.148,
+            "sprong": 0.037,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 8.44,
+            "dwars": -0.32,
+            "dip": 0.129,
+            "sprong": 0.037,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.01,
+            "dwars": -13.04,
+            "dip": 0.261,
+            "sprong": 0.037,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.87,
+            "dwars": -17.08,
+            "dip": 0.389,
+            "sprong": 0.037,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.3,
+            "dwars": -4.32,
+            "dip": 0.174,
+            "sprong": 0.037,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 17.8,
       "doorstekend": [
         {
           "gmlId": "L0004.2a4f65c6316342058bde729b0f7ea139",
           "klasse": "Forest",
-          "oppervlak": 1343,
+          "oppervlak": 1158,
           "onderDek": 0,
           "bovenDekOnderkant": 0.63,
           "actie": "verlagen"
@@ -192,8 +337,9 @@
       ]
     },
     "waarschuwingen": [
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -32,41 +32,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        188078.91,
-        336570.59
-      ],
-      "axis": [
-        0.10329,
-        -0.994651
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.46,
-      "height": 88.275,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        188073.76,
-        336620.2
+        188074.31502,
+        336613.46676
       ],
       "axis": [
         -0.10329,
-        0.994651
+        0.99465
       ],
-      "halfLength": 12,
-      "halfWidth": 7.46,
-      "height": 88.209,
+      "halfLength": 5.75573,
+      "halfWidth": 6.83395,
+      "height": 88.05899,
       "gradient": [
-        -0.00549,
-        0
+        -0.0336,
+        -0.00013
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.05404,
+      "maxLift": 0.7248
+    },
+    {
+      "centre": [
+        188077.34457,
+        336581.1779
+      ],
+      "axis": [
+        0.10329,
+        -0.99465
+      ],
+      "halfLength": 2.48745,
+      "halfWidth": 6.42761,
+      "height": 88.23469,
+      "gradient": [
+        -0.0116,
+        0.00002
+      ],
+      "minLift": 0.09834,
+      "maxLift": 0.53152
+    },
+    {
+      "centre": [
+        188077.471,
+        336583.21662
+      ],
+      "axis": [
+        0.10329,
+        -0.99465
+      ],
+      "halfLength": 0.46291,
+      "halfWidth": 5.57807,
+      "height": 88.25806,
+      "gradient": [
+        -0.0116,
+        0.00002
+      ],
+      "minLift": 1.62812,
+      "maxLift": 3.93399
+    },
+    {
+      "centre": [
+        188072.02734,
+        336582.74318
+      ],
+      "axis": [
+        0.10329,
+        -0.99465
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 88.25903,
+      "gradient": [
+        -0.0116,
+        0.00002
+      ],
+      "minLift": 1.45165,
+      "maxLift": 1.57165
+    },
+    {
+      "centre": [
+        188077.32784,
+        336583.90384
+      ],
+      "axis": [
+        0.10329,
+        -0.99465
+      ],
+      "halfLength": 0.12601,
+      "halfWidth": 4.24491,
+      "height": 88.26616,
+      "gradient": [
+        -0.0116,
+        0.00002
+      ],
+      "minLift": 0.33113,
+      "maxLift": 0.51616
     }
   ],
   "generated": {
@@ -124,7 +181,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,320000,200000,340000 --run nl-9_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map sittard-tweede-rijksbrug --plaats sittard --punt 188076,336595 --startdek L0004.85f417a38dfd44e980c7c5f3fa38b700 --type ligger --naam \"Tweede Rijksbrug\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -138,6 +195,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.94,
+            "dwars": -2.01,
+            "dip": 0.105,
+            "sprong": 0.028,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.93,
+            "dwars": 1.99,
+            "dip": 0.116,
+            "sprong": 0.028,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.5,
+            "dwars": -2.01,
+            "dip": 0.128,
+            "sprong": 0.034,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.49,
+            "dwars": 2,
+            "dip": 0.127,
+            "sprong": 0.034,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 4
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -148,6 +258,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

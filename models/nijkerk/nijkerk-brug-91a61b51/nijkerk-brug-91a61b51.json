@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        160655.86069,
+        469114.30011
+      ],
+      "axis": [
+        0.88771,
+        0.46041
+      ],
+      "halfLength": 7.07752,
+      "halfWidth": 5.10971,
+      "height": 46.21413,
+      "gradient": [
+        -0.00081,
+        0.00137
+      ],
+      "minLift": 0.00322,
+      "maxLift": 0.17746
+    },
+    {
+      "centre": [
+        160602.04278,
+        469086.11804
+      ],
+      "axis": [
+        -0.88771,
+        -0.46041
+      ],
+      "halfLength": 9.95673,
+      "halfWidth": 5.64538,
+      "height": 46.19639,
+      "gradient": [
+        -0.00812,
+        0.0138
+      ],
+      "minLift": -0.02919,
+      "maxLift": 0.50594
+    },
+    {
+      "centre": [
+        160585.44516,
+        469071.24851
+      ],
+      "axis": [
+        -0.88771,
+        -0.46041
+      ],
+      "halfLength": 8.31821,
+      "halfWidth": 0.12499,
+      "height": 46.09783,
+      "gradient": [
+        -0.00812,
+        0.0138
+      ],
+      "minLift": -0.21337,
+      "maxLift": 0.07337
+    },
+    {
+      "centre": [
         160627.75,
         469099.25
       ],
@@ -39,8 +96,8 @@
         0.887708,
         0.460407
       ],
-      "halfLength": 32.77,
-      "halfWidth": 6.43,
+      "halfLength": 19.05,
+      "halfWidth": 5.68,
       "height": 44.943,
       "gradient": [
         0,
@@ -48,44 +105,6 @@
       ],
       "minLift": -1.9,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        160582.68,
-        469075.88
-      ],
-      "axis": [
-        -0.887708,
-        -0.460407
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.93,
-      "height": 46.243,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        160672.82,
-        469122.63
-      ],
-      "axis": [
-        0.887708,
-        0.460407
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.93,
-      "height": 46.232,
-      "gradient": [
-        -0.00092,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -131,8 +150,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "018",
-          "ref:ProRailID": "2887854.0",
-          "ref:ProRailSpoortak": "017_351AV_31.8",
+          "ref:ProRailID": "2887855.0",
+          "ref:ProRailSpoortak": "017_351BR_31.9",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -146,7 +165,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,460000,180000,480000 --run nl-8_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map nijkerk-brug-91a61b51 --plaats nijkerk --punt 160628,469099 --startdek L0004.91a61b51f0d44b97a65a526b2e53f695 --type ligger --naam Veluwelijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -160,6 +179,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -29.64,
+            "dwars": -1.83,
+            "dip": 0.098,
+            "sprong": 0.027,
+            "dwarsverschil": 0.056,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -23.14,
+            "dwars": 1.99,
+            "dip": 0.103,
+            "sprong": 0.027,
+            "dwarsverschil": 0.056,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 23.09,
+            "dwars": -2.04,
+            "dip": 0,
+            "sprong": 0.017,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 29.59,
+            "dwars": 1.8,
+            "dip": 0,
+            "sprong": 0.02,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -173,9 +245,9 @@
         {
           "gmlId": "L0004.95a57f345cfd4788b28dd4a420cf47c0",
           "klasse": "Forest",
-          "oppervlak": 3743.4,
+          "oppervlak": 657.6,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.75,
+          "bovenDekOnderkant": 0.74,
           "actie": "verlagen"
         },
         {
@@ -204,6 +276,6 @@
       "geen FIS-brug binnen 35 m",
       "4 PDOK-vorm(en) door het dek: 0 verborgen, 4 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

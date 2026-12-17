@@ -32,41 +32,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        115418.18,
-        519413.95
+        115371.86223,
+        519381.49057
       ],
       "axis": [
-        0.812268,
-        0.583285
+        -0.81227,
+        -0.58328
       ],
-      "halfLength": 12,
-      "halfWidth": 7.99,
-      "height": 44.937,
+      "halfLength": 12.38017,
+      "halfWidth": 6.00945,
+      "height": 44.82154,
       "gradient": [
-        -0.0006,
-        0
+        -0.00753,
+        0.0105
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.15369,
+      "maxLift": 3.05958
     },
     {
       "centre": [
-        115370.06,
-        519379.4
+        115382.08593,
+        519394.39278
       ],
       "axis": [
-        -0.812268,
-        -0.583285
+        -0.81227,
+        -0.58328
       ],
-      "halfLength": 12,
-      "halfWidth": 7.99,
-      "height": 44.944,
+      "halfLength": 1.49267,
+      "halfWidth": 0.69102,
+      "height": 44.89332,
       "gradient": [
-        0,
-        0
+        -0.00753,
+        0.0105
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 2.71084,
+      "maxLift": 2.89261
+    },
+    {
+      "centre": [
+        115383.36021,
+        519392.65556
+      ],
+      "axis": [
+        -0.81227,
+        -0.58328
+      ],
+      "halfLength": 1.49476,
+      "halfWidth": 2.83866,
+      "height": 44.9161,
+      "gradient": [
+        -0.00753,
+        0.0105
+      ],
+      "minLift": 3.03811,
+      "maxLift": 3.8164
+    },
+    {
+      "centre": [
+        115373.20092,
+        519374.92376
+      ],
+      "axis": [
+        -0.81227,
+        -0.58328
+      ],
+      "halfLength": 3.31541,
+      "halfWidth": 0.18919,
+      "height": 44.86508,
+      "gradient": [
+        -0.00753,
+        0.0105
+      ],
+      "minLift": 0.04008,
+      "maxLift": 0.8666
+    },
+    {
+      "centre": [
+        115412.05401,
+        519410.10278
+      ],
+      "axis": [
+        0.81227,
+        0.58328
+      ],
+      "halfLength": 12.96911,
+      "halfWidth": 6.48313,
+      "height": 44.83484,
+      "gradient": [
+        -0.01186,
+        0.0166
+      ],
+      "minLift": -0.15771,
+      "maxLift": 0.29487
     }
   ],
   "generated": {
@@ -89,7 +146,7 @@
         }
       ],
       "osm": {
-        "id": "way/525702204",
+        "id": "way/525702201",
         "tags": {
           "bridge": "yes",
           "description": "Heerhugowaard - Alkmaar",
@@ -106,8 +163,8 @@
           "railway:track_class": "C2",
           "railway:traffic_mode": "passenger",
           "ref": "074",
-          "ref:ProRailID": "2883900.0",
-          "ref:ProRailSpoortak": "620_1AV_41.6",
+          "ref:ProRailID": "2883909.0",
+          "ref:ProRailSpoortak": "620_3AV_41.6",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -120,7 +177,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,500000,120000,520000 --run nl-5_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map heerhugowaard-brug-861f01ad --plaats heerhugowaard --punt 115394,519397 --startdek L0004.861f01addc0d4df19fcae2e184956a44 --type ligger --naam heerhugowaard-brug-861f01ad",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -134,6 +191,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.96,
+            "dwars": 1.94,
+            "dip": 0.117,
+            "sprong": 0.048,
+            "dwarsverschil": 0.04,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -17.61,
+            "dwars": -2.1,
+            "dip": 0.107,
+            "sprong": 0.048,
+            "dwarsverschil": 0.04,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.61,
+            "dwars": 1.95,
+            "dip": 0.047,
+            "sprong": 0.039,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.98,
+            "dwars": -2.09,
+            "dip": 0.073,
+            "sprong": 0.043,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 4
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -144,6 +254,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

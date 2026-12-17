@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        139084.53,
-        458782.78
+        139380.96041,
+        458873.6701
       ],
       "axis": [
-        -0.957234,
-        -0.289314
+        0.95723,
+        0.28931
       ],
-      "halfLength": 12,
-      "halfWidth": 7.02,
-      "height": 51.302,
-      "gradient": [
-        -0.00384,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        139373.96,
-        458870.26
-      ],
-      "axis": [
-        0.957234,
-        0.289314
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.02,
-      "height": 51.348,
+      "halfLength": 19.97262,
+      "halfWidth": 4.56285,
+      "height": 51.32586,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 4.44585,
+      "maxLift": 5.60869
+    },
+    {
+      "centre": [
+        139072.16061,
+        458778.84098
+      ],
+      "axis": [
+        -0.95723,
+        -0.28931
+      ],
+      "halfLength": 25.27252,
+      "halfWidth": 4.78393,
+      "height": 51.22709,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 4.81011,
+      "maxLift": 5.91033
     }
   ],
   "generated": {
@@ -117,7 +117,7 @@
       "naam": "Fly-over Blauwkapel",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map groenekan-fly-over-blauwkapel --plaats groenekan --punt 139229,458827 --startdek L0004.25a2098789324f37842cd208e8a0ae65 --type ligger --naam \"Fly-over Blauwkapel\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +131,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -139.06,
+            "dwars": 0.63,
+            "dip": 0.005,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 139.08,
+            "dwars": 0.46,
+            "dip": 0.005,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -142,6 +177,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

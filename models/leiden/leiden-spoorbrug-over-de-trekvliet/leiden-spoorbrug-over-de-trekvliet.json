@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        93218.77,
-        462743.4
+        93180.60817,
+        462764.958
       ],
       "axis": [
-        0.860135,
-        -0.510066
+        -0.86014,
+        0.51007
       ],
-      "halfLength": 12,
-      "halfWidth": 4.9,
-      "height": 45.446,
+      "halfLength": 12.8581,
+      "halfWidth": 4.55424,
+      "height": 45.42867,
       "gradient": [
-        -0.00118,
+        -0.00064,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.48898,
+      "maxLift": 0.12205
     },
     {
       "centre": [
-        93175.82,
-        462768.87
+        93209.91008,
+        462748.29284
       ],
       "axis": [
-        -0.860135,
-        0.510066
+        0.86014,
+        -0.51007
       ],
-      "halfLength": 12,
-      "halfWidth": 4.9,
-      "height": 45.461,
+      "halfLength": 8.21525,
+      "halfWidth": 3.88803,
+      "height": 45.37294,
       "gradient": [
-        0,
+        -0.00967,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.21286,
+      "maxLift": 1.08821
     }
   ],
   "generated": {
@@ -132,7 +132,7 @@
       "naam": "Spoorbrug over de Trekvliet",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 90100,459364,95921,466645 --run leiden-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leiden-spoorbrug-over-de-trekvliet --plaats leiden --punt 93198,462756 --startdek L0004.fba5348d188c40028725fd0a8317f5f6 --type ligger --naam \"Spoorbrug over de Trekvliet\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -149,6 +149,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.1,
+            "dwars": 0.55,
+            "dip": 0.073,
+            "sprong": 0.027,
+            "dwarsverschil": 0.012,
+            "ontbrekend": 2
+          },
+          {
+            "kant": 1,
+            "start": 8.18,
+            "dwars": 0.58,
+            "dip": 0.037,
+            "sprong": 0.175,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -156,7 +191,9 @@
         45.461
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

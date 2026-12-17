@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        197070.32666,
+        506572.90738
+      ],
+      "axis": [
+        -0.94174,
+        0.33635
+      ],
+      "halfLength": 10.74852,
+      "halfWidth": 3.34276,
+      "height": 43.80333,
+      "gradient": [
+        0.00876,
+        0
+      ],
+      "minLift": -0.40649,
+      "maxLift": 0.37831
+    },
+    {
+      "centre": [
+        197059.81501,
+        506577.80116
+      ],
+      "axis": [
+        -0.94174,
+        0.33635
+      ],
+      "halfLength": 0.43554,
+      "halfWidth": 1.11159,
+      "height": 43.90448,
+      "gradient": [
+        0.00876,
+        0
+      ],
+      "minLift": -0.18682,
+      "maxLift": 0.12533
+    },
+    {
+      "centre": [
+        197091.40376,
+        506564.60191
+      ],
+      "axis": [
+        0.94174,
+        -0.33635
+      ],
+      "halfLength": 8.94411,
+      "halfWidth": 3.54009,
+      "height": 43.63031,
+      "gradient": [
+        -0.01226,
+        0
+      ],
+      "minLift": -0.14561,
+      "maxLift": 0.22276
+    },
+    {
+      "centre": [
         197081.34,
         506569.24
       ],
@@ -39,53 +96,15 @@
         -0.941737,
         0.336351
       ],
-      "halfLength": 2.54,
-      "halfWidth": 6.9,
-      "height": 42.45,
+      "halfLength": 1.45,
+      "halfWidth": 2.15,
+      "height": 42.447048312541575,
       "gradient": [
-        0,
+        -0.000673054081365057,
         0
       ],
       "minLift": -2.37,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        197091.24,
-        506565.71
-      ],
-      "axis": [
-        0.941737,
-        -0.336351
-      ],
-      "halfLength": 5.26,
-      "halfWidth": 8.4,
-      "height": 43.75,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        197071.42,
-        506572.79
-      ],
-      "axis": [
-        -0.941737,
-        0.336351
-      ],
-      "halfLength": 5.26,
-      "halfWidth": 8.4,
-      "height": 43.747,
-      "gradient": [
-        -0.00065,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -144,7 +163,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,500000,200000,520000 --run nl-9_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map zwolle-brug-55936d3f --plaats zwolle --punt 197081,506569 --startdek L0004.55936d3f7dbe426280d442267dd79682 --type ligger --naam Kamperlijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -161,6 +180,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.36,
+            "dwars": 1.02,
+            "dip": 0.129,
+            "sprong": 0.028,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 2.19,
+            "dwars": 1.01,
+            "dip": 0.008,
+            "sprong": 0.023,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 10.5,
       "doorstekend": [
         {
@@ -174,7 +228,7 @@
         {
           "gmlId": "W0664.34ba3bd0b1274343ab6ed843d6b45956",
           "klasse": "Terrain",
-          "oppervlak": 615.2,
+          "oppervlak": 272.9,
           "onderDek": 0,
           "bovenDekOnderkant": 0.75,
           "actie": "verlagen"
@@ -186,8 +240,9 @@
       ]
     },
     "waarschuwingen": [
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

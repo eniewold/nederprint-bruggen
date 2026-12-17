@@ -43,6 +43,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        128279.86458,
+        398237.83716
+      ],
+      "axis": [
+        0.97111,
+        -0.23865
+      ],
+      "halfLength": 10.96273,
+      "halfWidth": 5.89803,
+      "height": 54.25826,
+      "gradient": [
+        0.03418,
+        0.00006
+      ],
+      "minLift": -0.77892,
+      "maxLift": 0.1981
+    },
+    {
+      "centre": [
+        128244.79467,
+        398246.20448
+      ],
+      "axis": [
+        -0.97111,
+        0.23865
+      ],
+      "halfLength": 10.59824,
+      "halfWidth": 6.04014,
+      "height": 53.81633,
+      "gradient": [
+        -0.00551,
+        -0.00001
+      ],
+      "minLift": -0.14794,
+      "maxLift": 0.20269
+    },
+    {
+      "centre": [
         128264.11,
         398243.93
       ],
@@ -198,7 +236,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,380000,140000,400000 --run nl-6_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map tilburg-brug-83f70b5b --plaats tilburg --punt 128264,398244 --startdek G0855.83f70b5bacef6feae053bffa010aefb6 --type ligger --naam tilburg-brug-83f70b5b",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -212,6 +250,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.03,
+            "dwars": -0.68,
+            "dip": 0.077,
+            "sprong": 0.035,
+            "dwarsverschil": 0.007,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -6.03,
+            "dwars": -4.47,
+            "dip": 0.049,
+            "sprong": 0.024,
+            "dwarsverschil": 0.007,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.97,
+            "dwars": -0.67,
+            "dip": 0,
+            "sprong": 0.017,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.97,
+            "dwars": -4.45,
+            "dip": 0,
+            "sprong": 0.017,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -239,6 +330,6 @@
     "waarschuwingen": [
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

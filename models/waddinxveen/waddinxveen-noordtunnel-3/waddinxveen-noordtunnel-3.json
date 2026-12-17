@@ -37,6 +37,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        104328.62921,
+        452157.06562
+      ],
+      "axis": [
+        0.0958,
+        -0.9954
+      ],
+      "halfLength": 12.07399,
+      "halfWidth": 4.11253,
+      "height": 40.12084,
+      "gradient": [
+        0.01019,
+        0
+      ],
+      "minLift": -0.39536,
+      "maxLift": 0.15896
+    },
+    {
+      "centre": [
+        104324.60306,
+        452201.65607
+      ],
+      "axis": [
+        -0.0958,
+        0.9954
+      ],
+      "halfLength": 10.73426,
+      "halfWidth": 4.03287,
+      "height": 39.97233,
+      "gradient": [
+        -0.00256,
+        0
+      ],
+      "minLift": -0.1682,
+      "maxLift": 0.14715
+    },
+    {
+      "centre": [
         104328.66,
         452179.7
       ],
@@ -45,7 +83,7 @@
         -0.9954
       ],
       "halfLength": 8.59,
-      "halfWidth": 6.31,
+      "halfWidth": 5.56,
       "height": 38.725,
       "gradient": [
         0,
@@ -53,44 +91,6 @@
       ],
       "minLift": -1.17,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        104326.11,
-        452206.17
-      ],
-      "axis": [
-        -0.095801,
-        0.9954
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.81,
-      "height": 40.025,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        104331.21,
-        452153.23
-      ],
-      "axis": [
-        0.095801,
-        -0.9954
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.81,
-      "height": 40.023,
-      "gradient": [
-        -0.00013,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -163,7 +163,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,440000,120000,460000 --run nl-5_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map waddinxveen-noordtunnel-3 --plaats waddinxveen --punt 104329,452180 --startdek L0004.782fd248a2e44656a501c5f721370257 --type ligger --naam Noordtunnel",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -177,6 +177,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.59,
+            "dwars": -2.06,
+            "dip": 0.047,
+            "sprong": 0.174,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.62,
+            "dwars": -2.05,
+            "dip": 0.004,
+            "sprong": 0.178,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -190,7 +225,7 @@
         {
           "gmlId": "L0004.933c0f6e4a5542a3a4988a4bf4804fe9",
           "klasse": "Forest",
-          "oppervlak": 2581,
+          "oppervlak": 820.6,
           "onderDek": 0,
           "bovenDekOnderkant": 0.17,
           "actie": "verlagen"
@@ -213,6 +248,6 @@
       "geen FIS-brug binnen 35 m",
       "3 PDOK-vorm(en) door het dek: 1 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

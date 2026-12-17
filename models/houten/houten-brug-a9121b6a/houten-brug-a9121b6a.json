@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        139932.23188,
+        449654.01418
+      ],
+      "axis": [
+        -0.37937,
+        0.92525
+      ],
+      "halfLength": 0.78763,
+      "halfWidth": 4.22517,
+      "height": 48.24851,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 0.94659,
+      "maxLift": 1.19806
+    },
+    {
+      "centre": [
+        139922.64191,
+        449653.51797
+      ],
+      "axis": [
+        -0.37937,
+        0.92525
+      ],
+      "halfLength": 2.84513,
+      "halfWidth": 14.30181,
+      "height": 48.19289,
+      "gradient": [
+        -0.0141,
+        -0.00019
+      ],
+      "minLift": -0.23125,
+      "maxLift": 0.19358
+    },
+    {
+      "centre": [
+        139915.63918,
+        449646.99879
+      ],
+      "axis": [
+        -0.37937,
+        0.92525
+      ],
+      "halfLength": 0.84097,
+      "halfWidth": 4.1408,
+      "height": 48.24851,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 2.33698,
+      "maxLift": 3.01233
+    },
+    {
+      "centre": [
         139965.54,
         449549.15
       ],
@@ -100,7 +157,7 @@
         }
       ],
       "osm": {
-        "id": "relation/14230852",
+        "id": "way/1448041133",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -119,12 +176,13 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "117",
-          "ref:ProRailID": "2887715.0",
-          "ref:ProRailSpoortak": "117_1843L_6.3",
+          "ref:ProRailID": "2887720.0",
+          "ref:ProRailSpoortak": "117_1847R_6.3",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
           "voltage": "1500",
+          "bridge:structure": "beam",
           "man_made": "bridge"
         }
       },
@@ -137,7 +195,7 @@
       "naam": "houten-brug-a9121b6a",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map houten-brug-a9121b6a --plaats houten --punt 139966,449549 --startdek L0004.a9121b6acedd440d9b5ce8ad276b7714 --type ligger --naam houten-brug-a9121b6a",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -154,6 +212,91 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -107.32,
+            "dwars": -11.13,
+            "dip": 0,
+            "sprong": 1.455,
+            "dwarsverschil": 1.344,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -105.76,
+            "dwars": -6.9,
+            "dip": 0,
+            "sprong": 0.241,
+            "dwarsverschil": 0.56,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -100.75,
+            "dwars": 6.73,
+            "dip": 1.281,
+            "sprong": 1.328,
+            "dwarsverschil": 1.39,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -99.18,
+            "dwars": 11,
+            "dip": 1.284,
+            "sprong": 1.515,
+            "dwarsverschil": 1.578,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 109.05,
+            "dwars": -11.11,
+            "dip": 0.083,
+            "sprong": 0.025,
+            "dwarsverschil": 0.041,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 108.99,
+            "dwars": -6.76,
+            "dip": 0.059,
+            "sprong": 0.025,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 108.81,
+            "dwars": 6.72,
+            "dip": 0.04,
+            "sprong": 0.025,
+            "dwarsverschil": 0.024,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 108.75,
+            "dwars": 11.04,
+            "dip": 0.074,
+            "sprong": 0.025,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -229,8 +372,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "8 PDOK-vorm(en) door het dek: 2 verborgen, 6 verlaagd"
+      "8 PDOK-vorm(en) door het dek: 2 verborgen, 6 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

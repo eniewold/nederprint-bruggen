@@ -34,6 +34,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        101854.67316,
+        486069.12175
+      ],
+      "axis": [
+        0.32042,
+        0.94727
+      ],
+      "halfLength": 6.889,
+      "halfWidth": 3.81537,
+      "height": 48.13774,
+      "gradient": [
+        0.02759,
+        0.00424
+      ],
+      "minLift": -0.74657,
+      "maxLift": -0.08037
+    },
+    {
+      "centre": [
         101844.28,
         486037.99
       ],
@@ -141,7 +160,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map heemstede-brug-f443f885 --plaats heemstede --punt 101844,486038 --startdek L0004.f443f885fb85402f966ea1a89f8040ac --type ligger --naam \"Oude Lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -155,6 +174,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -26.08,
+            "dwars": -2.07,
+            "dip": 0,
+            "sprong": 0.191,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -26.69,
+            "dwars": 1.94,
+            "dip": 0.006,
+            "sprong": 0.187,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 39.6,
+            "dwars": -2.11,
+            "dip": 0,
+            "sprong": 0.491,
+            "dwarsverschil": 0.189,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 39.65,
+            "dwars": 1.88,
+            "dip": 0,
+            "sprong": 0.301,
+            "dwarsverschil": 0.155,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -262,8 +330,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "12 PDOK-vorm(en) door het dek: 3 verborgen, 9 verlaagd"
+      "12 PDOK-vorm(en) door het dek: 3 verborgen, 9 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

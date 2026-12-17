@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        113230.88305,
+        549282.6408
+      ],
+      "axis": [
+        0.285,
+        -0.95853
+      ],
+      "halfLength": 10.94049,
+      "halfWidth": 3.90651,
+      "height": 44.18646,
+      "gradient": [
+        -0.00683,
+        0
+      ],
+      "minLift": -0.28008,
+      "maxLift": 0.22653
+    },
+    {
+      "centre": [
+        113227.05422,
+        549302.44351
+      ],
+      "axis": [
+        -0.285,
+        0.95853
+      ],
+      "halfLength": 2.52176,
+      "halfWidth": 1.11485,
+      "height": 44.33831,
+      "gradient": [
+        0.04,
+        0
+      ],
+      "minLift": -0.18436,
+      "maxLift": 0.22341
+    },
+    {
+      "centre": [
         113225.04,
         549297.13
       ],
@@ -39,53 +77,15 @@
         0.284997,
         -0.958528
       ],
-      "halfLength": 2.41,
-      "halfWidth": 5.04,
+      "halfLength": 2,
+      "halfWidth": 4.29,
       "height": 42.991,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.16,
+      "minLift": -2.15,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        113220.31,
-        549313.03
-      ],
-      "axis": [
-        -0.284997,
-        0.958528
-      ],
-      "halfLength": 8.3,
-      "halfWidth": 6.54,
-      "height": 44.281,
-      "gradient": [
-        -0.00123,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        113229.77,
-        549281.22
-      ],
-      "axis": [
-        0.284997,
-        -0.958528
-      ],
-      "halfLength": 8.3,
-      "halfWidth": 6.54,
-      "height": 44.291,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -140,7 +140,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,540000,120000,560000 --run nl-5_12 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map den-helder-brug-630d9632 --plaats den-helder --punt 113225,549297 --startdek L0004.630d96325f2647dc89459d0028aa6796 --type ligger --naam den-helder-brug-630d9632",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -157,14 +157,49 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.72,
+            "dwars": 1.8,
+            "dip": 0,
+            "sprong": 0.113,
+            "dwarsverschil": 0.058,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.86,
+            "dwars": 1.83,
+            "dip": 0.085,
+            "sprong": 0.041,
+            "dwarsverschil": 0.041,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 16.6,
       "doorstekend": [
         {
           "gmlId": "L0004.938db859ecf248a1b34323fb61938d22",
           "klasse": "Forest",
-          "oppervlak": 4376.8,
+          "oppervlak": 677.7,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.16,
+          "bovenDekOnderkant": 1.15,
           "actie": "verlagen"
         }
       ],
@@ -176,6 +211,6 @@
     "waarschuwingen": [
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

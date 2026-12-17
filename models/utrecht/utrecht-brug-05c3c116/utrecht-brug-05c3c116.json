@@ -30,22 +30,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        138157.02,
-        457869.53
+        138166.31135,
+        457876.64984
       ],
       "axis": [
-        0.089529,
-        0.995984
+        0.08953,
+        0.99598
       ],
-      "halfLength": 4.65,
-      "halfWidth": 11.22,
-      "height": 44.94,
+      "halfLength": 7.2895,
+      "halfWidth": 0.31829,
+      "height": 44.98309,
       "gradient": [
-        0,
+        0.00537,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.04031,
+      "maxLift": 0.1539
     },
     {
       "centre": [
@@ -114,7 +114,7 @@
       "naam": "utrecht-brug-05c3c116",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-05c3c116 --plaats utrecht --punt 138156,457860 --startdek L0004.05c3c116532b4872bf02cfe9a4f7ed8e --type ligger --naam utrecht-brug-05c3c116",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +131,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.65,
+            "dwars": 1.78,
+            "dip": 0,
+            "sprong": 0.169,
+            "dwarsverschil": 0.12,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.62,
+            "dwars": 1.79,
+            "dip": 0.005,
+            "sprong": 0.253,
+            "dwarsverschil": 0.096,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 9.3,
       "doorstekend": [],
       "opritHoogtes": [
@@ -141,6 +172,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

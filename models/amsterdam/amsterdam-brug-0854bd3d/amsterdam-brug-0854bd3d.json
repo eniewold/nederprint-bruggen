@@ -31,22 +31,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        117367.52,
-        489279.05
+        117358.20244,
+        489275.24907
       ],
       "axis": [
-        0.918643,
-        0.395088
+        0.91864,
+        0.39509
       ],
-      "halfLength": 12,
-      "halfWidth": 4.89,
-      "height": 50.951,
+      "halfLength": 2.38571,
+      "halfWidth": 1.98,
+      "height": 50.84203,
       "gradient": [
-        0,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.29317,
+      "maxLift": 3.20622
     },
     {
       "centre": [
@@ -59,9 +59,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 4.89,
-      "height": 50.819,
+      "height": 50.591369915286805,
       "gradient": [
-        -0.01107,
+        -0.007679832917151981,
         0
       ],
       "minLift": 0.05,
@@ -115,7 +115,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-0854bd3d --plaats amsterdam --punt 117332,489264 --startdek L0004.0854bd3d22c14ed8baf71296d4ddb6c8 --type ligger --naam amsterdam-brug-0854bd3d",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -129,6 +129,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -26.41,
+            "dwars": -0.02,
+            "dip": 0.167,
+            "sprong": 0.113,
+            "dwarsverschil": 0.12,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 26.4,
+            "dwars": -0.05,
+            "dip": 1.731,
+            "sprong": 2.894,
+            "dwarsverschil": 0.219,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -137,8 +168,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

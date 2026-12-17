@@ -30,22 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        90502.15,
-        437612.78
+        90506.07441,
+        437608.86623
       ],
       "axis": [
-        -0.999782,
-        -0.020882
+        -0.99978,
+        -0.02088
       ],
-      "halfLength": 12,
-      "halfWidth": 9.11,
-      "height": 50.756,
+      "halfLength": 6.43271,
+      "halfWidth": 6.04518,
+      "height": 50.4041,
       "gradient": [
-        0,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.03627,
+      "maxLift": 0.592
+    },
+    {
+      "centre": [
+        90514.47108,
+        437609.64362
+      ],
+      "axis": [
+        -0.99978,
+        -0.02088
+      ],
+      "halfLength": 0.56771,
+      "halfWidth": 4.59455,
+      "height": 50.74054,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 0.31478,
+      "maxLift": 1.03365
     },
     {
       "centre": [
@@ -58,9 +77,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 9.11,
-      "height": 49.551,
+      "height": 48.05261611824081,
       "gradient": [
-        -0.10039,
+        -0.024602913487961214,
         0
       ],
       "minLift": 0.05,
@@ -114,7 +133,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,420000,100000,440000 --run nl-4_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-brug-8b181525 --plaats rotterdam --punt 90697,437617 --startdek L0004.8b181525eb44482ab98ef9765c3869aa --type ligger --naam \"Oude Lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +147,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -182.29,
+            "dwars": -3.31,
+            "dip": 0.158,
+            "sprong": 0.041,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 182.35,
+            "dwars": -3.38,
+            "dip": 1.423,
+            "sprong": 2.553,
+            "dwarsverschil": 0.057,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -137,8 +187,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

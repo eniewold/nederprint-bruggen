@@ -13,7 +13,7 @@
     0.732991
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 45.266,
+  "groundHeight": 45.316,
   "groundSamplePoints": [
     [
       -26.52,
@@ -35,41 +35,117 @@
   "terrainCorrections": [
     {
       "centre": [
-        232465.71,
-        582546.17
+        232511.44531,
+        582597.15978
       ],
       "axis": [
-        -0.680238,
-        -0.732991
+        0.68024,
+        0.73299
       ],
-      "halfLength": 12,
-      "halfWidth": 4.36,
-      "height": 45.376,
+      "halfLength": 3.5228,
+      "halfWidth": 3.06632,
+      "height": 45.51112,
       "gradient": [
-        -0.00911,
+        -0.00794,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.05697,
+      "maxLift": 0.23825
     },
     {
       "centre": [
-        232518.12,
-        582602.65
+        232513.80312,
+        582593.70363
       ],
       "axis": [
-        0.680238,
-        0.732991
+        0.68024,
+        0.73299
       ],
-      "halfLength": 12,
-      "halfWidth": 4.36,
-      "height": 45.485,
+      "halfLength": 0.98832,
+      "halfWidth": 0.20432,
+      "height": 45.5185,
       "gradient": [
-        0,
+        -0.00794,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.05381,
+      "maxLift": 0.20121
+    },
+    {
+      "centre": [
+        232511.87162,
+        582592.12074
+      ],
+      "axis": [
+        0.68024,
+        0.73299
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.53813,
+      "gradient": [
+        -0.00794,
+        0
+      ],
+      "minLift": 0.09145,
+      "maxLift": 0.21145
+    },
+    {
+      "centre": [
+        232519.16001,
+        582604.57615
+      ],
+      "axis": [
+        0.68024,
+        0.73299
+      ],
+      "halfLength": 7.78467,
+      "halfWidth": 3.56653,
+      "height": 45.42634,
+      "gradient": [
+        -0.00794,
+        0
+      ],
+      "minLift": -0.14141,
+      "maxLift": 0.14285
+    },
+    {
+      "centre": [
+        232472.03226,
+        582554.20171
+      ],
+      "axis": [
+        -0.68024,
+        -0.73299
+      ],
+      "halfLength": 2.01152,
+      "halfWidth": 3.83539,
+      "height": 45.25768,
+      "gradient": [
+        -0.01682,
+        0
+      ],
+      "minLift": 0.07505,
+      "maxLift": 0.29589
+    },
+    {
+      "centre": [
+        232455.29663,
+        582541.14083
+      ],
+      "axis": [
+        -0.68024,
+        -0.73299
+      ],
+      "halfLength": 0.13398,
+      "halfWidth": 0.12444,
+      "height": 44.90521,
+      "gradient": [
+        -0.01682,
+        0
+      ],
+      "minLift": -0.15087,
+      "maxLift": -0.01514
     }
   ],
   "generated": {
@@ -135,7 +211,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,580000,240000,600000 --run nl-11_14 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map groningen-brug-bb0b6035 --plaats groningen --punt 232492,582574 --startdek L0004.bb0b60352e3f436d9bbf650048b6c722 --type ligger --naam groningen-brug-bb0b6035",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -149,16 +225,51 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -26.51,
+            "dwars": 0.67,
+            "dip": 0.111,
+            "sprong": 0.031,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 26.52,
+            "dwars": 0.65,
+            "dip": 0.1,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 4
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
-        45.266,
-        45.485
+        45.316,
+        45.563
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

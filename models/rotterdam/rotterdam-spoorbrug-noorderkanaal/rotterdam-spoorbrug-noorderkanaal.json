@@ -38,22 +38,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        90569.46,
-        438698.65
+        90571.64503,
+        438708.98173
       ],
       "axis": [
-        -0.202804,
-        -0.979219
+        -0.2028,
+        -0.97922
       ],
-      "halfLength": 12,
-      "halfWidth": 9.13,
-      "height": 47.415,
+      "halfLength": 1.71528,
+      "halfWidth": 7.17299,
+      "height": 47.26913,
       "gradient": [
-        -0.00524,
-        0
+        -0.04,
+        -0.00016
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.28746,
+      "maxLift": 0.72334
+    },
+    {
+      "centre": [
+        90577.86567,
+        438709.2873
+      ],
+      "axis": [
+        -0.2028,
+        -0.97922
+      ],
+      "halfLength": 0.1456,
+      "halfWidth": 0.1273,
+      "height": 47.33059,
+      "gradient": [
+        -0.04,
+        -0.00016
+      ],
+      "minLift": 0.91228,
+      "maxLift": 1.10477
     },
     {
       "centre": [
@@ -66,9 +85,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 9.13,
-      "height": 47.477,
+      "height": 47.438750803680975,
       "gradient": [
-        0,
+        -0.0036726736932187385,
         0
       ],
       "minLift": 0.05,
@@ -141,8 +160,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
-          "ref:ProRailID": "2888249.0",
-          "ref:ProRailSpoortak": "114_411AL_53.8",
+          "ref:ProRailID": "2888254.0",
+          "ref:ProRailSpoortak": "114_411BV_53.7",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "source:name": "http://www.commissiemer.nl/docs/mer/p24/p2426/2426-008vervolgwerkzaamheden.pdf",
@@ -161,7 +180,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,420000,100000,440000 --run nl-4_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-spoorbrug-noorderkanaal --plaats rotterdam --punt 90579,438747 --startdek L0004.b2e775e5d3ff4c1e94d4edc3eb1493da --type ligger --naam \"Spoorbrug Noorderkanaal\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -178,6 +197,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -37.08,
+            "dwars": -2.67,
+            "dip": 0.329,
+            "sprong": 0.048,
+            "dwarsverschil": 0.018,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -37.1,
+            "dwars": 2.63,
+            "dip": 0.306,
+            "sprong": 0.574,
+            "dwarsverschil": 0.241,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 37.11,
+            "dwars": -2.58,
+            "dip": 0.254,
+            "sprong": 1.1,
+            "dwarsverschil": 0.067,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 37.1,
+            "dwars": 2.52,
+            "dip": 0.253,
+            "sprong": 1.251,
+            "dwarsverschil": 0.067,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -186,8 +254,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

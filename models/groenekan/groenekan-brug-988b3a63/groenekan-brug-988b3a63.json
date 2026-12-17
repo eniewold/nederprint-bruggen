@@ -30,22 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        138464.01,
-        459679.8
+        138466.42683,
+        459687.56455
       ],
       "axis": [
-        0.390923,
-        0.920423
+        0.39092,
+        0.92042
       ],
-      "halfLength": 3,
-      "halfWidth": 7.13,
-      "height": 44.827,
+      "halfLength": 11.28061,
+      "halfWidth": 5.73894,
+      "height": 44.70625,
       "gradient": [
-        -0.00001,
+        -0.00858,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.12459,
+      "maxLift": 0.17831
+    },
+    {
+      "centre": [
+        138468.27664,
+        459677.05785
+      ],
+      "axis": [
+        0.39092,
+        0.92042
+      ],
+      "halfLength": 1.81567,
+      "halfWidth": 0.13681,
+      "height": 44.78301,
+      "gradient": [
+        -0.00858,
+        0
+      ],
+      "minLift": 0.04558,
+      "maxLift": 0.20423
     },
     {
       "centre": [
@@ -96,8 +115,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "ref": "095",
-          "ref:ProRailID": "2891296.0",
-          "ref:ProRailSpoortak": "528_61BV_0.6",
+          "ref:ProRailID": "2890756.0",
+          "ref:ProRailSpoortak": "528_61AR_0.5",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "source:maxspeed": "Survey Feb 2024",
@@ -119,7 +138,7 @@
       "naam": "Oosterspoorbaan",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map groenekan-brug-988b3a63 --plaats groenekan --punt 138462,459675 --startdek L0004.988b3a6382454852a7673945a42b2981 --type ligger --naam Oosterspoorbaan",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -136,6 +155,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -1.85,
+            "dwars": 1.95,
+            "dip": 0.096,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -1.85,
+            "dwars": -1.86,
+            "dip": 0.097,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.85,
+            "dwars": 1.96,
+            "dip": 0,
+            "sprong": 0.326,
+            "dwarsverschil": 0.195,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.87,
+            "dwars": -1.85,
+            "dip": 0,
+            "sprong": 0.308,
+            "dwarsverschil": 0.133,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -144,8 +212,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

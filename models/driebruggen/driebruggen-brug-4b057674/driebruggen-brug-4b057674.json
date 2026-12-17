@@ -13,7 +13,7 @@
     -0.552722
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 44.421,
+  "groundHeight": 44.383,
   "groundSamplePoints": [
     [
       -5.33,
@@ -33,22 +33,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        114616.34,
-        448410.6
+        114614.55744,
+        448408.71288
       ],
       "axis": [
-        0.833366,
-        0.552722
+        0.83337,
+        0.55272
       ],
-      "halfLength": 5.38,
-      "halfWidth": 8.67,
-      "height": 44.449,
+      "halfLength": 7.34536,
+      "halfWidth": 6.17575,
+      "height": 44.22838,
       "gradient": [
-        0,
-        0
+        -0.02383,
+        0.0039
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.01659,
+      "maxLift": 1.45359
     },
     {
       "centre": [
@@ -61,9 +61,9 @@
       ],
       "halfLength": 5.38,
       "halfWidth": 8.67,
-      "height": 44.435,
+      "height": 44.396,
       "gradient": [
-        -0.00262,
+        -0.00236,
         0
       ],
       "minLift": 0.05,
@@ -134,7 +134,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,440000,120000,460000 --run nl-5_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map driebruggen-brug-4b057674 --plaats driebruggen --punt 114607,448405 --startdek L0004.4b05767409b94cc9bac93a050c540159 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -151,14 +151,65 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.08,
+            "dwars": -1.93,
+            "dip": 0.234,
+            "sprong": 0.036,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -1.4,
+            "dwars": 2.18,
+            "dip": 0.207,
+            "sprong": 0.036,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 3.94,
+            "dwars": -1.93,
+            "dip": 0.108,
+            "sprong": 0.342,
+            "dwarsverschil": 0.059,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.61,
+            "dwars": 2.18,
+            "dip": 0.136,
+            "sprong": 0.323,
+            "dwarsverschil": 0.059,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 10.8,
       "doorstekend": [],
       "opritHoogtes": [
-        44.449,
-        44.421
+        44.408,
+        44.383
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

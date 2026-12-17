@@ -45,7 +45,7 @@
         -0.553602
       ],
       "halfLength": 33.83,
-      "halfWidth": 56.07,
+      "halfWidth": 54.07,
       "height": 44.059,
       "gradient": [
         0,
@@ -123,7 +123,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-49e82c87 --plaats amsterdam --punt 125911,484588 --startdek L0004.49e82c8731854df2b0c5815eddd8a796 --type ligger --naam amsterdam-brug-49e82c87",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -137,29 +137,35 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 12,
+        "aansluitingen": [],
+        "reden": "onzeker spoorprofiel of meer niveaus"
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0002.750db883d07a4091b3fb885847fd07e7",
           "klasse": "Road",
-          "oppervlak": 21268.5,
-          "onderDek": 0.32,
+          "oppervlak": 14736,
+          "onderDek": 0.46,
           "bovenDekOnderkant": 4.44,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0002.cbc7c8b60f614fa8bb1dcb850d0f676d",
           "klasse": "Road",
-          "oppervlak": 38100.1,
-          "onderDek": 0.15,
+          "oppervlak": 10954.2,
+          "onderDek": 0.26,
           "bovenDekOnderkant": 3.86,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0002.015860ad2915473a8ca7fba3dd6472f7",
           "klasse": "Terrain",
-          "oppervlak": 2310.9,
-          "onderDek": 0.21,
+          "oppervlak": 1689.8,
+          "onderDek": 0.29,
           "bovenDekOnderkant": 1.31,
           "actie": "verlagen"
         },
@@ -204,8 +210,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "7 PDOK-vorm(en) door het dek: 4 verborgen, 3 verlaagd"
+      "7 PDOK-vorm(en) door het dek: 4 verborgen, 3 verlaagd",
+      "spoorbrug controleren: onzeker spoorprofiel of meer niveaus"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

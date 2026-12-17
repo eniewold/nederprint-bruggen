@@ -38,15 +38,53 @@
   "terrainCorrections": [
     {
       "centre": [
-        205971.31,
-        473480.08
+        205967.67014192266,
+        473476.2042992385
       ],
       "axis": [
         -0.68458,
         -0.728937
       ],
-      "halfLength": 27.76,
+      "halfLength": 22.44307856298522,
       "halfWidth": 15.54,
+      "height": 50.959,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -2.24,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        205977.96338389858,
+        473504.6202290158
+      ],
+      "axis": [
+        -0.68458,
+        -0.728937
+      ],
+      "halfLength": 5.316921437014779,
+      "halfWidth": 3.5901348894556335,
+      "height": 50.959,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -2.24,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        205992.5615540473,
+        473490.9103812232
+      ],
+      "axis": [
+        -0.68458,
+        -0.728937
+      ],
+      "halfLength": 5.316921437014779,
+      "halfWidth": 7.463209653722419,
       "height": 50.959,
       "gradient": [
         0,
@@ -174,7 +212,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map twello-brug-22d9cc53 --plaats twello --punt 205971,473480 --startdek G0285.22d9cc5389434f01834a6117fa5639f9 --type ligger --naam twello-brug-22d9cc53",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -188,6 +226,11 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "reden": "gemengd cluster, terreinverlaging begrensd bij spoor",
+        "beschermdeKant": -1
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -209,7 +252,7 @@
         {
           "gmlId": "L0004.fdc3c5b3fe7f4fbd871d335430fd3e0c",
           "klasse": "Forest",
-          "oppervlak": 272.3,
+          "oppervlak": 252,
           "onderDek": 0,
           "bovenDekOnderkant": 0.27,
           "actie": "verlagen"
@@ -230,8 +273,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "4 PDOK-vorm(en) door het dek: 0 verborgen, 4 verlaagd"
+      "4 PDOK-vorm(en) door het dek: 0 verborgen, 4 verlaagd",
+      "spoorbrug controleren: gemengd cluster, terreinverlaging begrensd bij spoor"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

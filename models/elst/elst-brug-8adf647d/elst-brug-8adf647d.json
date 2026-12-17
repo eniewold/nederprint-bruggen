@@ -30,22 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        187149.68,
-        437298.61
+        187150.69717,
+        437297.61714
       ],
       "axis": [
-        -0.050262,
-        0.998736
+        -0.05026,
+        0.99874
       ],
-      "halfLength": 7.63,
-      "halfWidth": 8.75,
-      "height": 52.88,
+      "halfLength": 3.6788,
+      "halfWidth": 5.76492,
+      "height": 52.76868,
       "gradient": [
-        -0.0006,
-        0
+        -0.01115,
+        0.00231
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.00562,
+      "maxLift": 1.01449
+    },
+    {
+      "centre": [
+        187151.05301,
+        437290.24713
+      ],
+      "axis": [
+        -0.05026,
+        0.99874
+      ],
+      "halfLength": 1.71713,
+      "halfWidth": 5.79245,
+      "height": 52.85101,
+      "gradient": [
+        -0.01115,
+        0.00231
+      ],
+      "minLift": 0.0293,
+      "maxLift": 0.22681
     },
     {
       "centre": [
@@ -85,7 +104,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,420000,200000,440000 --run nl-9_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map elst-brug-8adf647d --plaats elst --punt 187150,437283 --startdek L0004.8adf647d8dfe44efa29e6e19ce99c747 --type ligger --naam elst-brug-8adf647d",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -99,6 +118,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.64,
+            "dwars": -1.98,
+            "dip": 0.116,
+            "sprong": 0.031,
+            "dwarsverschil": 0.006,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -5.81,
+            "dwars": 2.02,
+            "dip": 0.106,
+            "sprong": 0.031,
+            "dwarsverschil": 0.006,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.91,
+            "dwars": -1.98,
+            "dip": 0.015,
+            "sprong": 0.154,
+            "dwarsverschil": 0.137,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.7,
+            "dwars": 2.02,
+            "dip": 0,
+            "sprong": 0.17,
+            "dwarsverschil": 0.143,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 15.3,
       "doorstekend": [],
       "opritHoogtes": [
@@ -109,6 +177,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

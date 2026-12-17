@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        182008.72441,
+        487062.6203
+      ],
+      "axis": [
+        -0.94538,
+        -0.32597
+      ],
+      "halfLength": 4.93599,
+      "halfWidth": 3.24464,
+      "height": 53.01449,
+      "gradient": [
+        0.01161,
+        0
+      ],
+      "minLift": -0.16988,
+      "maxLift": 0.14757
+    },
+    {
+      "centre": [
+        182024.80036,
+        487067.43022
+      ],
+      "axis": [
+        -0.94538,
+        -0.32597
+      ],
+      "halfLength": 0.15206,
+      "halfWidth": 1.95473,
+      "height": 52.81986,
+      "gradient": [
+        0.01161,
+        0
+      ],
+      "minLift": -0.40549,
+      "maxLift": -0.01945
+    },
+    {
+      "centre": [
         182030.78,
         487068.64
       ],
@@ -38,7 +76,7 @@
         0.325967
       ],
       "halfLength": 3.08,
-      "halfWidth": 4.64,
+      "halfWidth": 3.89,
       "height": 51.545,
       "gradient": [
         0,
@@ -46,25 +84,6 @@
       ],
       "minLift": -3.22,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        182019.15,
-        487064.63
-      ],
-      "axis": [
-        -0.945381,
-        -0.325967
-      ],
-      "halfLength": 6.15,
-      "halfWidth": 6.14,
-      "height": 52.845,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -104,7 +123,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,480000,200000,500000 --run nl-9_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map nunspeet-brug-a0ed5ef5 --plaats nunspeet --punt 182031,487069 --startdek L0004.a0ed5ef50f194438be280006aebdec80 --type ligger --naam nunspeet-brug-a0ed5ef5",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,6 +137,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.09,
+            "dwars": 0.67,
+            "dip": 0.005,
+            "sprong": 0.022,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.18,
+            "dwars": 0.69,
+            "dip": 0,
+            "sprong": 0.136,
+            "dwarsverschil": 0.232,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 12.3,
       "doorstekend": [
         {
@@ -138,6 +188,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

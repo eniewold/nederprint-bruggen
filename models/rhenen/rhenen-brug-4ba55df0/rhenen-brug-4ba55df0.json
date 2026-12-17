@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        168148.39384,
+        442594.04985
+      ],
+      "axis": [
+        0.33948,
+        -0.94061
+      ],
+      "halfLength": 9.24018,
+      "halfWidth": 4.34431,
+      "height": 59.80747,
+      "gradient": [
+        0.00008,
+        0
+      ],
+      "minLift": -0.06284,
+      "maxLift": 0.1454
+    },
+    {
+      "centre": [
+        168142.04336,
+        442612.31238
+      ],
+      "axis": [
+        -0.33948,
+        0.94061
+      ],
+      "halfLength": 4.0947,
+      "halfWidth": 4.10425,
+      "height": 59.74761,
+      "gradient": [
+        -0.01491,
+        0
+      ],
+      "minLift": 0.0307,
+      "maxLift": 2.16937
+    },
+    {
+      "centre": [
         168143.27,
         442605.21
       ],
@@ -40,7 +78,7 @@
         -0.940614
       ],
       "halfLength": 1.59,
-      "halfWidth": 5.62,
+      "halfWidth": 4.87,
       "height": 58.532,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.1,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        168141.1,
-        442611.23
-      ],
-      "axis": [
-        -0.339479,
-        0.940614
-      ],
-      "halfLength": 3.18,
-      "halfWidth": 7.12,
-      "height": 59.817,
-      "gradient": [
-        -0.00477,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        168145.42,
-        442599.26
-      ],
-      "axis": [
-        0.339479,
-        -0.940614
-      ],
-      "halfLength": 3.18,
-      "halfWidth": 7.12,
-      "height": 59.832,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -114,7 +114,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,440000,180000,460000 --run nl-8_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rhenen-brug-4ba55df0 --plaats rhenen --punt 168143,442605 --startdek L0004.4ba55df0a9db40379ac63a6f581677b0 --type ligger --naam rhenen-brug-4ba55df0",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +128,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.13,
+            "dwars": 1.22,
+            "dip": 0.052,
+            "sprong": 0.029,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.13,
+            "dwars": 1.21,
+            "dip": 0.068,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6.4,
       "doorstekend": [
         {
@@ -155,6 +190,6 @@
     "waarschuwingen": [
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

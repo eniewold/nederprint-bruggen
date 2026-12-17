@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        66273.25,
-        439031.51
+        66197.93282,
+        439049.93401
       ],
       "axis": [
-        0.976237,
-        -0.216703
+        -0.97624,
+        0.2167
       ],
-      "halfLength": 12,
-      "halfWidth": 7.49,
-      "height": 55.192,
+      "halfLength": 26.10688,
+      "halfWidth": 9.24537,
+      "height": 54.12891,
       "gradient": [
-        0,
-        0
+        -0.04,
+        0.00013
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.04977,
+      "maxLift": 2.12632
     },
     {
       "centre": [
-        66211.18,
-        439045.29
+        66271.45926,
+        439032.21726
       ],
       "axis": [
-        -0.976237,
-        0.216703
+        0.97624,
+        -0.2167
       ],
-      "halfLength": 12,
-      "halfWidth": 7.49,
-      "height": 55.188,
+      "halfLength": 10.30705,
+      "halfWidth": 6.74058,
+      "height": 54.97362,
       "gradient": [
-        -0.0003,
-        0
+        -0.01907,
+        0.00014
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.12953,
+      "maxLift": 1.39496
     }
   ],
   "generated": {
@@ -89,7 +89,7 @@
         }
       ],
       "osm": {
-        "id": "way/451794677",
+        "id": "way/451794712",
         "tags": {
           "bridge": "viaduct",
           "electrified": "contact_line",
@@ -109,8 +109,8 @@
           "railway:maximum_current": "500",
           "railway:track_class": "D4",
           "railway:traffic_mode": "freight",
-          "ref:ProRailID": "2882744.0",
-          "ref:ProRailSpoortak": "950_1009L_39.9",
+          "ref:ProRailID": "2882730.0",
+          "ref:ProRailSpoortak": "950_1003L_39.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -123,7 +123,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 60000,420000,80000,440000 --run nl-3_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map maasvlakte-rotterdam-brug-61f1793b --plaats maasvlakte-rotterdam --punt 66242,439038 --startdek L0004.61f1793b05c1424c8570e78caabd1fcd --type ligger --naam \"Havenspoorlijn Rotterdam\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -137,6 +137,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -19.74,
+            "dwars": 2.08,
+            "dip": 0.175,
+            "sprong": 0.17,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -19.77,
+            "dwars": -2.18,
+            "dip": 0.171,
+            "sprong": 0.17,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.79,
+            "dwars": 2.06,
+            "dip": 0.324,
+            "sprong": 0.165,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.77,
+            "dwars": -2.19,
+            "dip": 0.316,
+            "sprong": 0.165,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -147,6 +200,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

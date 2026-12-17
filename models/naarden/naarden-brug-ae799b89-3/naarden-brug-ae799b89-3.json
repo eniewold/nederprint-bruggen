@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        136699.32745,
+        478145.11984
+      ],
+      "axis": [
+        0.99384,
+        -0.11086
+      ],
+      "halfLength": 10.37333,
+      "halfWidth": 6.13684,
+      "height": 44.32305,
+      "gradient": [
+        -0.0032,
+        0
+      ],
+      "minLift": -0.12431,
+      "maxLift": 0.42676
+    },
+    {
+      "centre": [
+        136668.13762,
+        478148.30232
+      ],
+      "axis": [
+        -0.99384,
+        0.11086
+      ],
+      "halfLength": 10.46741,
+      "halfWidth": 7.05963,
+      "height": 44.23727,
+      "gradient": [
+        -0.01144,
+        0
+      ],
+      "minLift": -0.16858,
+      "maxLift": 0.37718
+    },
+    {
+      "centre": [
         136683.81,
         478146.73
       ],
@@ -40,7 +78,7 @@
         -0.110864
       ],
       "halfLength": 2.7,
-      "halfWidth": 6.44,
+      "halfWidth": 5.69,
       "height": 43.081,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.51,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        136673.08,
-        478147.93
-      ],
-      "axis": [
-        -0.993836,
-        0.110864
-      ],
-      "halfLength": 5.4,
-      "halfWidth": 7.94,
-      "height": 44.381,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        136694.54,
-        478145.53
-      ],
-      "axis": [
-        0.993836,
-        -0.110864
-      ],
-      "halfLength": 5.4,
-      "halfWidth": 7.94,
-      "height": 44.381,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -147,7 +147,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map naarden-brug-ae799b89-3 --plaats naarden --punt 136684,478147",
+    "opdracht": "node scripts/bridges/genereer.mjs --map naarden-brug-ae799b89-3 --plaats naarden --punt 136684,478147 --startdek L0004.ae799b89b1c20a8fe0530b29a8c0674b --type ligger --naam naarden-brug-ae799b89-3",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -164,21 +164,74 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.4,
+            "dwars": -2.25,
+            "dip": 0.119,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -5.4,
+            "dwars": 2,
+            "dip": 0.077,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.4,
+            "dwars": -2.25,
+            "dip": 0.051,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.4,
+            "dwars": 2,
+            "dip": 0.009,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 10.8,
       "doorstekend": [
         {
           "gmlId": "W0155.8abeacd5439b75202102191230502675",
           "klasse": "Terrain",
-          "oppervlak": 13229.3,
-          "onderDek": 0,
+          "oppervlak": 4184.1,
+          "onderDek": 0.01,
           "bovenDekOnderkant": 0.51,
           "actie": "verlagen"
         },
         {
           "gmlId": "W0155.8abeacd5439b75202102190943321567",
           "klasse": "Terrain",
-          "oppervlak": 7140.9,
-          "onderDek": 0,
+          "oppervlak": 1260.2,
+          "onderDek": 0.01,
           "bovenDekOnderkant": 0.41,
           "actie": "verlagen"
         }
@@ -191,6 +244,6 @@
     "waarschuwingen": [
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

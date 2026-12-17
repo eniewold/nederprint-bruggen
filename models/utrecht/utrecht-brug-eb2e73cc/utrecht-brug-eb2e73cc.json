@@ -13,7 +13,7 @@
     0.685607
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 45.344,
+  "groundHeight": 45.342,
   "groundSamplePoints": [
     [
       -7.9,
@@ -31,22 +31,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        132099.58,
-        459648.28
+        132100.17426,
+        459657.82613
       ],
       "axis": [
-        0.727972,
-        -0.685607
+        0.72797,
+        -0.68561
       ],
-      "halfLength": 7.9,
-      "halfWidth": 11.41,
-      "height": 45.36,
+      "halfLength": 1.9542,
+      "halfWidth": 2.38538,
+      "height": 45.32141,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.35497,
+      "maxLift": 2.01364
+    },
+    {
+      "centre": [
+        132097.51798,
+        459654.9166
+      ],
+      "axis": [
+        0.72797,
+        -0.68561
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.32141,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 0.34393,
+      "maxLift": 0.46393
+    },
+    {
+      "centre": [
+        132096.11836,
+        459656.17204
+      ],
+      "axis": [
+        0.72797,
+        -0.68561
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.32141,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 1.07909,
+      "maxLift": 1.19909
+    },
+    {
+      "centre": [
+        132098.03276,
+        459654.14168
+      ],
+      "axis": [
+        0.72797,
+        -0.68561
+      ],
+      "halfLength": 1.03262,
+      "halfWidth": 0.12294,
+      "height": 45.32141,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 0.12429,
+      "maxLift": 0.38982
     },
     {
       "centre": [
@@ -59,9 +116,9 @@
       ],
       "halfLength": 7.9,
       "halfWidth": 11.41,
-      "height": 45.352,
+      "height": 45.344,
       "gradient": [
-        -0.00098,
+        -0.00031,
         0
       ],
       "minLift": 0.05,
@@ -127,7 +184,7 @@
       "naam": "utrecht-brug-eb2e73cc",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-eb2e73cc --plaats utrecht --punt 132088,459659 --startdek L0004.eb2e73cc8e9f4c288ca01b85579605bd --type ligger --naam utrecht-brug-eb2e73cc",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -141,16 +198,84 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 3,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -7.89,
+            "dwars": -6.4,
+            "dip": 0,
+            "sprong": 0.049,
+            "dwarsverschil": 0.085,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -7.87,
+            "dwars": 5.41,
+            "dip": 0.194,
+            "sprong": 0.192,
+            "dwarsverschil": 0.004,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -7.88,
+            "dwars": 1.12,
+            "dip": 0.205,
+            "sprong": 0.2,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.87,
+            "dwars": -6.4,
+            "dip": 0,
+            "sprong": 0.028,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.89,
+            "dwars": 5.4,
+            "dip": 0,
+            "sprong": 0,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.88,
+            "dwars": 1.11,
+            "dip": 0,
+            "sprong": 0,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 4
+          }
+        ]
+      },
       "oprithelling": 15.8,
       "doorstekend": [],
       "opritHoogtes": [
-        45.36,
-        45.344
+        45.346,
+        45.342
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

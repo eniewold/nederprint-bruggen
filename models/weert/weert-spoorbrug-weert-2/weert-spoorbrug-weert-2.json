@@ -37,6 +37,101 @@
   "terrainCorrections": [
     {
       "centre": [
+        175571.825,
+        362342.90692
+      ],
+      "axis": [
+        0.99493,
+        -0.10057
+      ],
+      "halfLength": 14.93518,
+      "halfWidth": 8.2557,
+      "height": 84.05962,
+      "gradient": [
+        0.00312,
+        -0.00445
+      ],
+      "minLift": -0.52789,
+      "maxLift": 0.62761
+    },
+    {
+      "centre": [
+        175555.30219,
+        362338.70766
+      ],
+      "axis": [
+        0.99493,
+        -0.10057
+      ],
+      "halfLength": 0.12663,
+      "halfWidth": 0.1236,
+      "height": 84.03561,
+      "gradient": [
+        0.00312,
+        -0.00445
+      ],
+      "minLift": -0.3829,
+      "maxLift": -0.2608
+    },
+    {
+      "centre": [
+        175474.06062,
+        362353.62063
+      ],
+      "axis": [
+        -0.99493,
+        0.10057
+      ],
+      "halfLength": 10.52751,
+      "halfWidth": 6.7315,
+      "height": 83.74846,
+      "gradient": [
+        -0.04,
+        0.05779
+      ],
+      "minLift": -0.5322,
+      "maxLift": 3.2406
+    },
+    {
+      "centre": [
+        175460.62369,
+        362347.61148
+      ],
+      "axis": [
+        -0.99493,
+        0.10057
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 83.6615,
+      "gradient": [
+        -0.04,
+        0.05779
+      ],
+      "minLift": -0.56072,
+      "maxLift": -0.44072
+    },
+    {
+      "centre": [
+        175484.95925,
+        362358.14403
+      ],
+      "axis": [
+        -0.99493,
+        0.10057
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 83.84056,
+      "gradient": [
+        -0.04,
+        0.05779
+      ],
+      "minLift": 3.53572,
+      "maxLift": 3.65572
+    },
+    {
+      "centre": [
         175453.59,
         362354.19
       ],
@@ -116,19 +211,41 @@
       "osm": {
         "id": "relation/7813720",
         "tags": {
+          "axle_load": "22.5",
           "bridge": "yes",
-          "foot": "yes",
-          "highway": "cycleway",
-          "layer": "1",
-          "oneway": "no",
-          "zone:traffic": "NL:urban",
           "bridge:material": "steel",
+          "bridge:name": "Spoorbrug Weert",
           "bridge:structure": "beam",
-          "man_made": "bridge",
+          "description": "Weert",
+          "electrified": "contact_line",
+          "frequency": "0",
+          "gauge": "1435",
+          "layer": "1",
+          "loading_gauge": "TSI_GB",
+          "maxspeed": "100",
           "name": "Spoorbrug Weert",
-          "start_date": "1913",
+          "name:de": "Eiserner Rhein",
+          "name:en": "Iron Rhine",
+          "name:fr": "Rhin d'acier",
+          "name:nl": "IJzeren Rijn",
+          "operator": "ProRail",
+          "passenger_lines": "2",
+          "railway": "rail",
+          "railway:atb": "yes",
+          "railway:maximum_current": "4000",
+          "railway:track_class": "D4",
+          "railway:traffic_mode": "mixed",
+          "ref": "518",
+          "ref:ProRailID": "2881926.0",
+          "ref:ProRailSpoortak": "518_101V_62.7",
+          "source": "ProRail",
+          "source:date": "2014-01-03",
+          "usage": "main",
+          "voltage": "1500",
           "wikidata": "Q21116727",
-          "wikipedia": "nl:Spoorbrug Weert"
+          "wikipedia": "nl:Spoorbrug Weert",
+          "man_made": "bridge",
+          "start_date": "1913"
         }
       },
       "fis": {
@@ -143,7 +260,7 @@
     "type": "ligger",
     "doorvaarthoogte": 5.369999999999997,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,360000,180000,380000 --run nl-8_3 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map weert-spoorbrug-weert-2 --plaats weert --punt 175515,362348 --startdek L0004.5854441d9f9546d9bbf98a467f0ba0f7 --type ligger --naam \"Spoorbrug Weert\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -160,6 +277,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -31.25,
+            "dwars": 3.9,
+            "dip": 0.326,
+            "sprong": 0.104,
+            "dwarsverschil": 0.139,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -40.7,
+            "dwars": -2.64,
+            "dip": 0.236,
+            "sprong": 0.104,
+            "dwarsverschil": 0.139,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 50.05,
+            "dwars": 3.78,
+            "dip": 0.021,
+            "sprong": 0.03,
+            "dwarsverschil": 0.011,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 40.79,
+            "dwars": -2.72,
+            "dip": 0.012,
+            "sprong": 0.084,
+            "dwarsverschil": 0.064,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -168,6 +338,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

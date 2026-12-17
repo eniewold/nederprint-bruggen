@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        188122.07181,
+        444301.10937
+      ],
+      "axis": [
+        0.91928,
+        0.39361
+      ],
+      "halfLength": 11.87135,
+      "halfWidth": 5.87375,
+      "height": 69.18251,
+      "gradient": [
+        -0.0055,
+        0.00008
+      ],
+      "minLift": -0.25417,
+      "maxLift": 3.57528
+    },
+    {
+      "centre": [
+        188096.9046,
+        444290.99513
+      ],
+      "axis": [
+        -0.91928,
+        -0.39361
+      ],
+      "halfLength": 8.71071,
+      "halfWidth": 6.37034,
+      "height": 68.91457,
+      "gradient": [
+        -0.03869,
+        -0.00015
+      ],
+      "minLift": -0.50703,
+      "maxLift": 3.13867
+    },
+    {
+      "centre": [
         188108.11,
         444295.24
       ],
@@ -38,52 +76,14 @@
         0.393614
       ],
       "halfLength": 1.76,
-      "halfWidth": 7.28,
+      "halfWidth": 6.53,
       "height": 67.971,
       "gradient": [
         0,
         0
       ],
-      "minLift": -5.68,
+      "minLift": -5.64,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        188101.73,
-        444292.51
-      ],
-      "axis": [
-        -0.919276,
-        -0.393614
-      ],
-      "halfLength": 3.52,
-      "halfWidth": 8.78,
-      "height": 69.256,
-      "gradient": [
-        -0.00442,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        188114.67,
-        444298.05
-      ],
-      "axis": [
-        0.919276,
-        0.393614
-      ],
-      "halfLength": 3.52,
-      "halfWidth": 8.78,
-      "height": 69.271,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -104,7 +104,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,440000,200000,460000 --run nl-9_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map arnhem-brug-af423920 --plaats arnhem --punt 188108,444295 --startdek L0004.af4239201fe5402d9f98e01e8def4f05 --type ligger --naam arnhem-brug-af423920",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,14 +118,67 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.4,
+            "dwars": 2.17,
+            "dip": 0.273,
+            "sprong": 0.035,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.38,
+            "dwars": -1.86,
+            "dip": 0,
+            "sprong": 0.035,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.55,
+            "dwars": 2.18,
+            "dip": 0.11,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.49,
+            "dwars": -1.85,
+            "dip": 0,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 7,
       "doorstekend": [
         {
           "gmlId": "G0202.2af034b7b77212c4e05343604191f184",
           "klasse": "Road",
-          "oppervlak": 39140.2,
+          "oppervlak": 7534.9,
           "onderDek": 0,
-          "bovenDekOnderkant": 4.68,
+          "bovenDekOnderkant": 4.64,
           "actie": "verlagen"
         }
       ],
@@ -138,6 +191,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

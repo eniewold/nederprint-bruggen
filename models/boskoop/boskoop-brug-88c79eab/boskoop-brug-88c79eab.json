@@ -35,60 +35,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        104302.76,
-        455258.25
+        104305.19145,
+        455255.07884
       ],
       "axis": [
-        -0.108011,
+        -0.10801,
         -0.99415
       ],
-      "halfLength": 3.3,
-      "halfWidth": 4.86,
-      "height": 41.738,
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 43.01321,
       "gradient": [
-        0,
+        -0.00481,
         0
       ],
-      "minLift": -1.98,
-      "maxLift": -0.01
+      "minLift": 1.1608,
+      "maxLift": 1.2808
     },
     {
       "centre": [
-        104304.2,
-        455271.46
+        104302.76724,
+        455263.17218
       ],
       "axis": [
-        0.108011,
+        0.10801,
         0.99415
       ],
-      "halfLength": 6.64,
-      "halfWidth": 6.36,
-      "height": 43.038,
+      "halfLength": 2.20407,
+      "halfWidth": 2.57465,
+      "height": 42.92945,
       "gradient": [
-        0,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.45572,
+      "maxLift": 1.49747
     },
     {
       "centre": [
-        104301.33,
-        455245.06
+        104304.07204,
+        455265.81856
       ],
       "axis": [
-        -0.108011,
-        -0.99415
+        0.10801,
+        0.99415
       ],
-      "halfLength": 6.64,
-      "halfWidth": 6.36,
-      "height": 43.031,
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 42.81857,
       "gradient": [
-        -0.00111,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.54309,
+      "maxLift": -0.42309
     }
   ],
   "generated": {
@@ -157,7 +157,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,440000,120000,460000 --run nl-5_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map boskoop-brug-88c79eab --plaats boskoop --punt 104303,455258 --startdek L0004.88c79eab96b04ddd9be24bcf1902cde6 --type ligger --naam boskoop-brug-88c79eab",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -174,25 +174,51 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.79,
+            "dwars": -0.64,
+            "dip": 0.155,
+            "sprong": 0.26,
+            "dwarsverschil": 0.352,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.85,
+            "dwars": -0.64,
+            "dip": 0.037,
+            "sprong": 0.03,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 13.3,
-      "doorstekend": [
-        {
-          "gmlId": "L0004.eaff8d31aa4f49b781d8ea91e88cdc75",
-          "klasse": "Road",
-          "oppervlak": 5294.8,
-          "onderDek": 0,
-          "bovenDekOnderkant": 0.98,
-          "actie": "verlagen"
-        }
-      ],
+      "doorstekend": [],
       "opritHoogtes": [
         43.038,
         43.024
       ]
     },
     "waarschuwingen": [
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

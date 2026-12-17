@@ -30,41 +30,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        98523.91,
-        454364.11
+        98532.14372,
+        454400.74823
       ],
       "axis": [
-        -0.222399,
-        -0.974956
+        0.2224,
+        0.97496
       ],
-      "halfLength": 8.66,
-      "halfWidth": 9.63,
-      "height": 43.182,
+      "halfLength": 8.21127,
+      "halfWidth": 4.41931,
+      "height": 43.09011,
       "gradient": [
-        0,
+        -0.00575,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.18408,
+      "maxLift": 0.19074
     },
     {
       "centre": [
-        98531.62,
-        454397.88
+        98525.54498,
+        454392.11342
       ],
       "axis": [
-        0.222399,
-        0.974956
+        0.2224,
+        0.97496
       ],
-      "halfLength": 8.66,
-      "halfWidth": 9.63,
-      "height": 43.182,
+      "halfLength": 1.79938,
+      "halfWidth": 0.13274,
+      "height": 43.14694,
       "gradient": [
-        -0.00001,
+        -0.00575,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.06595,
+      "maxLift": 0.21491
+    },
+    {
+      "centre": [
+        98534.47396,
+        454389.9737
+      ],
+      "axis": [
+        0.2224,
+        0.97496
+      ],
+      "halfLength": 1.69164,
+      "halfWidth": 0.12818,
+      "height": 43.14754,
+      "gradient": [
+        -0.00575,
+        0
+      ],
+      "minLift": 0.06872,
+      "maxLift": 0.19999
+    },
+    {
+      "centre": [
+        98525.45575,
+        454370.74426
+      ],
+      "axis": [
+        -0.2224,
+        -0.97496
+      ],
+      "halfLength": 1.99724,
+      "halfWidth": 4.72927,
+      "height": 43.14037,
+      "gradient": [
+        -0.0088,
+        0
+      ],
+      "minLift": -0.05596,
+      "maxLift": 1.15112
     }
   ],
   "generated": {
@@ -102,8 +140,8 @@
           "railway:track_class": "D2",
           "railway:traffic_mode": "passenger",
           "ref": "166",
-          "ref:ProRailID": "2893244.0",
-          "ref:ProRailSpoortak": "114_393AL_54.0",
+          "ref:ProRailID": "2893433.0",
+          "ref:ProRailSpoortak": "114_393BV_53.9",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -117,7 +155,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map benthuizen-brug-22783ad2 --plaats benthuizen --punt 98528,454381 --startdek L0004.22783ad2c16e42a2b6afad305f161ee2 --type ligger --naam HSL-Zuid",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -134,6 +172,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.65,
+            "dwars": -2.76,
+            "dip": 0.077,
+            "sprong": 0.027,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.66,
+            "dwars": 2.73,
+            "dip": 0.056,
+            "sprong": 0.027,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.66,
+            "dwars": -2.66,
+            "dip": 0.072,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.65,
+            "dwars": 2.83,
+            "dip": 0.074,
+            "sprong": 0.026,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 17.3,
       "doorstekend": [],
       "opritHoogtes": [
@@ -144,6 +235,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

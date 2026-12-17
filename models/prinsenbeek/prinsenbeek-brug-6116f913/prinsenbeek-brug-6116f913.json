@@ -39,6 +39,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        110050.3603,
+        400774.19039
+      ],
+      "axis": [
+        0.99648,
+        -0.08381
+      ],
+      "halfLength": 6.48144,
+      "halfWidth": 6.5854,
+      "height": 49.0693,
+      "gradient": [
+        -0.01307,
+        -0.00006
+      ],
+      "minLift": -0.1454,
+      "maxLift": 0.25772
+    },
+    {
+      "centre": [
         110037.87,
         400768.07
       ],
@@ -51,25 +70,6 @@
       "height": 49.177,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        110046.58,
-        400767.34
-      ],
-      "axis": [
-        0.996481,
-        -0.083815
-      ],
-      "halfLength": 3,
-      "halfWidth": 24.62,
-      "height": 49.167,
-      "gradient": [
-        -0.00329,
         0
       ],
       "minLift": 0.05,
@@ -135,7 +135,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map prinsenbeek-brug-6116f913 --plaats prinsenbeek --punt 110042,400768 --startdek L0004.6116f913af184aa5befe8f9f3664f4ef --type ligger --naam prinsenbeek-brug-6116f913",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -152,6 +152,91 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -1.23,
+            "dwars": -3.95,
+            "dip": 0.144,
+            "sprong": 0.117,
+            "dwarsverschil": 0.022,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -1.3,
+            "dwars": 9.23,
+            "dip": 0.045,
+            "sprong": 0.036,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -1.28,
+            "dwars": 5.21,
+            "dip": 0.091,
+            "sprong": 0.069,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -1.21,
+            "dwars": -8.84,
+            "dip": 0.105,
+            "sprong": 0.14,
+            "dwarsverschil": 0.022,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.27,
+            "dwars": -3.94,
+            "dip": 0.076,
+            "sprong": 0.09,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.2,
+            "dwars": 9.23,
+            "dip": 0.045,
+            "sprong": 0.028,
+            "dwarsverschil": 0.014,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.22,
+            "dwars": 5.21,
+            "dip": 0.054,
+            "sprong": 0.028,
+            "dwarsverschil": 0.016,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.29,
+            "dwars": -8.89,
+            "dip": 0.114,
+            "sprong": 0.144,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -160,6 +245,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

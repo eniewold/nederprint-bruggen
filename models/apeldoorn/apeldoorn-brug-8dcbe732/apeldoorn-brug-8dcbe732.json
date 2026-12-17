@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        193978.51569,
+        468983.33028
+      ],
+      "axis": [
+        -0.80501,
+        -0.59326
+      ],
+      "halfLength": 12.01669,
+      "halfWidth": 5.74696,
+      "height": 61.06456,
+      "gradient": [
+        -0.00043,
+        0.00021
+      ],
+      "minLift": -0.11132,
+      "maxLift": 3.8582
+    },
+    {
+      "centre": [
         194001.94,
         468999.15
       ],
@@ -37,34 +56,15 @@
         0.80501,
         0.593261
       ],
-      "halfLength": 19.37,
-      "halfWidth": 12.43,
-      "height": 59.814,
+      "halfLength": 13.86,
+      "halfWidth": 11.68,
+      "height": 59.73829629837772,
       "gradient": [
-        0,
+        -0.00302204683368378,
         0
       ],
       "minLift": -1.95,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        193971.86,
-        468976.98
-      ],
-      "axis": [
-        -0.80501,
-        -0.593261
-      ],
-      "halfLength": 12,
-      "halfWidth": 13.93,
-      "height": 61.114,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -77,9 +77,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 13.93,
-      "height": 61.039,
+      "height": 60.925779769088656,
       "gradient": [
-        -0.00632,
+        -0.0030235215288551367,
         0
       ],
       "minLift": 0.05,
@@ -104,7 +104,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,460000,200000,480000 --run nl-9_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map apeldoorn-brug-8dcbe732 --plaats apeldoorn --punt 194002,468999 --startdek L0004.8dcbe732f57e44868cd66d6e5de6e990 --type ligger --naam apeldoorn-brug-8dcbe732",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,12 +118,61 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -20.14,
+            "dwars": -1.01,
+            "dip": 0.06,
+            "sprong": 0.032,
+            "dwarsverschil": 0.032,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -18.12,
+            "dwars": 3.11,
+            "dip": 0.029,
+            "sprong": 0.026,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.12,
+            "dwars": -1.27,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 21.22,
+            "dwars": 3.1,
+            "dip": 0,
+            "sprong": 0.018,
+            "dwarsverschil": 0.021,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.4d3fa8c210714fb28ecd1e958537b734",
           "klasse": "Road",
-          "oppervlak": 19924.2,
+          "oppervlak": 3292.6,
           "onderDek": 0,
           "bovenDekOnderkant": 0.95,
           "actie": "verlagen"
@@ -139,6 +188,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

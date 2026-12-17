@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        235401.53105,
+        502847.25114
+      ],
+      "axis": [
+        0.70786,
+        0.70635
+      ],
+      "halfLength": 8.57955,
+      "halfWidth": 4.48195,
+      "height": 51.80971,
+      "gradient": [
+        -0.00269,
+        0
+      ],
+      "minLift": -0.3502,
+      "maxLift": 0.71696
+    },
+    {
+      "centre": [
+        235396.36108,
+        502838.58583
+      ],
+      "axis": [
+        0.70786,
+        0.70635
+      ],
+      "halfLength": 0.12652,
+      "halfWidth": 0.1232,
+      "height": 51.83605,
+      "gradient": [
+        -0.00269,
+        0
+      ],
+      "minLift": 0.09607,
+      "maxLift": 0.78056
+    },
+    {
+      "centre": [
+        235382.82823,
+        502829.81623
+      ],
+      "axis": [
+        -0.70786,
+        -0.70635
+      ],
+      "halfLength": 10.86422,
+      "halfWidth": 3.91065,
+      "height": 51.80522,
+      "gradient": [
+        -0.00304,
+        0
+      ],
+      "minLift": -0.32702,
+      "maxLift": 1.31466
+    },
+    {
+      "centre": [
         235392.24,
         502838.86
       ],
@@ -39,8 +96,8 @@
         0.70786,
         0.706353
       ],
-      "halfLength": 2.77,
-      "halfWidth": 6.66,
+      "halfLength": 2.16,
+      "halfWidth": 4.66,
       "height": 50.559,
       "gradient": [
         0,
@@ -48,44 +105,6 @@
       ],
       "minLift": -1.7,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        235384.38,
-        502831.02
-      ],
-      "axis": [
-        -0.70786,
-        -0.706353
-      ],
-      "halfLength": 5.54,
-      "halfWidth": 8.16,
-      "height": 51.859,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        235400.08,
-        502846.68
-      ],
-      "axis": [
-        0.70786,
-        0.706353
-      ],
-      "halfLength": 5.54,
-      "halfWidth": 8.16,
-      "height": 51.857,
-      "gradient": [
-        -0.00048,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -142,7 +161,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map beerzerveld-brug-2b34c384 --plaats beerzerveld --punt 235392,502839",
+    "opdracht": "node scripts/bridges/genereer.mjs --map beerzerveld-brug-2b34c384 --plaats beerzerveld --punt 235392,502839 --startdek L0004.2b34c3849dc14d57b6b466129d157a33 --type ligger --naam beerzerveld-brug-2b34c384",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -159,6 +178,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.5,
+            "dwars": -0.12,
+            "dip": 0.053,
+            "sprong": 0.027,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.4,
+            "dwars": -0.24,
+            "dip": 0.039,
+            "sprong": 0.174,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 11.1,
       "doorstekend": [
         {
@@ -179,6 +233,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        92131.01002,
+        463542.33453
+      ],
+      "axis": [
+        -0.64413,
+        -0.76491
+      ],
+      "halfLength": 4.71846,
+      "halfWidth": 15.38128,
+      "height": 47.77386,
+      "gradient": [
+        -0.00647,
+        0.00004
+      ],
+      "minLift": -0.23279,
+      "maxLift": 0.3744
+    },
+    {
+      "centre": [
+        92157.57954,
+        463573.87313
+      ],
+      "axis": [
+        0.64413,
+        0.76491
+      ],
+      "halfLength": 3.28036,
+      "halfWidth": 15.37454,
+      "height": 47.83101,
+      "gradient": [
+        0.00891,
+        -0.00002
+      ],
+      "minLift": -0.45235,
+      "maxLift": 0.31557
+    },
+    {
+      "centre": [
         92144.66,
         463558.6
       ],
@@ -40,7 +78,7 @@
         -0.764912
       ],
       "halfLength": 10.86,
-      "halfWidth": 14.58,
+      "halfWidth": 13.83,
       "height": 46.528,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.54,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        92163.25,
-        463580.67
-      ],
-      "axis": [
-        0.644135,
-        0.764912
-      ],
-      "halfLength": 12,
-      "halfWidth": 16.08,
-      "height": 47.828,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        92126.07,
-        463536.52
-      ],
-      "axis": [
-        -0.644135,
-        -0.764912
-      ],
-      "halfLength": 12,
-      "halfWidth": 16.08,
-      "height": 47.824,
-      "gradient": [
-        -0.00035,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -140,7 +140,7 @@
       "naam": "Doctor Lelyviaduct",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 90100,459364,95921,466645 --run leiden-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leiden-doctor-lelyviaduct --plaats leiden --punt 92145,463559 --startdek L0004.daeef7af3bbf40008a7fd666e6369de2 --type ligger --naam \"Doctor Lelyviaduct\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -154,6 +154,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -16.82,
+            "dwars": 4.62,
+            "dip": 0.063,
+            "sprong": 0.152,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -16.81,
+            "dwars": 10.61,
+            "dip": 0.075,
+            "sprong": 0.067,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -16.85,
+            "dwars": -10.58,
+            "dip": 0.046,
+            "sprong": 0.059,
+            "dwarsverschil": 0.036,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -16.84,
+            "dwars": -4.59,
+            "dip": 0.044,
+            "sprong": 0.174,
+            "dwarsverschil": 0.05,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.8,
+            "dwars": 4.57,
+            "dip": 0.054,
+            "sprong": 0.272,
+            "dwarsverschil": 0.024,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.84,
+            "dwars": 10.57,
+            "dip": 0.051,
+            "sprong": 0.135,
+            "dwarsverschil": 0.108,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.7,
+            "dwars": -10.62,
+            "dip": 0.07,
+            "sprong": 0.268,
+            "dwarsverschil": 0.049,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.74,
+            "dwars": -4.63,
+            "dip": 0.059,
+            "sprong": 0.276,
+            "dwarsverschil": 0.163,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -191,6 +280,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "3 PDOK-vorm(en) door het dek: 2 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -35,6 +35,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        159885.27537,
+        384561.58598
+      ],
+      "axis": [
+        -0.63796,
+        0.77007
+      ],
+      "halfLength": 8.35458,
+      "halfWidth": 4.70662,
+      "height": 67.68328,
+      "gradient": [
+        0.01815,
+        -0.00356
+      ],
+      "minLift": -0.20266,
+      "maxLift": 1.80291
+    },
+    {
+      "centre": [
+        159877.53844,
+        384549.9843
+      ],
+      "axis": [
+        -0.63796,
+        0.77007
+      ],
+      "halfLength": 1.71747,
+      "halfWidth": 4.48416,
+      "height": 67.51975,
+      "gradient": [
+        -0.03803,
+        0.00747
+      ],
+      "minLift": 0.29713,
+      "maxLift": 2.33012
+    },
+    {
+      "centre": [
+        159913.49204,
+        384516.3856
+      ],
+      "axis": [
+        0.63796,
+        -0.77007
+      ],
+      "halfLength": 8.43228,
+      "halfWidth": 11.25458,
+      "height": 67.57036,
+      "gradient": [
+        0.00336,
+        -0.00066
+      ],
+      "minLift": -0.25914,
+      "maxLift": 2.79734
+    },
+    {
+      "centre": [
         159897.68,
         384534.2
       ],
@@ -157,7 +214,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,380000,160000,400000 --run nl-7_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map eindhoven-brug-e5b9b190 --plaats eindhoven --punt 159898,384534 --startdek L0004.e5b9b1903cfc47288ed70f455631f7bb --type ligger --naam eindhoven-brug-e5b9b190",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -171,6 +228,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -18.46,
+            "dwars": -5.75,
+            "dip": 0.035,
+            "sprong": 0.025,
+            "dwarsverschil": 0.017,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -15.95,
+            "dwars": 6.94,
+            "dip": 0,
+            "sprong": 0.025,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -16.8,
+            "dwars": 2.65,
+            "dip": 0,
+            "sprong": 0.025,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -19.26,
+            "dwars": -9.79,
+            "dip": 0,
+            "sprong": 0.025,
+            "dwarsverschil": 0.016,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 22.01,
+            "dwars": -5.88,
+            "dip": 0.022,
+            "sprong": 0.02,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 24.68,
+            "dwars": 7.7,
+            "dip": 0.07,
+            "sprong": 0.043,
+            "dwarsverschil": 0.021,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 23.84,
+            "dwars": 3.42,
+            "dip": 0.047,
+            "sprong": 0.034,
+            "dwarsverschil": 0.021,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 21.21,
+            "dwars": -9.95,
+            "dip": 0,
+            "sprong": 0.02,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 1
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -189,8 +335,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        157997.14487,
+        576003.56863
+      ],
+      "axis": [
+        0.99721,
+        0.07467
+      ],
+      "halfLength": 8.99352,
+      "halfWidth": 3.37713,
+      "height": 42.44258,
+      "gradient": [
+        0.00248,
+        0
+      ],
+      "minLift": -0.39095,
+      "maxLift": 0.15087
+    },
+    {
+      "centre": [
+        157922.00613,
+        575998.29548
+      ],
+      "axis": [
+        -0.99721,
+        -0.07467
+      ],
+      "halfLength": 6.7315,
+      "halfWidth": 3.67518,
+      "height": 42.45623,
+      "gradient": [
+        0.00533,
+        0
+      ],
+      "minLift": -0.3445,
+      "maxLift": 0.01174
+    },
+    {
+      "centre": [
         157958.52,
         576000.67
       ],
@@ -40,7 +78,7 @@
         0.074671
       ],
       "halfLength": 23.93,
-      "halfWidth": 4.63,
+      "halfWidth": 3.88,
       "height": 41.146,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.68,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        157916.71,
-        575997.54
-      ],
-      "axis": [
-        -0.997208,
-        -0.074671
-      ],
-      "halfLength": 12,
-      "halfWidth": 6.13,
-      "height": 42.438,
-      "gradient": [
-        -0.00064,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        158000.33,
-        576003.81
-      ],
-      "axis": [
-        0.997208,
-        0.074671
-      ],
-      "halfLength": 12,
-      "halfWidth": 6.13,
-      "height": 42.446,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -137,7 +137,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,560000,160000,580000 --run nl-7_13 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map harlingen-brug-d7e516c1 --plaats harlingen --punt 157959,576001 --startdek L0004.d7e516c1146542948fe1b2fe733ab746 --type ligger --naam harlingen-brug-d7e516c1",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -151,21 +151,56 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -29.92,
+            "dwars": 0.75,
+            "dip": 0,
+            "sprong": 0.024,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 29.93,
+            "dwars": 0.66,
+            "dip": 0.019,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0002.2df16c608acd419b8ad19957f6baa757",
           "klasse": "Separation",
-          "oppervlak": 192,
-          "onderDek": 0.02,
+          "oppervlak": 96.2,
+          "onderDek": 0.03,
           "bovenDekOnderkant": 0.68,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0002.dbe8107d5cae46b8b5655878951cacc9",
           "klasse": "Separation",
-          "oppervlak": 291.8,
-          "onderDek": 0.02,
+          "oppervlak": 85.6,
+          "onderDek": 0.04,
           "bovenDekOnderkant": 0.6,
           "actie": "verlagen"
         }
@@ -179,6 +214,6 @@
       "geen FIS-brug binnen 35 m",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

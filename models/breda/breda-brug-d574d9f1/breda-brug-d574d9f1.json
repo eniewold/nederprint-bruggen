@@ -34,15 +34,53 @@
   "terrainCorrections": [
     {
       "centre": [
-        113735.1,
-        400941.87
+        113730.62947153716,
+        400941.6236180205
       ],
       "axis": [
         -0.998485,
         -0.055029
       ],
-      "halfLength": 17.11,
+      "halfLength": 12.63268841009421,
       "halfWidth": 18.62,
+      "height": 46.599,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.87,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        113747.10004205453,
+        400953.6970831671
+      ],
+      "axis": [
+        -0.998485,
+        -0.055029
+      ],
+      "halfLength": 4.47731158990579,
+      "halfWidth": 7.471190597196731,
+      "height": 46.599,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.87,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        113748.67789726597,
+        400925.06736500416
+      ],
+      "axis": [
+        -0.998485,
+        -0.055029
+      ],
+      "halfLength": 4.47731158990579,
+      "halfWidth": 1.0956514055514202,
       "height": 46.599,
       "gradient": [
         0,
@@ -121,25 +159,28 @@
       "osm": {
         "id": "way/539929526",
         "tags": {
+          "axle_load": "22.5",
           "bridge": "yes",
           "description": "Breda",
           "electrified": "contact_line",
           "frequency": "0",
           "gauge": "1435",
           "layer": "1",
-          "level": "1",
-          "maxspeed": "80",
+          "loading_gauge": "TSI_GB",
+          "maxspeed": "140",
           "operator": "ProRail",
           "passenger_lines": "4",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:maximum_current": "4000",
+          "railway:track_class": "D4",
+          "railway:traffic_mode": "mixed",
           "ref": "544a",
-          "ref:ProRailID": "2880954.0",
-          "ref:ProRailSpoortak": "544_1135AR_1.3",
-          "service": "yard",
+          "ref:ProRailID": "2880956.0",
+          "ref:ProRailSpoortak": "544_1135BV_1.4",
           "source": "ProRail",
           "source:date": "2014-01-03",
+          "usage": "main",
           "voltage": "1500",
           "bridge:structure": "beam",
           "man_made": "bridge"
@@ -151,7 +192,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map breda-brug-d574d9f1 --plaats breda --punt 113735,400942 --startdek G0758.d574d9f1a39449d2bcde2822fd9d3509 --type ligger --naam breda-brug-d574d9f1",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -165,12 +206,17 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "reden": "gemengd cluster, terreinverlaging begrensd bij spoor",
+        "beschermdeKant": -1
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.e422984d6cf346718cadcb45b83dfa95",
           "klasse": "Road",
-          "oppervlak": 18356.9,
+          "oppervlak": 3299.9,
           "onderDek": 0,
           "bovenDekOnderkant": 0.87,
           "actie": "verlagen"
@@ -191,8 +237,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: gemengd cluster, terreinverlaging begrensd bij spoor"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

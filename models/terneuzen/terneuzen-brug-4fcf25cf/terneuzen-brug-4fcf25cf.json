@@ -36,41 +36,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        47459.82,
-        368716.58
+        47416.84587,
+        368588.12228
       ],
       "axis": [
-        0.295013,
-        0.955493
+        -0.29501,
+        -0.95549
       ],
-      "halfLength": 12,
-      "halfWidth": 9.66,
-      "height": 52.107,
+      "halfLength": 10.92662,
+      "halfWidth": 9.26264,
+      "height": 52.46526,
       "gradient": [
-        -0.00931,
-        0
+        -0.00019,
+        0.00002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.31695,
+      "maxLift": 0.81452
     },
     {
       "centre": [
-        47419.03,
-        368584.46
+        47415.91411,
+        368599.72031
       ],
       "axis": [
-        -0.295013,
-        -0.955493
+        -0.29501,
+        -0.95549
       ],
-      "halfLength": 12,
-      "halfWidth": 9.66,
-      "height": 52.219,
+      "halfLength": 0.12032,
+      "halfWidth": 0.12186,
+      "height": 52.46719,
       "gradient": [
-        0,
-        0
+        -0.00019,
+        0.00002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 1.61827,
+      "maxLift": 1.75148
+    },
+    {
+      "centre": [
+        47426.65313,
+        368594.86971
+      ],
+      "axis": [
+        -0.29501,
+        -0.95549
+      ],
+      "halfLength": 0.13012,
+      "halfWidth": 0.12093,
+      "height": 52.46719,
+      "gradient": [
+        -0.00019,
+        0.00002
+      ],
+      "minLift": 1.25801,
+      "maxLift": 1.391
+    },
+    {
+      "centre": [
+        47457.96722,
+        368723.65032
+      ],
+      "axis": [
+        0.29501,
+        0.95549
+      ],
+      "halfLength": 22.32527,
+      "halfWidth": 7.44098,
+      "height": 51.13299,
+      "gradient": [
+        -0.04,
+        -0.01581
+      ],
+      "minLift": 2.16202,
+      "maxLift": 4.15702
     }
   ],
   "generated": {
@@ -109,7 +147,7 @@
         }
       ],
       "osm": {
-        "id": "way/532423254",
+        "id": "way/532423255",
         "tags": {
           "bridge": "yes",
           "description": "Terneuzen Aansl.",
@@ -117,6 +155,7 @@
           "gauge": "1435",
           "layer": "1",
           "maxspeed": "40",
+          "passenger_lines": "1",
           "railway": "rail",
           "railway:atb": "no",
           "railway:etcs": "no",
@@ -125,11 +164,11 @@
           "railway:pzb": "no",
           "railway:track_class": "D4",
           "ref": "557a",
-          "ref:ProRailID": "2883408.0",
-          "ref:ProRailSpoortak": "557_2L_27.4",
-          "service": "spur",
+          "ref:ProRailID": "2883397.0",
+          "ref:ProRailSpoortak": "131_1R_24.5",
           "source": "ProRail",
-          "source:date": "2014-01-03"
+          "source:date": "2014-01-03",
+          "usage": "industrial"
         }
       },
       "fis": null,
@@ -138,7 +177,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 40000,360000,60000,380000 --run nl-2_3 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map terneuzen-brug-4fcf25cf --plaats terneuzen --punt 47439,368651 --startdek L0004.4fcf25cf603d4cc290ebc62f57a98078 --type ligger --naam terneuzen-brug-4fcf25cf",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -152,6 +191,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -55.74,
+            "dwars": 0.38,
+            "dip": 0.35,
+            "sprong": 0.03,
+            "dwarsverschil": 0.047,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -54.18,
+            "dwars": -3.55,
+            "dip": 0.297,
+            "sprong": 0.037,
+            "dwarsverschil": 0.053,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 56.64,
+            "dwars": 0.33,
+            "dip": 0,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 56.06,
+            "dwars": -4.32,
+            "dip": 0.064,
+            "sprong": 0.021,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -162,6 +254,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

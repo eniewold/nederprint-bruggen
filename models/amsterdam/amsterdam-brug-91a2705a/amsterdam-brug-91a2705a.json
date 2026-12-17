@@ -30,22 +30,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        125629.64,
-        479426.37
+        125624.48054,
+        479435.92831
       ],
       "axis": [
-        0.484155,
-        -0.874982
+        0.48415,
+        -0.87498
       ],
-      "halfLength": 12,
-      "halfWidth": 7.96,
-      "height": 47.23,
+      "halfLength": 1.30759,
+      "halfWidth": 4.9279,
+      "height": 47.23694,
       "gradient": [
-        0,
+        0.02778,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.21863,
+      "maxLift": 0.49233
     },
     {
       "centre": [
@@ -114,7 +114,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,460000,140000,480000 --run nl-6_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-91a2705a --plaats amsterdam --punt 125618,479448 --startdek G0363.91a2705a9eef4c45a8a3bb1aee36563f --type ligger --naam amsterdam-brug-91a2705a",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +128,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.5,
+            "dwars": -1.34,
+            "dip": 0,
+            "sprong": 0.214,
+            "dwarsverschil": 0.196,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.5,
+            "dwars": -1.36,
+            "dip": 5.359,
+            "sprong": 5.921,
+            "dwarsverschil": 3.36,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -137,8 +168,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

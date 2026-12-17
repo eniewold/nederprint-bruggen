@@ -13,7 +13,7 @@
     -0.506787
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 45.33,
+  "groundHeight": 45.331,
   "groundSamplePoints": [
     [
       -7.04,
@@ -30,22 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        121071.56,
-        455241.91
+        121065.57656,
+        455238.28511
       ],
       "axis": [
-        0.862071,
-        0.506787
+        0.86207,
+        0.50679
       ],
-      "halfLength": 7.04,
-      "halfWidth": 5.41,
-      "height": 45.332,
+      "halfLength": 0.41648,
+      "halfWidth": 2.01043,
+      "height": 45.30651,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.91796,
+      "maxLift": 0.25582
+    },
+    {
+      "centre": [
+        121074.20278,
+        455242.40472
+      ],
+      "axis": [
+        0.86207,
+        0.50679
+      ],
+      "halfLength": 9.88469,
+      "halfWidth": 2.83069,
+      "height": 45.41245,
+      "gradient": [
+        0.01086,
+        0
+      ],
+      "minLift": -0.37196,
+      "maxLift": 0.09024
     },
     {
       "centre": [
@@ -60,7 +79,7 @@
       "halfWidth": 5.41,
       "height": 45.331,
       "gradient": [
-        -0.00015,
+        -0.00006,
         0
       ],
       "minLift": 0.05,
@@ -117,7 +136,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,440000,140000,460000 --run nl-6_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map woerden-brug-27743796 --plaats woerden --punt 121059,455235 --startdek L0004.277437967b174814a6fed135a9748837 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -134,16 +153,48 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.84,
+            "dwars": -0.01,
+            "dip": 0.01,
+            "sprong": 0.038,
+            "dwarsverschil": 0.013,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.85,
+            "dwars": 0.07,
+            "dip": 0.024,
+            "sprong": 0.165,
+            "dwarsverschil": 0.143,
+            "ontbrekend": 1
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 14.1,
       "doorstekend": [],
       "opritHoogtes": [
         45.332,
-        45.33
+        45.331
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

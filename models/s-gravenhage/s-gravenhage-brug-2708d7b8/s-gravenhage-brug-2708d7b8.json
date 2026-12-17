@@ -30,22 +30,117 @@
   "terrainCorrections": [
     {
       "centre": [
-        87923.94,
-        452202.67
+        87924.96265,
+        452206.56329
       ],
       "axis": [
-        0.506988,
-        0.861953
+        0.50699,
+        0.86195
       ],
-      "halfLength": 5.83,
-      "halfWidth": 5.69,
-      "height": 45.854,
+      "halfLength": 9.93568,
+      "halfWidth": 5.03071,
+      "height": 45.47756,
       "gradient": [
-        -0.01509,
+        -0.02697,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.05565,
+      "maxLift": 0.68655
+    },
+    {
+      "centre": [
+        87922.86712,
+        452196.42813
+      ],
+      "axis": [
+        0.50699,
+        0.86195
+      ],
+      "halfLength": 0.12668,
+      "halfWidth": 0.22103,
+      "height": 45.74182,
+      "gradient": [
+        -0.02697,
+        0
+      ],
+      "minLift": 2.76159,
+      "maxLift": 2.88269
+    },
+    {
+      "centre": [
+        87923.89201,
+        452195.80717
+      ],
+      "axis": [
+        0.50699,
+        0.86195
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.74224,
+      "gradient": [
+        -0.02697,
+        0
+      ],
+      "minLift": 2.80082,
+      "maxLift": 2.92082
+    },
+    {
+      "centre": [
+        87918.2526,
+        452199.25963
+      ],
+      "axis": [
+        0.50699,
+        0.86195
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.73909,
+      "gradient": [
+        -0.02697,
+        0
+      ],
+      "minLift": 2.87413,
+      "maxLift": 2.99413
+    },
+    {
+      "centre": [
+        87929.79325,
+        452206.3967
+      ],
+      "axis": [
+        0.50699,
+        0.86195
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.41538,
+      "gradient": [
+        -0.02697,
+        0
+      ],
+      "minLift": -0.14109,
+      "maxLift": -0.02109
+    },
+    {
+      "centre": [
+        87934.19022,
+        452217.16516
+      ],
+      "axis": [
+        0.50699,
+        0.86195
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.10493,
+      "gradient": [
+        -0.02697,
+        0
+      ],
+      "minLift": -0.2417,
+      "maxLift": -0.1217
     },
     {
       "centre": [
@@ -58,9 +153,9 @@
       ],
       "halfLength": 5.83,
       "halfWidth": 5.69,
-      "height": 45.942,
+      "height": 46.020287081819916,
       "gradient": [
-        0,
+        0.013876688228147801,
         0
       ],
       "minLift": 0.05,
@@ -82,9 +177,29 @@
         "id": "way/344124963",
         "tags": {
           "bridge": "viaduct",
+          "description": "Rotterdam Kleiweg - Nootdorp Aansl.",
+          "electrified": "contact_line",
+          "frequency": "0",
+          "gauge": "1435",
+          "layer": "1",
+          "maxspeed": "40",
+          "maxspeed:source": "https://www.youtube.com/watch?v=44guXcy3qKU",
+          "name": "Nootdorpboog",
+          "railway": "rail",
+          "railway:atb": "yes",
+          "railway:maximum_current": "4000",
+          "ref": "110",
+          "ref:ProRailID": "2893231.0",
+          "ref:ProRailSpoortak": "565_63V_101.8",
+          "service": "spur",
+          "source": "ProRail",
+          "source:date": "2014-01-03",
+          "usage": "industrial",
+          "voltage": "1500",
+          "wikidata": "Q13901748",
+          "wikipedia": "nl:Nootdorpboog",
           "bridge:structure": "beam",
           "bridge:support": "pier",
-          "layer": "1",
           "man_made": "bridge"
         }
       },
@@ -94,7 +209,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map s-gravenhage-brug-2708d7b8 --plaats s-gravenhage --punt 87918,452193 --startdek L0004.2708d7b8f23d43ca877182058574a2bd --type ligger --naam s-gravenhage-brug-2708d7b8",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -108,6 +223,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.76,
+            "dwars": -0.51,
+            "dip": 0.121,
+            "sprong": 0.036,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.73,
+            "dwars": -0.58,
+            "dip": 0.029,
+            "sprong": 0.072,
+            "dwarsverschil": 0.038,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 6
+          }
+        ]
+      },
       "oprithelling": 11.7,
       "doorstekend": [],
       "opritHoogtes": [
@@ -118,6 +264,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

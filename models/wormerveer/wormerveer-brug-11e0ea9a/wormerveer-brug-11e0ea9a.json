@@ -32,41 +32,155 @@
   "terrainCorrections": [
     {
       "centre": [
-        113805.35,
-        500635.55
-      ],
-      "axis": [
-        -0.93263,
-        0.360834
-      ],
-      "halfLength": 3.34,
-      "halfWidth": 7.52,
-      "height": 43.597,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        113817.81,
-        500630.73
+        113816.2417,
+        500632.03388
       ],
       "axis": [
         0.93263,
-        -0.360834
+        -0.36083
       ],
-      "halfLength": 3.34,
-      "halfWidth": 7.52,
-      "height": 43.594,
+      "halfLength": 2.34916,
+      "halfWidth": 5.65698,
+      "height": 43.54562,
       "gradient": [
-        -0.00085,
-        0
+        -0.01386,
+        -0.00116
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.1297,
+      "maxLift": 0.73177
+    },
+    {
+      "centre": [
+        113818.3328,
+        500625.2009
+      ],
+      "axis": [
+        0.93263,
+        -0.36083
+      ],
+      "halfLength": 0.56889,
+      "halfWidth": 0.14216,
+      "height": 43.49094,
+      "gradient": [
+        -0.01386,
+        -0.00116
+      ],
+      "minLift": 0.01738,
+      "maxLift": 0.17187
+    },
+    {
+      "centre": [
+        113824.53732,
+        500628.75634
+      ],
+      "axis": [
+        0.93263,
+        -0.36083
+      ],
+      "halfLength": 3.52258,
+      "halfWidth": 5.94156,
+      "height": 43.42203,
+      "gradient": [
+        -0.01386,
+        -0.00116
+      ],
+      "minLift": -0.06689,
+      "maxLift": 0.17043
+    },
+    {
+      "centre": [
+        113814.33279,
+        500632.43497
+      ],
+      "axis": [
+        0.93263,
+        -0.36083
+      ],
+      "halfLength": 0.19185,
+      "halfWidth": 0.84677,
+      "height": 43.57268,
+      "gradient": [
+        -0.01386,
+        -0.00116
+      ],
+      "minLift": -0.18016,
+      "maxLift": -0.05127
+    },
+    {
+      "centre": [
+        113814.3282,
+        500632.43113
+      ],
+      "axis": [
+        0.93263,
+        -0.36083
+      ],
+      "halfLength": 0.19642,
+      "halfWidth": 0.84545,
+      "height": 43.57273,
+      "gradient": [
+        -0.01386,
+        -0.00116
+      ],
+      "minLift": -0.20592,
+      "maxLift": -0.07206
+    },
+    {
+      "centre": [
+        113806.31208,
+        500634.56448
+      ],
+      "axis": [
+        -0.93263,
+        0.36083
+      ],
+      "halfLength": 2.58387,
+      "halfWidth": 6.15701,
+      "height": 43.53314,
+      "gradient": [
+        -0.01642,
+        -0.0008
+      ],
+      "minLift": 0.01923,
+      "maxLift": 1.06913
+    },
+    {
+      "centre": [
+        113795.5817,
+        500632.04333
+      ],
+      "axis": [
+        -0.93263,
+        0.36083
+      ],
+      "halfLength": 1.58555,
+      "halfWidth": 0.34989,
+      "height": 43.37879,
+      "gradient": [
+        -0.01642,
+        -0.0008
+      ],
+      "minLift": 0.13234,
+      "maxLift": 0.32133
+    },
+    {
+      "centre": [
+        113800.21223,
+        500643.86895
+      ],
+      "axis": [
+        -0.93263,
+        0.36083
+      ],
+      "halfLength": 5.67437,
+      "halfWidth": 0.51254,
+      "height": 43.3898,
+      "gradient": [
+        -0.01642,
+        -0.0008
+      ],
+      "minLift": -0.16932,
+      "maxLift": 0.11865
     }
   ],
   "generated": {
@@ -99,7 +213,7 @@
           "gauge": "1435",
           "layer": "1",
           "loading_gauge": "TSI_GB",
-          "maxspeed": "110",
+          "maxspeed": "100",
           "name": "Zaanlijn",
           "operator": "ProRail",
           "passenger_lines": "2",
@@ -109,8 +223,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "078",
-          "ref:ProRailID": "2884036.0",
-          "ref:ProRailSpoortak": "078_205BR_64.9",
+          "ref:ProRailID": "2884031.0",
+          "ref:ProRailSpoortak": "078_205AV_64.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -126,7 +240,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,500000,120000,520000 --run nl-5_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map wormerveer-brug-11e0ea9a --plaats wormerveer --punt 113812,500633 --startdek L0004.11e0ea9a147445b680919c5500eeb28f --type ligger --naam Zaanlijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -143,6 +257,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.18,
+            "dwars": 2.24,
+            "dip": 0.16,
+            "sprong": 0.03,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.99,
+            "dwars": -1.79,
+            "dip": 0.154,
+            "sprong": 0.03,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.68,
+            "dwars": 2.37,
+            "dip": 0.105,
+            "sprong": 0.03,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.02,
+            "dwars": -1.66,
+            "dip": 0.115,
+            "sprong": 0.03,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 5
+          }
+        ]
+      },
       "oprithelling": 6.7,
       "doorstekend": [],
       "opritHoogtes": [
@@ -151,6 +318,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

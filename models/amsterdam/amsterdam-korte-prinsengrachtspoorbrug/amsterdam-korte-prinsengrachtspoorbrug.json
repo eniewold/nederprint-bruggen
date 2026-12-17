@@ -114,15 +114,53 @@
   "terrainCorrections": [
     {
       "centre": [
-        121109.36,
-        488458.27
+        121103.65018882406,
+        488461.98459105456
       ],
       "axis": [
         0.838228,
         -0.54532
       ],
-      "halfLength": 118.83,
+      "halfLength": 112.01823616493688,
       "halfWidth": 46.63,
+      "height": 47.073,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -2.23,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        121183.33943353589,
+        488366.56859022315
+      ],
+      "axis": [
+        0.838228,
+        -0.54532
+      ],
+      "halfLength": 6.811763835063118,
+      "halfWidth": 10.105778390353477,
+      "height": 47.073,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -2.23,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        121221.28404370097,
+        488424.8944075221
+      ],
+      "axis": [
+        0.838228,
+        -0.54532
+      ],
+      "halfLength": 6.811763835063118,
+      "halfWidth": 13.571939344035417,
       "height": 47.073,
       "gradient": [
         0,
@@ -510,7 +548,7 @@
         }
       ],
       "osm": {
-        "id": "way/452854566",
+        "id": "way/684680349",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -518,7 +556,7 @@
           "electrified": "contact_line",
           "frequency": "0",
           "gauge": "1435",
-          "layer": "2",
+          "layer": "1",
           "level": "1",
           "loading_gauge": "TSI_GB",
           "maxspeed": "60",
@@ -530,18 +568,16 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "passenger",
           "ref": "586",
-          "ref:ProRailID": "2880009.0",
-          "ref:ProRailSpoortak": "586_7AV_80.2",
+          "ref:ProRailID": "2880304.0",
+          "ref:ProRailSpoortak": "525_497AL_79.2",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
           "voltage": "1500",
           "bridge:structure": "beam",
-          "loc_ref": "95",
+          "bridge:type": "viaduct",
           "man_made": "bridge",
-          "wikidata": "Q41711048",
-          "wikimedia_commons": "Category:Brug 95 (in Amsterdam)",
-          "wikipedia": "nl:Brug 95"
+          "name": "Houttuinenspoorbrug"
         }
       },
       "fis": null,
@@ -550,7 +586,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-korte-prinsengrachtspoorbrug --plaats amsterdam --punt 121109,488458 --startdek G0363.0da273c59b3f40b8a67b74bee06cb06c --type ligger --naam \"Korte Prinsengrachtspoorbrug\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -567,6 +603,11 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "reden": "gemengd cluster, terreinverlaging begrensd bij spoor",
+        "beschermdeKant": 1
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -588,8 +629,8 @@
         {
           "gmlId": "L0004.0c1e0f6af549465ea5aa7a11e4150a9d",
           "klasse": "Road",
-          "oppervlak": 95876.4,
-          "onderDek": 0.01,
+          "oppervlak": 42080.9,
+          "onderDek": 0.03,
           "bovenDekOnderkant": 0.87,
           "actie": "verlagen"
         },
@@ -625,8 +666,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "6 PDOK-vorm(en) door het dek: 3 verborgen, 3 verlaagd"
+      "6 PDOK-vorm(en) door het dek: 3 verborgen, 3 verlaagd",
+      "spoorbrug controleren: gemengd cluster, terreinverlaging begrensd bij spoor"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

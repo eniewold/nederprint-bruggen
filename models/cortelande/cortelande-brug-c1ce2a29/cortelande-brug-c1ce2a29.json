@@ -34,6 +34,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        104310.40641,
+        448095.6047
+      ],
+      "axis": [
+        0.03043,
+        0.99954
+      ],
+      "halfLength": 2.10487,
+      "halfWidth": 3.05745,
+      "height": 39.31042,
+      "gradient": [
+        0.0038,
+        0
+      ],
+      "minLift": -0.28886,
+      "maxLift": 0.02104
+    },
+    {
+      "centre": [
+        104309.66486,
+        448078.41852
+      ],
+      "axis": [
+        -0.03043,
+        -0.99954
+      ],
+      "halfLength": 8.79652,
+      "halfWidth": 4.1634,
+      "height": 39.26337,
+      "gradient": [
+        -0.00456,
+        0
+      ],
+      "minLift": -0.0802,
+      "maxLift": 0.2089
+    },
+    {
+      "centre": [
         104310.4,
         448090.29
       ],
@@ -41,8 +79,8 @@
         0.030431,
         0.999537
       ],
-      "halfLength": 3.61,
-      "halfWidth": 4.86,
+      "halfLength": 2.8,
+      "halfWidth": 4.11,
       "height": 38.028,
       "gradient": [
         0,
@@ -50,44 +88,6 @@
       ],
       "minLift": -2.26,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        104309.95,
-        448075.76
-      ],
-      "axis": [
-        -0.030431,
-        -0.999537
-      ],
-      "halfLength": 7.26,
-      "halfWidth": 6.36,
-      "height": 39.327,
-      "gradient": [
-        -0.00004,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        104310.84,
-        448104.8
-      ],
-      "axis": [
-        0.030431,
-        0.999537
-      ],
-      "halfLength": 7.26,
-      "halfWidth": 6.36,
-      "height": 39.328,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -152,7 +152,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,440000,120000,460000 --run nl-5_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map cortelande-brug-c1ce2a29 --plaats cortelande --punt 104310,448090 --startdek L0004.c1ce2a29292a44518b7ff0d891b9be5d --type ligger --naam cortelande-brug-c1ce2a29",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -169,12 +169,47 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.27,
+            "dwars": 0.67,
+            "dip": 0.059,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.28,
+            "dwars": 0.62,
+            "dip": 0.02,
+            "sprong": 0.024,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 14.5,
       "doorstekend": [
         {
           "gmlId": "L0004.ad0095dbf4d347d9bffc24a4d45d9765",
           "klasse": "Forest",
-          "oppervlak": 4382.6,
+          "oppervlak": 588.9,
           "onderDek": 0,
           "bovenDekOnderkant": 1.26,
           "actie": "verlagen"
@@ -182,15 +217,15 @@
         {
           "gmlId": "L0004.0e4cabc015c842c594122aa27cc1ca7c",
           "klasse": "Road",
-          "oppervlak": 15890.1,
+          "oppervlak": 3164,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.96,
+          "bovenDekOnderkant": 0.95,
           "actie": "verlagen"
         },
         {
           "gmlId": "P0028.bb8eb94ec943430ba56d43bee16d8fcd",
           "klasse": "Forest",
-          "oppervlak": 5927.3,
+          "oppervlak": 1246.9,
           "onderDek": 0,
           "bovenDekOnderkant": 0.86,
           "actie": "verlagen"
@@ -198,7 +233,7 @@
         {
           "gmlId": "G1892.508f49af79514d25b2fa07e6a8fd6f34",
           "klasse": "Terrain",
-          "oppervlak": 762.4,
+          "oppervlak": 211.4,
           "onderDek": 0,
           "bovenDekOnderkant": 0.19,
           "actie": "verlagen"
@@ -212,6 +247,6 @@
     "waarschuwingen": [
       "4 PDOK-vorm(en) door het dek: 0 verborgen, 4 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

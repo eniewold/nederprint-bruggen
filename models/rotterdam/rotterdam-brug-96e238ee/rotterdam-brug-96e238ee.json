@@ -32,22 +32,136 @@
   "terrainCorrections": [
     {
       "centre": [
-        86284.5,
-        440446.38
+        86284.46502,
+        440446.52783
       ],
       "axis": [
-        -0.302035,
-        0.953297
+        -0.30203,
+        0.9533
       ],
-      "halfLength": 3,
-      "halfWidth": 8.61,
-      "height": 43.023,
+      "halfLength": 3.40548,
+      "halfWidth": 6.73218,
+      "height": 42.91127,
       "gradient": [
-        -0.00038,
-        0
+        -0.02711,
+        -0.0002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.15373,
+      "maxLift": 0.79783
+    },
+    {
+      "centre": [
+        86284.56321,
+        440467.885
+      ],
+      "axis": [
+        -0.30203,
+        0.9533
+      ],
+      "halfLength": 0.12067,
+      "halfWidth": 0.12557,
+      "height": 42.36139,
+      "gradient": [
+        -0.02711,
+        -0.0002
+      ],
+      "minLift": -0.16842,
+      "maxLift": -0.04725
+    },
+    {
+      "centre": [
+        86289.37356,
+        440444.72673
+      ],
+      "axis": [
+        -0.30203,
+        0.9533
+      ],
+      "halfLength": 0.12023,
+      "halfWidth": 0.12448,
+      "height": 42.99882,
+      "gradient": [
+        -0.02711,
+        -0.0002
+      ],
+      "minLift": 0.91438,
+      "maxLift": 1.03477
+    },
+    {
+      "centre": [
+        86281.92728,
+        440442.31397
+      ],
+      "axis": [
+        -0.30203,
+        0.9533
+      ],
+      "halfLength": 0.12384,
+      "halfWidth": 0.12448,
+      "height": 42.99867,
+      "gradient": [
+        -0.02711,
+        -0.0002
+      ],
+      "minLift": 1.32109,
+      "maxLift": 1.44323
+    },
+    {
+      "centre": [
+        86285.30205,
+        440443.87745
+      ],
+      "axis": [
+        -0.30203,
+        0.9533
+      ],
+      "halfLength": 0.61601,
+      "halfWidth": 6.73085,
+      "height": 42.98662,
+      "gradient": [
+        -0.02711,
+        -0.0002
+      ],
+      "minLift": 1.56041,
+      "maxLift": 2.33741
+    },
+    {
+      "centre": [
+        86279.14047,
+        440441.47209
+      ],
+      "axis": [
+        -0.30203,
+        0.9533
+      ],
+      "halfLength": 0.12243,
+      "halfWidth": 0.12142,
+      "height": 42.99704,
+      "gradient": [
+        -0.02711,
+        -0.0002
+      ],
+      "minLift": 2.35293,
+      "maxLift": 2.48358
+    },
+    {
+      "centre": [
+        86285.65173,
+        440443.52098
+      ],
+      "axis": [
+        -0.30203,
+        0.9533
+      ],
+      "halfLength": 0.15503,
+      "halfWidth": 4.0371,
+      "height": 42.99874,
+      "gradient": [
+        -0.02711,
+        -0.0002
+      ],
+      "minLift": 2.73714,
+      "maxLift": 2.86808
     },
     {
       "centre": [
@@ -126,7 +240,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-brug-96e238ee --plaats rotterdam --punt 86286,440442 --startdek L0004.96e238eed41b48ab89f252f8535f9c3d --type ligger --naam \"Oude Lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -143,6 +257,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -1.59,
+            "dwars": 2.45,
+            "dip": 0.239,
+            "sprong": 0.032,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -1.56,
+            "dwars": -1.63,
+            "dip": 0.162,
+            "sprong": 0.032,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.37,
+            "dwars": 2.45,
+            "dip": 0.406,
+            "sprong": 0.195,
+            "dwarsverschil": 0.082,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.45,
+            "dwars": -1.63,
+            "dip": 0.473,
+            "sprong": 0.308,
+            "dwarsverschil": 0.082,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 7
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -151,8 +314,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

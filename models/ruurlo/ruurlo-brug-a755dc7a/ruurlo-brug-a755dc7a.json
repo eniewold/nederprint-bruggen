@@ -30,41 +30,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        228668.09,
-        454871.52
+        228681.41112,
+        454862.27315
       ],
       "axis": [
-        -0.838287,
-        0.54523
+        0.83829,
+        -0.54523
       ],
-      "halfLength": 5.29,
-      "halfWidth": 5.99,
-      "height": 61.351,
+      "halfLength": 0.47585,
+      "halfWidth": 2.17821,
+      "height": 61.32648,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.27437,
+      "maxLift": 0.65428
     },
     {
       "centre": [
-        228685.84,
-        454859.97
+        228683.07668,
+        454861.36918
       ],
       "axis": [
-        0.838287,
+        0.83829,
         -0.54523
       ],
-      "halfLength": 5.29,
-      "halfWidth": 5.99,
-      "height": 61.351,
+      "halfLength": 1.83839,
+      "halfWidth": 3.27755,
+      "height": 61.32648,
       "gradient": [
-        -0.00006,
+        0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.29136,
+      "maxLift": 0.03311
+    },
+    {
+      "centre": [
+        228672.09967,
+        454868.28705
+      ],
+      "axis": [
+        -0.83829,
+        0.54523
+      ],
+      "halfLength": 0.43506,
+      "halfWidth": 2.17232,
+      "height": 61.32648,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -0.5062,
+      "maxLift": 0.60713
+    },
+    {
+      "centre": [
+        228670.66357,
+        454869.62046
+      ],
+      "axis": [
+        -0.83829,
+        0.54523
+      ],
+      "halfLength": 1.82151,
+      "halfWidth": 3.59987,
+      "height": 61.34223,
+      "gradient": [
+        0.00721,
+        0
+      ],
+      "minLift": -0.39422,
+      "maxLift": 0.02118
+    },
+    {
+      "centre": [
+        228670.78831,
+        454873.26782
+      ],
+      "axis": [
+        -0.83829,
+        0.54523
+      ],
+      "halfLength": 0.1259,
+      "halfWidth": 0.31136,
+      "height": 61.35582,
+      "gradient": [
+        0.00721,
+        0
+      ],
+      "minLift": -0.36657,
+      "maxLift": -0.24407
     }
   ],
   "generated": {
@@ -85,7 +142,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,440000,240000,460000 --run nl-11_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map ruurlo-brug-a755dc7a --plaats ruurlo --punt 228677,454866 --startdek L0004.a755dc7a406c46b88cdee942d462532a --type ligger --naam ruurlo-brug-a755dc7a",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -99,6 +156,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.21,
+            "dwars": -0.53,
+            "dip": 0.013,
+            "sprong": 0.192,
+            "dwarsverschil": 0.064,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.29,
+            "dwars": -0.48,
+            "dip": 0.024,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 1
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 10.6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -107,8 +199,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

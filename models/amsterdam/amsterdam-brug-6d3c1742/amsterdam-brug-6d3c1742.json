@@ -31,22 +31,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        125830.09,
-        479092.88
+        125822.4921,
+        479103.93887
       ],
       "axis": [
-        0.499024,
-        -0.866588
+        0.49902,
+        -0.86659
       ],
-      "halfLength": 12,
-      "halfWidth": 6.45,
-      "height": 47.222,
+      "halfLength": 1.45625,
+      "halfWidth": 3.43454,
+      "height": 47.19184,
       "gradient": [
-        -0.00022,
+        -0.00648,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.05568,
+      "maxLift": 0.15014
     },
     {
       "centre": [
@@ -123,7 +123,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,460000,140000,480000 --run nl-6_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-6d3c1742 --plaats amsterdam --punt 125816,479117 --startdek L0004.6d3c1742faa443fa88688238756585f0 --type ligger --naam amsterdam-brug-6d3c1742",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -137,6 +137,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -13.58,
+            "dwars": 1,
+            "dip": 0.096,
+            "sprong": 0.027,
+            "dwarsverschil": 0.029,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.64,
+            "dwars": 0.97,
+            "dip": 0.013,
+            "sprong": 0.022,
+            "dwarsverschil": 0.036,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -147,6 +178,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

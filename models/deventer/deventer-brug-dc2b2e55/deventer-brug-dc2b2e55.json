@@ -13,15 +13,15 @@
     -0.936937
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 52.004,
+  "groundHeight": 52.225,
   "groundSamplePoints": [
     [
-      -29.19,
-      -2.12
+      -19.19,
+      0
     ],
     [
-      29.19,
-      1.98
+      19.19,
+      0
     ]
   ],
   "replacesTerrain": [
@@ -37,14 +37,14 @@
         0.349498,
         -0.936937
       ],
-      "halfLength": 13.19,
-      "halfWidth": 6.52,
-      "height": 51.079,
+      "halfLength": 10.04,
+      "halfWidth": 5.77,
+      "height": 50.954,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.61,
+      "minLift": -1.73,
       "maxLift": -0.01
     },
     {
@@ -58,9 +58,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 8.02,
-      "height": 52.191,
+      "height": 52.24,
       "gradient": [
-        -0.01561,
+        -0.00123,
         0
       ],
       "minLift": 0.05,
@@ -77,9 +77,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 8.02,
-      "height": 52.229,
+      "height": 52.254,
       "gradient": [
-        -0.0125,
+        0,
         0
       ],
       "minLift": 0.05,
@@ -104,7 +104,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map deventer-brug-dc2b2e55 --plaats deventer --punt 211411,472000 --startdek L0004.dc2b2e55b12a4338a6401129e63c4423 --type ligger --naam deventer-brug-dc2b2e55",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -114,10 +114,53 @@
       "water": null,
       "portaalhoogte": 10.8,
       "opritafstand": [
-        10,
-        10
+        0,
+        0
       ],
-      "spoorhoogteBron": "pdok",
+      "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -16.15,
+            "dwars": 2.04,
+            "dip": 0.199,
+            "sprong": 0.323,
+            "dwarsverschil": 0.313,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -13.06,
+            "dwars": -2.02,
+            "dip": 0.259,
+            "sprong": 0.283,
+            "dwarsverschil": 0.272,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.97,
+            "dwars": 2.08,
+            "dip": 0.29,
+            "sprong": 0.383,
+            "dwarsverschil": 0.404,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.09,
+            "dwars": -1.98,
+            "dip": 0.289,
+            "sprong": 0.311,
+            "dwarsverschil": 0.319,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -125,7 +168,7 @@
           "klasse": "Separation",
           "oppervlak": 12.2,
           "onderDek": 0.45,
-          "bovenDekOnderkant": 0.61,
+          "bovenDekOnderkant": 0.73,
           "actie": "verlagen"
         },
         {
@@ -133,22 +176,21 @@
           "klasse": "Separation",
           "oppervlak": 24.5,
           "onderDek": 0.46,
-          "bovenDekOnderkant": 0.4,
+          "bovenDekOnderkant": 0.52,
           "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
-        52.004,
-        52.079
+        52.225,
+        52.254
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "oprit -: geen ProRail PVS-element op het dekeinde, PDOK-profiel gebruikt",
-      "oprit +: geen ProRail PVS-element op het dekeinde, PDOK-profiel gebruikt",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

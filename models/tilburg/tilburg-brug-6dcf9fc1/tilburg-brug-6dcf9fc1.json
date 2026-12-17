@@ -33,41 +33,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        134534.56,
-        396818.62
+        134473.66423,
+        396822.8574
       ],
       "axis": [
-        0.994622,
-        -0.103572
+        -0.99462,
+        0.10357
       ],
-      "halfLength": 12,
-      "halfWidth": 11.76,
-      "height": 61.448,
+      "halfLength": 3.06541,
+      "halfWidth": 8.31741,
+      "height": 61.25324,
       "gradient": [
-        0,
-        0
+        -0.0336,
+        0.0091
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.48174,
+      "maxLift": 3.422
     },
     {
       "centre": [
-        134464.91,
-        396825.88
+        134483.05255,
+        396833.73787
       ],
       "axis": [
-        -0.994622,
-        0.103572
+        -0.99462,
+        0.10357
       ],
-      "halfLength": 12,
-      "halfWidth": 11.76,
-      "height": 61.444,
+      "halfLength": 0.12228,
+      "halfWidth": 0.12463,
+      "height": 61.42176,
       "gradient": [
-        -0.00037,
-        0
+        -0.0336,
+        0.0091
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.23881,
+      "maxLift": 0.35927
+    },
+    {
+      "centre": [
+        134521.00562,
+        396820.04622
+      ],
+      "axis": [
+        0.99462,
+        -0.10357
+      ],
+      "halfLength": 4.11024,
+      "halfWidth": 9.88005,
+      "height": 61.37721,
+      "gradient": [
+        -0.04,
+        0.0114
+      ],
+      "minLift": 0.29429,
+      "maxLift": 3.26952
     }
   ],
   "generated": {
@@ -104,7 +123,7 @@
           "gauge": "1435",
           "layer": "1",
           "loading_gauge": "TSI_GB",
-          "maxspeed": "80",
+          "maxspeed": "120",
           "operator": "ProRail",
           "passenger_lines": "3",
           "railway": "rail",
@@ -113,8 +132,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "551b",
-          "ref:ProRailID": "2880827.0",
-          "ref:ProRailSpoortak": "551_141V_22.7",
+          "ref:ProRailID": "2880823.0",
+          "ref:ProRailSpoortak": "551_135BV_22.7",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -129,7 +148,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,380000,140000,400000 --run nl-6_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map tilburg-brug-6dcf9fc1 --plaats tilburg --punt 134500,396822 --startdek G0855.6dcf9fc1ef370062e0530a01fa8694cb --type ligger --naam tilburg-brug-6dcf9fc1",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -143,6 +162,77 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 3,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -19.65,
+            "dwars": 2.06,
+            "dip": 0.149,
+            "sprong": 0.041,
+            "dwarsverschil": 0.049,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -20.79,
+            "dwars": -1.93,
+            "dip": 0.117,
+            "sprong": 0.041,
+            "dwarsverschil": 0.049,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -18.51,
+            "dwars": 6.06,
+            "dip": 0.135,
+            "sprong": 0.041,
+            "dwarsverschil": 0.048,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 20.94,
+            "dwars": 2.09,
+            "dip": 0.202,
+            "sprong": 0.039,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 19.86,
+            "dwars": -1.91,
+            "dip": 0.195,
+            "sprong": 0.039,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 22.01,
+            "dwars": 6.06,
+            "dip": 0.19,
+            "sprong": 0.039,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -151,8 +241,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

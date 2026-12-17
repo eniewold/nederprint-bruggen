@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        92948.5,
-        464414.48
+        93073.99909,
+        464557.14928
       ],
       "axis": [
-        -0.649971,
-        -0.759959
+        0.64997,
+        0.75996
       ],
-      "halfLength": 12,
-      "halfWidth": 45.99,
-      "height": 48.471,
+      "halfLength": 12.1308,
+      "halfWidth": 2.63941,
+      "height": 48.44624,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 4.1311,
+      "maxLift": 4.48476
     },
     {
       "centre": [
-        93071.98,
-        464558.86
+        92951.07975,
+        464426.48234
       ],
       "axis": [
-        0.649971,
-        0.759959
+        -0.64997,
+        -0.75996
       ],
-      "halfLength": 12,
-      "halfWidth": 45.99,
-      "height": 48.445,
+      "halfLength": 13.06486,
+      "halfWidth": 2.57126,
+      "height": 47.85352,
       "gradient": [
-        -0.00216,
+        -0.03784,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 1.88337,
+      "maxLift": 4.36119
     }
   ],
   "generated": {
@@ -127,7 +127,7 @@
       "naam": "Joop Walenkamptunnel",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 90100,459364,95921,466645 --run leiden-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leiden-joop-walenkamptunnel --plaats leiden --punt 93011,464487 --startdek L0004.750031f85dff4ab1a8fde18f5f79d560 --type ligger --naam \"Joop Walenkamptunnel\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -141,6 +141,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -69.36,
+            "dwars": 3.77,
+            "dip": 2.216,
+            "sprong": 2.733,
+            "dwarsverschil": 2.733,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 82.13,
+            "dwars": -1.65,
+            "dip": 0,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -150,8 +185,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

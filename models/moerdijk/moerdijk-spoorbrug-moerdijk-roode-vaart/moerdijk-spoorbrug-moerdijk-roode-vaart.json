@@ -46,9 +46,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 4.25,
-      "height": 52.806,
+      "height": 52.587216077134954,
       "gradient": [
-        -0.01354,
+        -0.004812067995575949,
         0
       ],
       "minLift": 0.05,
@@ -65,9 +65,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 4.25,
-      "height": 52.968,
+      "height": 52.94029014975757,
       "gradient": [
-        0,
+        -0.0023114985387972333,
         0
       ],
       "minLift": 0.05,
@@ -151,7 +151,7 @@
     "type": "ligger",
     "doorvaarthoogte": 9.6,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map moerdijk-spoorbrug-moerdijk-roode-vaart --plaats moerdijk --punt 101818,410512 --startdek L0004.1358e92521264b38ad2011dee295cef0 --type ligger --naam \"Spoorbrug Moerdijk (Roode Vaart)\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -159,8 +159,8 @@
       "dekBreedte": 5.7,
       "brugLengte": 243.7,
       "water": [
-        -50.9,
-        41.6
+        -101.9,
+        42.1
       ],
       "portaalhoogte": 5.1,
       "opritafstand": [
@@ -168,6 +168,31 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -121.84,
+            "dwars": -0.61,
+            "dip": 0,
+            "sprong": 0.168,
+            "dwarsverschil": 0.165,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 121.79,
+            "dwars": -0.59,
+            "dip": 0.737,
+            "sprong": 2.304,
+            "dwarsverschil": 0.806,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -175,7 +200,9 @@
         52.968
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

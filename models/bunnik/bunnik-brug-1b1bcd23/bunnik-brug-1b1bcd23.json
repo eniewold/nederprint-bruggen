@@ -30,6 +30,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        141798.4306,
+        452781.49656
+      ],
+      "axis": [
+        0.99852,
+        0.05439
+      ],
+      "halfLength": 0.3908,
+      "halfWidth": 3.87252,
+      "height": 46.93256,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -0.93327,
+      "maxLift": 0.14936
+    },
+    {
+      "centre": [
+        141798.6816,
+        452781.51198
+      ],
+      "axis": [
+        0.99852,
+        0.05439
+      ],
+      "halfLength": 0.13933,
+      "halfWidth": 3.86392,
+      "height": 46.93944,
+      "gradient": [
+        0.01432,
+        0.00005
+      ],
+      "minLift": -0.41004,
+      "maxLift": -0.16404
+    },
+    {
+      "centre": [
+        141789.87706,
+        452781.02812
+      ],
+      "axis": [
+        -0.99852,
+        -0.05439
+      ],
+      "halfLength": 0.42377,
+      "halfWidth": 3.87862,
+      "height": 46.93256,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -1.01406,
+      "maxLift": -0.21189
+    },
+    {
+      "centre": [
+        141783.04672,
+        452780.65843
+      ],
+      "axis": [
+        -0.99852,
+        -0.05439
+      ],
+      "halfLength": 6.66081,
+      "halfWidth": 3.88089,
+      "height": 47.05944,
+      "gradient": [
+        0.01773,
+        0.0001
+      ],
+      "minLift": -0.47972,
+      "maxLift": 0.04329
+    },
+    {
+      "centre": [
         141794.27,
         452779.97
       ],
@@ -37,8 +113,8 @@
         0.99852,
         0.054392
       ],
-      "halfLength": 2.03,
-      "halfWidth": 9.07,
+      "halfLength": 2.02,
+      "halfWidth": 5.82,
       "height": 45.658,
       "gradient": [
         0,
@@ -46,44 +122,6 @@
       ],
       "minLift": -2.61,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        141786.17,
-        452779.53
-      ],
-      "axis": [
-        -0.99852,
-        -0.054392
-      ],
-      "halfLength": 4.05,
-      "halfWidth": 10.57,
-      "height": 46.958,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        141802.36,
-        452780.41
-      ],
-      "axis": [
-        0.99852,
-        0.054392
-      ],
-      "halfLength": 4.05,
-      "halfWidth": 10.57,
-      "height": 46.958,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -107,7 +145,7 @@
       "naam": "bunnik-brug-1b1bcd23",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map bunnik-brug-1b1bcd23 --plaats bunnik --punt 141794,452780 --startdek L0004.1b1bcd233ba143fd9fc714fbef2b02e3 --type ligger --naam bunnik-brug-1b1bcd23",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -121,6 +159,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.02,
+            "dwars": 3.25,
+            "dip": 0,
+            "sprong": 0.351,
+            "dwarsverschil": 0.282,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4,
+            "dwars": -0.7,
+            "dip": 0.003,
+            "sprong": 0.134,
+            "dwarsverschil": 0.042,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4,
+            "dwars": 3.25,
+            "dip": 0.017,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.02,
+            "dwars": -0.7,
+            "dip": 0.021,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 8.1,
       "doorstekend": [
         {
@@ -139,8 +230,9 @@
     },
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

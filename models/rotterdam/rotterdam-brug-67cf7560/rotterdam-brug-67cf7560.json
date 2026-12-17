@@ -34,6 +34,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        96226.64432,
+        440417.6985
+      ],
+      "axis": [
+        0.97783,
+        0.20938
+      ],
+      "halfLength": 4.95416,
+      "halfWidth": 8.67516,
+      "height": 42.5967,
+      "gradient": [
+        -0.0235,
+        0.00272
+      ],
+      "minLift": 0.03495,
+      "maxLift": 0.51301
+    },
+    {
+      "centre": [
+        96221.81244,
+        440407.21193
+      ],
+      "axis": [
+        0.97783,
+        0.20938
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 42.73417,
+      "gradient": [
+        -0.0235,
+        0.00272
+      ],
+      "minLift": 0.31517,
+      "maxLift": 0.43517
+    },
+    {
+      "centre": [
+        96156.29823,
+        440402.13773
+      ],
+      "axis": [
+        -0.97783,
+        -0.20938
+      ],
+      "halfLength": 10.55784,
+      "halfWidth": 9.45845,
+      "height": 42.60215,
+      "gradient": [
+        -0.01158,
+        0.00129
+      ],
+      "minLift": -0.12177,
+      "maxLift": 0.21425
+    },
+    {
+      "centre": [
+        96166.41261,
+        440413.45808
+      ],
+      "axis": [
+        -0.97783,
+        -0.20938
+      ],
+      "halfLength": 0.12363,
+      "halfWidth": 0.12998,
+      "height": 42.73259,
+      "gradient": [
+        -0.01158,
+        0.00129
+      ],
+      "minLift": 0.07607,
+      "maxLift": 0.214
+    },
+    {
+      "centre": [
         96194.4,
         440408.3
       ],
@@ -42,7 +118,7 @@
         0.20938
       ],
       "halfLength": 24.3,
-      "halfWidth": 16.38,
+      "halfWidth": 15.63,
       "height": 41.457,
       "gradient": [
         0,
@@ -50,44 +126,6 @@
       ],
       "minLift": -1.73,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        96153.04,
-        440399.45
-      ],
-      "axis": [
-        -0.977834,
-        -0.20938
-      ],
-      "halfLength": 12,
-      "halfWidth": 17.88,
-      "height": 42.753,
-      "gradient": [
-        -0.00039,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        96235.77,
-        440417.16
-      ],
-      "axis": [
-        0.977834,
-        0.20938
-      ],
-      "halfLength": 12,
-      "halfWidth": 17.88,
-      "height": 42.757,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -159,7 +197,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-brug-67cf7560 --plaats rotterdam --punt 96194,440408 --startdek L0004.67cf756052ed4f259c9a646387db5bfe --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -173,6 +211,77 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 3,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -27.28,
+            "dwars": 2.16,
+            "dip": 0.111,
+            "sprong": 0.029,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -26.78,
+            "dwars": 6.65,
+            "dip": 0.172,
+            "sprong": 0.029,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -27.79,
+            "dwars": -2.44,
+            "dip": 0.084,
+            "sprong": 0.029,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 27.69,
+            "dwars": 2.18,
+            "dip": 0.136,
+            "sprong": 0.034,
+            "dwarsverschil": 0.018,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 28.21,
+            "dwars": 6.68,
+            "dip": 0.169,
+            "sprong": 0.034,
+            "dwarsverschil": 0.018,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 27.16,
+            "dwars": -2.42,
+            "dip": 0.172,
+            "sprong": 0.034,
+            "dwarsverschil": 0.018,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -201,6 +310,6 @@
       "geen FIS-brug binnen 35 m",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

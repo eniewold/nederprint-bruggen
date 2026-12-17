@@ -30,41 +30,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        138229.89,
-        458446.26
+        138181.38599,
+        458428.29794
       ],
       "axis": [
-        0.939514,
-        0.342509
+        -0.93951,
+        -0.34251
       ],
-      "halfLength": 12,
-      "halfWidth": 7.66,
-      "height": 51.534,
+      "halfLength": 9.76114,
+      "halfWidth": 6.2825,
+      "height": 51.68008,
       "gradient": [
-        -0.01353,
-        0
+        0.0026,
+        -0.00124
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.28972,
+      "maxLift": 2.98766
     },
     {
       "centre": [
-        138178.08,
-        458427.37
+        138192.25016,
+        458436.82546
       ],
       "axis": [
-        -0.939514,
-        -0.342509
+        -0.93951,
+        -0.34251
       ],
-      "halfLength": 12,
-      "halfWidth": 7.66,
-      "height": 51.697,
+      "halfLength": 0.12322,
+      "halfWidth": 0.13209,
+      "height": 51.65132,
       "gradient": [
-        0,
-        0
+        0.0026,
+        -0.00124
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.13484,
+      "maxLift": 2.74773
+    },
+    {
+      "centre": [
+        138227.26272,
+        458444.8935
+      ],
+      "axis": [
+        0.93951,
+        0.34251
+      ],
+      "halfLength": 13.51232,
+      "halfWidth": 6.3121,
+      "height": 51.1357,
+      "gradient": [
+        -0.02153,
+        0.00972
+      ],
+      "minLift": -0.1242,
+      "maxLift": 2.17288
+    },
+    {
+      "centre": [
+        138216.58853,
+        458445.56732
+      ],
+      "axis": [
+        0.93951,
+        0.34251
+      ],
+      "halfLength": 0.12478,
+      "halfWidth": 0.13257,
+      "height": 51.38832,
+      "gradient": [
+        -0.02153,
+        0.00972
+      ],
+      "minLift": 2.75348,
+      "maxLift": 3.1665
     }
   ],
   "generated": {
@@ -95,8 +133,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "ref": "546b",
-          "ref:ProRailID": "2887910.0",
-          "ref:ProRailSpoortak": "093_1007R_5.8",
+          "ref:ProRailID": "2887903.0",
+          "ref:ProRailSpoortak": "093_1005L_6.2",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -113,7 +151,7 @@
       "naam": "utrecht-brug-132f0c9b",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-132f0c9b --plaats utrecht --punt 138204,458437 --startdek L0004.132f0c9b72604b33b6639bc0d05b94f2 --type ligger --naam utrecht-brug-132f0c9b",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -127,6 +165,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.18,
+            "dwars": 2.03,
+            "dip": 0.113,
+            "sprong": 0.033,
+            "dwarsverschil": 0.039,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -13.98,
+            "dwars": -1.97,
+            "dip": 0.101,
+            "sprong": 0.013,
+            "dwarsverschil": 0.023,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.82,
+            "dwars": 1.93,
+            "dip": 0.071,
+            "sprong": 0.027,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.92,
+            "dwars": -2.07,
+            "dip": 0.063,
+            "sprong": 0.009,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -138,6 +229,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -70,6 +70,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        82269.04018,
+        454209.26593
+      ],
+      "axis": [
+        -0.83153,
+        -0.55548
+      ],
+      "halfLength": 3.1846,
+      "halfWidth": 0.16892,
+      "height": 46.95869,
+      "gradient": [
+        -0.04,
+        -0.01212
+      ],
+      "minLift": 1.19299,
+      "maxLift": 2.12625
+    },
+    {
+      "centre": [
+        82299.63532,
+        454235.43444
+      ],
+      "axis": [
+        0.83153,
+        0.55548
+      ],
+      "halfLength": 4.35445,
+      "halfWidth": 4.08759,
+      "height": 47.12502,
+      "gradient": [
+        0.01467,
+        0.0043
+      ],
+      "minLift": -0.39961,
+      "maxLift": 2.9275
+    },
+    {
+      "centre": [
         82273.37,
         454231.27
       ],
@@ -77,8 +115,8 @@
         -0.83153,
         -0.55548
       ],
-      "halfLength": 16.26,
-      "halfWidth": 16.49,
+      "halfLength": 12.94,
+      "halfWidth": 15.24,
       "height": 45.804,
       "gradient": [
         0,
@@ -86,44 +124,6 @@
       ],
       "minLift": -1.68,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        82301.86,
-        454250.3
-      ],
-      "axis": [
-        0.83153,
-        0.55548
-      ],
-      "halfLength": 12,
-      "halfWidth": 17.99,
-      "height": 47.104,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        82244.89,
-        454212.24
-      ],
-      "axis": [
-        -0.83153,
-        -0.55548
-      ],
-      "halfLength": 12,
-      "halfWidth": 17.99,
-      "height": 47.093,
-      "gradient": [
-        -0.00097,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -293,34 +293,13 @@
         "id": "way/461575284",
         "tags": {
           "bridge": "viaduct",
-          "description": "Den Haag HS",
-          "electrified": "contact_line",
-          "frequency": "0",
-          "gauge": "1435",
-          "layer": "1",
-          "maxspeed": "40",
-          "name": "Oude Lijn",
-          "operator": "ProRail",
-          "passenger_lines": "4",
-          "railway": "rail",
-          "railway:atb": "yes",
-          "railway:maximum_current": "4000",
-          "railway:traffic_mode": "passenger",
-          "ref": "536",
-          "ref:ProRailID": "2877766.0",
-          "ref:ProRailSpoortak": "536_243AR_60.6",
-          "service": "siding",
-          "source": "ProRail",
-          "source:date": "2014-01-03",
-          "start_date": "1885",
-          "voltage": "1500",
-          "wikidata": "Q801843",
-          "wikipedia": "nl:Spoorlijn Amsterdam - Rotterdam",
           "bridge:structure": "beam",
           "bridge:support": "pier",
           "heritage": "8",
           "heritage:operator": "Gemeente Den Haag",
-          "man_made": "bridge"
+          "layer": "1",
+          "man_made": "bridge",
+          "start_date": "1885"
         }
       },
       "fis": null,
@@ -329,7 +308,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map s-gravenhage-brug-3c2f5dd4 --plaats s-gravenhage --punt 82273,454231 --startdek L0004.3c2f5dd410af459287cd3c0cc26b261a --type ligger --naam \"Oude Lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -346,6 +325,77 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 3,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -20.27,
+            "dwars": 8.54,
+            "dip": 0.01,
+            "sprong": 0.021,
+            "dwarsverschil": 0.048,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -17.76,
+            "dwars": -0.03,
+            "dip": 0,
+            "sprong": 0.229,
+            "dwarsverschil": 0.272,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -19.08,
+            "dwars": 4.46,
+            "dip": 0,
+            "sprong": 0.07,
+            "dwarsverschil": 0.113,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.98,
+            "dwars": 8.72,
+            "dip": 0.902,
+            "sprong": 0.769,
+            "dwarsverschil": 0.658,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.58,
+            "dwars": 0.14,
+            "dip": 1.543,
+            "sprong": 1.519,
+            "dwarsverschil": 1.409,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.22,
+            "dwars": 4.64,
+            "dip": 1.197,
+            "sprong": 1.126,
+            "dwarsverschil": 1.015,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -380,8 +430,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "3 PDOK-vorm(en) door het dek: 2 verborgen, 1 verlaagd"
+      "3 PDOK-vorm(en) door het dek: 2 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

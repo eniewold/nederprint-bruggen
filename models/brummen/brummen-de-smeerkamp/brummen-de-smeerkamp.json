@@ -30,41 +30,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        208689.07,
-        461360.09
+        208700.05798,
+        461375.98642
       ],
       "axis": [
-        -0.565433,
-        -0.824795
+        0.56543,
+        0.82479
       ],
-      "halfLength": 3,
-      "halfWidth": 8.06,
-      "height": 54.221,
+      "halfLength": 10.72057,
+      "halfWidth": 5.71283,
+      "height": 54.10563,
       "gradient": [
-        0,
-        0
+        -0.00859,
+        0.00019
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.20914,
+      "maxLift": 4.10306
     },
     {
       "centre": [
-        208695.84,
-        461369.96
+        208702.11349,
+        461368.85051
       ],
       "axis": [
-        0.565433,
-        0.824795
+        0.56543,
+        0.82479
       ],
-      "halfLength": 3,
-      "halfWidth": 8.06,
-      "height": 54.22,
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 54.14515,
       "gradient": [
-        -0.00033,
-        0
+        -0.00859,
+        0.00019
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.08968,
+      "maxLift": 0.20968
+    },
+    {
+      "centre": [
+        208698.61154,
+        461364.12793
+      ],
+      "axis": [
+        0.56543,
+        0.82479
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 54.19568,
+      "gradient": [
+        -0.00859,
+        0.00019
+      ],
+      "minLift": 4.61301,
+      "maxLift": 4.73301
+    },
+    {
+      "centre": [
+        208685.14023,
+        461355.30683
+      ],
+      "axis": [
+        -0.56543,
+        -0.82479
+      ],
+      "halfLength": 9.5592,
+      "halfWidth": 6.89632,
+      "height": 54.04473,
+      "gradient": [
+        -0.01622,
+        0.00036
+      ],
+      "minLift": -0.11052,
+      "maxLift": 3.98957
+    },
+    {
+      "centre": [
+        208695.33108,
+        461359.45088
+      ],
+      "axis": [
+        -0.56543,
+        -0.82479
+      ],
+      "halfLength": 0.13432,
+      "halfWidth": 0.12625,
+      "height": 54.19583,
+      "gradient": [
+        -0.01622,
+        0.00036
+      ],
+      "minLift": 4.60354,
+      "maxLift": 4.7278
     }
   ],
   "generated": {
@@ -99,8 +156,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "033",
-          "ref:ProRailID": "2876802.0",
-          "ref:ProRailSpoortak": "609_135AL_26.6",
+          "ref:ProRailID": "2876805.0",
+          "ref:ProRailSpoortak": "609_135BV_26.5",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -114,7 +171,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map brummen-de-smeerkamp --plaats brummen --punt 208692,461365 --startdek L0004.7d7cda3d21a04341a87bb60efe5c0e10 --type ligger --naam \"De Smeerkamp\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +185,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.81,
+            "dwars": 1.94,
+            "dip": 0.162,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.89,
+            "dwars": -1.86,
+            "dip": 0.114,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.9,
+            "dwars": 1.88,
+            "dip": 0.091,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.81,
+            "dwars": -1.91,
+            "dip": 0.046,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -138,6 +248,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

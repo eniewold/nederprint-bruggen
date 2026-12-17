@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        179626.92,
-        321609.53
-      ],
-      "axis": [
-        -0.36881,
-        -0.929505
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.7,
-      "height": 96.532,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        179645.41,
-        321656.12
+        179643.0512,
+        321650.63913
       ],
       "axis": [
         0.36881,
-        0.929505
+        0.9295
       ],
-      "halfLength": 12,
-      "halfWidth": 7.7,
-      "height": 96.504,
+      "halfLength": 10.88395,
+      "halfWidth": 6.86607,
+      "height": 96.44683,
       "gradient": [
-        -0.0023,
-        0
+        -0.00555,
+        0.00003
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.19204,
+      "maxLift": 0.22522
+    },
+    {
+      "centre": [
+        179629.08042,
+        321615.52266
+      ],
+      "axis": [
+        -0.36881,
+        -0.9295
+      ],
+      "halfLength": 10.70077,
+      "halfWidth": 5.75673,
+      "height": 96.41335,
+      "gradient": [
+        -0.00886,
+        0.00005
+      ],
+      "minLift": -0.15387,
+      "maxLift": 0.21681
     }
   ],
   "generated": {
@@ -108,8 +108,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "063",
-          "ref:ProRailID": "2885721.0",
-          "ref:ProRailSpoortak": "063_1AV_5.7",
+          "ref:ProRailID": "2885722.0",
+          "ref:ProRailSpoortak": "063_1BR_5.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -123,7 +123,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,320000,180000,340000 --run nl-8_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map meerssen-brug-530a5325 --plaats meerssen --punt 179636,321633 --startdek L0004.530a53257cdc4c24ab610a2c2e7e0e5d --type ligger --naam meerssen-brug-530a5325",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -140,6 +140,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.18,
+            "dwars": -1.93,
+            "dip": 0.091,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.16,
+            "dwars": 2.03,
+            "dip": 0.019,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.32,
+            "dwars": -1.99,
+            "dip": 0.112,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.34,
+            "dwars": 1.97,
+            "dip": 0.012,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -150,6 +203,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

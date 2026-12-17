@@ -30,6 +30,101 @@
   "terrainCorrections": [
     {
       "centre": [
+        152687.46351,
+        432194.70492
+      ],
+      "axis": [
+        0.77302,
+        0.63438
+      ],
+      "halfLength": 7.1394,
+      "halfWidth": 7.00846,
+      "height": 48.49266,
+      "gradient": [
+        -0.02059,
+        -0.01358
+      ],
+      "minLift": 0.00789,
+      "maxLift": 0.44251
+    },
+    {
+      "centre": [
+        152699.83664,
+        432204.88541
+      ],
+      "axis": [
+        0.77302,
+        0.63438
+      ],
+      "halfLength": 2.59492,
+      "halfWidth": 6.88682,
+      "height": 48.16249,
+      "gradient": [
+        -0.02059,
+        -0.01358
+      ],
+      "minLift": -0.18008,
+      "maxLift": 0.04037
+    },
+    {
+      "centre": [
+        152639.54068,
+        432147.06492
+      ],
+      "axis": [
+        -0.77302,
+        -0.63438
+      ],
+      "halfLength": 0.14038,
+      "halfWidth": 0.67826,
+      "height": 48.67773,
+      "gradient": [
+        -0.00738,
+        -0.0029
+      ],
+      "minLift": -0.02338,
+      "maxLift": 0.15397
+    },
+    {
+      "centre": [
+        152643.82708,
+        432157.67801
+      ],
+      "axis": [
+        -0.77302,
+        -0.63438
+      ],
+      "halfLength": 7.4704,
+      "halfWidth": 5.06556,
+      "height": 48.76775,
+      "gradient": [
+        -0.00738,
+        -0.0029
+      ],
+      "minLift": 0.01338,
+      "maxLift": 0.35717
+    },
+    {
+      "centre": [
+        152643.85608,
+        432164.07897
+      ],
+      "axis": [
+        -0.77302,
+        -0.63438
+      ],
+      "halfLength": 0.14258,
+      "halfWidth": 0.13258,
+      "height": 48.81218,
+      "gradient": [
+        -0.00738,
+        -0.0029
+      ],
+      "minLift": 0.84331,
+      "maxLift": 0.98231
+    },
+    {
+      "centre": [
         152666.71,
         432177.37
       ],
@@ -37,53 +132,15 @@
         0.773019,
         0.634383
       ],
-      "halfLength": 20.83,
-      "halfWidth": 6.65,
-      "height": 47.552,
+      "halfLength": 18.85,
+      "halfWidth": 5.9,
+      "height": 47.426313178737765,
       "gradient": [
-        0,
+        -0.0048399627590903,
         0
       ],
       "minLift": -1.36,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        152636.7,
-        432152.74
-      ],
-      "axis": [
-        -0.773019,
-        -0.634383
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.15,
-      "height": 48.852,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        152696.73,
-        432202.01
-      ],
-      "axis": [
-        0.773019,
-        0.634383
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.15,
-      "height": 48.723,
-      "gradient": [
-        -0.01075,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -134,7 +191,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,420000,160000,440000 --run nl-7_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map kapel-avezaath-brug-6b0a6088 --plaats kapel-avezaath --punt 152667,432177 --startdek L0004.6b0a608827be41908c33956b0197cc39 --type ligger --naam Betuweroute",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -151,13 +208,66 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -23.65,
+            "dwars": -1.96,
+            "dip": 0.127,
+            "sprong": 0.029,
+            "dwarsverschil": 0.034,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -25.3,
+            "dwars": 2.25,
+            "dip": 0.156,
+            "sprong": 0.036,
+            "dwarsverschil": 0.041,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 24.1,
+            "dwars": -1.94,
+            "dip": 0.139,
+            "sprong": 0.031,
+            "dwarsverschil": 0.053,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 21.34,
+            "dwars": 2.25,
+            "dip": 0.183,
+            "sprong": 0.046,
+            "dwarsverschil": 0.067,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.28d490db0dbb41788ef3737031a79b89",
           "klasse": "Forest",
-          "oppervlak": 16186.6,
-          "onderDek": 0.03,
+          "oppervlak": 2766.4,
+          "onderDek": 0.11,
           "bovenDekOnderkant": 0.36,
           "actie": "verlagen"
         },
@@ -180,6 +290,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -40,6 +40,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        116646.31976,
+        520295.60024
+      ],
+      "axis": [
+        -0.81247,
+        -0.58301
+      ],
+      "halfLength": 10.51157,
+      "halfWidth": 6.53974,
+      "height": 41.0974,
+      "gradient": [
+        0.01323,
+        0.0084
+      ],
+      "minLift": -0.25343,
+      "maxLift": 0.05002
+    },
+    {
+      "centre": [
         116669.33,
         520310.19
       ],
@@ -47,8 +66,8 @@
         -0.812468,
         -0.583006
       ],
-      "halfLength": 17.57,
-      "halfWidth": 8.78,
+      "halfLength": 14.76,
+      "halfWidth": 8.03,
       "height": 39.734,
       "gradient": [
         0,
@@ -71,25 +90,6 @@
       "height": 41.023,
       "gradient": [
         -0.00095,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        116640.43,
-        520289.45
-      ],
-      "axis": [
-        -0.812468,
-        -0.583006
-      ],
-      "halfLength": 12,
-      "halfWidth": 10.28,
-      "height": 41.034,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -141,7 +141,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,520000,120000,540000 --run nl-5_11 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map heerhugowaard-koppeling-2 --plaats heerhugowaard --punt 116669,520310 --startdek L0004.d0492d9b14144833855aa6407822664d --type ligger --naam Koppeling",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -155,6 +155,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -16.02,
+            "dwars": -4.05,
+            "dip": 0,
+            "sprong": 0.019,
+            "dwarsverschil": 0.064,
+            "ontbrekend": 38
+          },
+          {
+            "kant": -1,
+            "start": -18.21,
+            "dwars": -0.07,
+            "dip": 0,
+            "sprong": 0.026,
+            "dwarsverschil": 0.064,
+            "ontbrekend": 25
+          },
+          {
+            "kant": 1,
+            "start": 22.17,
+            "dwars": -4.12,
+            "dip": 0,
+            "sprong": 0.013,
+            "dwarsverschil": 0.036,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.64,
+            "dwars": -0.13,
+            "dip": 0,
+            "sprong": 0.013,
+            "dwarsverschil": 0.056,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -342,8 +391,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "22 PDOK-vorm(en) door het dek: 10 verborgen, 12 verlaagd"
+      "22 PDOK-vorm(en) door het dek: 10 verborgen, 12 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

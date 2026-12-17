@@ -34,6 +34,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        115649.59281,
+        539021.32462
+      ],
+      "axis": [
+        -0.16504,
+        -0.98629
+      ],
+      "halfLength": 9.93998,
+      "halfWidth": 4.09732,
+      "height": 44.43054,
+      "gradient": [
+        -0.00281,
+        0
+      ],
+      "minLift": -0.2622,
+      "maxLift": 0.25123
+    },
+    {
+      "centre": [
+        115653.77376,
+        539042.76166
+      ],
+      "axis": [
+        0.16504,
+        0.98629
+      ],
+      "halfLength": 8.00243,
+      "halfWidth": 3.92462,
+      "height": 44.4172,
+      "gradient": [
+        -0.00543,
+        0
+      ],
+      "minLift": -0.28904,
+      "maxLift": 0.27517
+    },
+    {
+      "centre": [
         115654.02,
         539032.81
       ],
@@ -42,7 +80,7 @@
         -0.986287
       ],
       "halfLength": 1.5,
-      "halfWidth": 6.02,
+      "halfWidth": 4.27,
       "height": 43.183,
       "gradient": [
         0,
@@ -50,44 +88,6 @@
       ],
       "minLift": -2.16,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        115655.01,
-        539038.73
-      ],
-      "axis": [
-        0.165042,
-        0.986287
-      ],
-      "halfLength": 3,
-      "halfWidth": 7.52,
-      "height": 44.483,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        115653.03,
-        539026.88
-      ],
-      "axis": [
-        -0.165042,
-        -0.986287
-      ],
-      "halfLength": 3,
-      "halfWidth": 7.52,
-      "height": 44.483,
-      "gradient": [
-        -0.00018,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -150,7 +150,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,520000,120000,540000 --run nl-5_11 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map oudesluis-brug-2f14cae1 --plaats oudesluis --punt 115654,539033 --startdek L0004.2f14cae1b58542bcbdd37ffff9df91bf --type ligger --naam oudesluis-brug-2f14cae1",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -167,6 +167,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.25,
+            "dwars": -2.06,
+            "dip": 0.066,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.25,
+            "dwars": -2.06,
+            "dip": 0.041,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [
         {
@@ -194,6 +229,6 @@
     "waarschuwingen": [
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -39,41 +39,117 @@
   "terrainCorrections": [
     {
       "centre": [
-        177790.63,
-        319370.19
+        177820.65762,
+        319409.25658
       ],
       "axis": [
-        -0.513547,
-        -0.858061
+        0.51355,
+        0.85806
       ],
-      "halfLength": 12,
-      "halfWidth": 14.75,
-      "height": 93.061,
+      "halfLength": 3.68638,
+      "halfWidth": 7.72787,
+      "height": 92.95581,
       "gradient": [
-        -0.0025,
+        -0.00939,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.00917,
+      "maxLift": 0.46092
     },
     {
       "centre": [
-        177820.17,
-        319419.54
+        177806.60245,
+        319421.30321
       ],
       "axis": [
-        0.513547,
-        0.858061
+        0.51355,
+        0.85806
       ],
-      "halfLength": 12,
-      "halfWidth": 14.75,
-      "height": 93.091,
+      "halfLength": 6.77997,
+      "halfWidth": 0.78802,
+      "height": 92.9266,
       "gradient": [
-        0,
+        -0.00939,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.32861,
+      "maxLift": -0.01634
+    },
+    {
+      "centre": [
+        177810.82973,
+        319404.18891
+      ],
+      "axis": [
+        0.51355,
+        0.85806
+      ],
+      "halfLength": 2.49664,
+      "halfWidth": 10.56835,
+      "height": 93.04401,
+      "gradient": [
+        -0.00939,
+        0
+      ],
+      "minLift": -0.00274,
+      "maxLift": 0.53193
+    },
+    {
+      "centre": [
+        177797.27138,
+        319380.25554
+      ],
+      "axis": [
+        -0.51355,
+        -0.85806
+      ],
+      "halfLength": 0.19768,
+      "halfWidth": 11.55164,
+      "height": 93.07853,
+      "gradient": [
+        0.00329,
+        0
+      ],
+      "minLift": -0.16267,
+      "maxLift": 0.02012
+    },
+    {
+      "centre": [
+        177801.93907,
+        319381.18876
+      ],
+      "axis": [
+        -0.51355,
+        -0.85806
+      ],
+      "halfLength": 0.68276,
+      "halfWidth": 6.39297,
+      "height": 93.06799,
+      "gradient": [
+        0.00329,
+        0
+      ],
+      "minLift": -0.16502,
+      "maxLift": -0.00105
+    },
+    {
+      "centre": [
+        177791.60974,
+        319385.86299
+      ],
+      "axis": [
+        -0.51355,
+        -0.85806
+      ],
+      "halfLength": 1.98039,
+      "halfWidth": 5.10893,
+      "height": 93.07228,
+      "gradient": [
+        0.00329,
+        0
+      ],
+      "minLift": -0.18173,
+      "maxLift": -0.04738
     }
   ],
   "generated": {
@@ -127,25 +203,28 @@
       "osm": {
         "id": "way/549821926",
         "tags": {
+          "axle_load": "22.5",
           "bridge": "yes",
           "description": "Maastricht - Sittard",
           "electrified": "contact_line",
           "frequency": "0",
           "gauge": "1435",
           "layer": "1",
-          "maxspeed": "100",
+          "loading_gauge": "TSI_GB",
+          "maxspeed": "130",
           "operator": "ProRail",
           "passenger_lines": "2",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:maximum_current": "4000",
-          "railway:track_class": "D2",
+          "railway:track_class": "D4",
+          "railway:traffic_mode": "mixed",
           "ref": "063",
-          "ref:ProRailID": "2886112.0",
-          "ref:ProRailSpoortak": "520_219BV_1.3",
+          "ref:ProRailID": "2886058.0",
+          "ref:ProRailSpoortak": "520_153AL_0.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
-          "usage": "branch",
+          "usage": "main",
           "voltage": "1500",
           "bridge:structure": "beam",
           "man_made": "bridge"
@@ -157,7 +236,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,300000,180000,320000 --run nl-8_0 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map maastricht-brug-024da05f --plaats maastricht --punt 177805,319395 --startdek L0004.024da05fc2934af691b5c7562891ab6f --type ligger --naam maastricht-brug-024da05f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -171,6 +250,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.93,
+            "dwars": 4.44,
+            "dip": 0.044,
+            "sprong": 0.024,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.94,
+            "dwars": -8.3,
+            "dip": 0,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.94,
+            "dwars": -4.15,
+            "dip": 0,
+            "sprong": 0.024,
+            "dwarsverschil": 0.004,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.93,
+            "dwars": 8.37,
+            "dip": 0.026,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.44,
+            "dwars": 4.43,
+            "dip": 0.149,
+            "sprong": 0.027,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.43,
+            "dwars": -8.32,
+            "dip": 0.036,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.43,
+            "dwars": -4.17,
+            "dip": 0.059,
+            "sprong": 0.027,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.44,
+            "dwars": 8.36,
+            "dip": 0.111,
+            "sprong": 0.028,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -181,6 +349,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

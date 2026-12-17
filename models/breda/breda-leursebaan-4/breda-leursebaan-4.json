@@ -30,41 +30,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        109137.56,
-        400074.62
+        109140.77816,
+        400031.57197
       ],
       "axis": [
-        -0.059297,
-        0.99824
+        0.0593,
+        -0.99824
       ],
-      "halfLength": 11.94,
-      "halfWidth": 5.75,
-      "height": 54.385,
+      "halfLength": 8.91528,
+      "halfWidth": 3.85529,
+      "height": 54.12353,
       "gradient": [
-        -0.0018,
+        -0.03115,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.04164,
+      "maxLift": 5.95277
     },
     {
       "centre": [
-        109140.39,
-        400026.94
+        109138.23741,
+        400061.845
       ],
       "axis": [
-        0.059297,
-        -0.99824
+        -0.0593,
+        0.99824
       ],
-      "halfLength": 11.94,
-      "halfWidth": 5.75,
-      "height": 54.407,
+      "halfLength": 0.64433,
+      "halfWidth": 2.31466,
+      "height": 54.38232,
       "gradient": [
-        0,
+        -0.02171,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.14422,
+      "maxLift": 0.06035
+    },
+    {
+      "centre": [
+        109142.12904,
+        400073.19799
+      ],
+      "axis": [
+        -0.0593,
+        0.99824
+      ],
+      "halfLength": 10.6184,
+      "halfWidth": 2.15521,
+      "height": 54.14132,
+      "gradient": [
+        -0.02171,
+        0
+      ],
+      "minLift": -0.2301,
+      "maxLift": -0.04515
     }
   ],
   "generated": {
@@ -115,7 +134,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map breda-leursebaan-4 --plaats breda --punt 109139,400051 --startdek L0004.dc7a7af25f2548fb94c960d87900456a --type ligger --naam Leursebaan",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -132,6 +151,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.11,
+            "dwars": 0.13,
+            "dip": 0.166,
+            "sprong": 0.203,
+            "dwarsverschil": 0.197,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.99,
+            "dwars": 0.1,
+            "dip": 0.282,
+            "sprong": 0.048,
+            "dwarsverschil": 0.035,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 23.9,
       "doorstekend": [],
       "opritHoogtes": [
@@ -143,6 +197,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

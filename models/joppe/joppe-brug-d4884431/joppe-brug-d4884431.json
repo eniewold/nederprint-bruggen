@@ -13,21 +13,60 @@
     0.930577
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 52.11,
+  "groundHeight": 52.428,
   "groundSamplePoints": [
     [
-      -17.6,
+      -7.6,
       0
     ],
     [
-      17.6,
+      7.6,
       0
     ]
   ],
   "replacesTerrain": [
-    "L0004.d48844315c3e44e1a3dd13f81745a3f0"
+    "L0004.d48844315c3e44e1a3dd13f81745a3f0",
+    "W0152.0f38d8d28f6f4791be3eb90fa148337d"
   ],
   "terrainCorrections": [
+    {
+      "centre": [
+        212136.4915,
+        470069.52337
+      ],
+      "axis": [
+        -0.3661,
+        0.93058
+      ],
+      "halfLength": 11.96264,
+      "halfWidth": 6.93394,
+      "height": 52.31043,
+      "gradient": [
+        -0.00796,
+        0.00016
+      ],
+      "minLift": -0.12455,
+      "maxLift": 0.2795
+    },
+    {
+      "centre": [
+        212149.51486,
+        470036.11374
+      ],
+      "axis": [
+        0.3661,
+        -0.93058
+      ],
+      "halfLength": 9.38204,
+      "halfWidth": 6.08305,
+      "height": 52.25676,
+      "gradient": [
+        -0.01604,
+        0.00029
+      ],
+      "minLift": -0.05024,
+      "maxLift": 1.13889
+    },
     {
       "centre": [
         212143.43,
@@ -38,52 +77,14 @@
         0.930577
       ],
       "halfLength": 3.8,
-      "halfWidth": 6.67,
-      "height": 51.259,
+      "halfWidth": 5.92,
+      "height": 51.129,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.16,
+      "minLift": -1.29,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        212148.99,
-        470037.47
-      ],
-      "axis": [
-        0.366096,
-        -0.930577
-      ],
-      "halfLength": 7.6,
-      "halfWidth": 8.17,
-      "height": 52.334,
-      "gradient": [
-        -0.02954,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        212137.86,
-        470065.77
-      ],
-      "axis": [
-        -0.366096,
-        0.930577
-      ],
-      "halfLength": 7.6,
-      "halfWidth": 8.17,
-      "height": 52.409,
-      "gradient": [
-        -0.01973,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -98,7 +99,7 @@
         }
       ],
       "osm": {
-        "id": "way/1258248144",
+        "id": "way/1258248136",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -121,7 +122,7 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "030",
-          "ref:ProRailSpoortak": "609_7L_29.7",
+          "ref:ProRailSpoortak": "609_5L_29.7",
           "source": "ProRail",
           "source:date": "2013-07-10",
           "start_date": "1865-08-01",
@@ -135,7 +136,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map joppe-brug-d4884431 --plaats joppe --punt 212143,470052 --startdek L0004.d48844315c3e44e1a3dd13f81745a3f0 --type ligger --naam IJssellijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -148,10 +149,63 @@
       ],
       "portaalhoogte": 11.1,
       "opritafstand": [
-        10,
-        10
+        0,
+        0
       ],
-      "spoorhoogteBron": "pdok",
+      "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -7.53,
+            "dwars": -1.74,
+            "dip": 0.089,
+            "sprong": 0.107,
+            "dwarsverschil": 0.078,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -7.46,
+            "dwars": 2.01,
+            "dip": 0.155,
+            "sprong": 0.117,
+            "dwarsverschil": 0.053,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.45,
+            "dwars": -1.95,
+            "dip": 0.023,
+            "sprong": 0.131,
+            "dwarsverschil": 0.104,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.52,
+            "dwars": 1.79,
+            "dip": 0.089,
+            "sprong": 0.248,
+            "dwarsverschil": 0.208,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 15.2,
       "doorstekend": [
         {
@@ -159,21 +213,27 @@
           "klasse": "Forest",
           "oppervlak": 5596.6,
           "onderDek": 0.01,
-          "bovenDekOnderkant": 0.16,
+          "bovenDekOnderkant": 0.29,
           "actie": "verlagen"
+        },
+        {
+          "gmlId": "W0152.0f38d8d28f6f4791be3eb90fa148337d",
+          "klasse": "Terrain",
+          "oppervlak": 21.6,
+          "onderDek": 0.74,
+          "bovenDekOnderkant": 0.11,
+          "actie": "verbergen"
         }
       ],
       "opritHoogtes": [
-        52.11,
-        52.259
+        52.429,
+        52.428
       ]
     },
     "waarschuwingen": [
-      "oprit -: geen ProRail PVS-element op het dekeinde, PDOK-profiel gebruikt",
-      "oprit +: geen ProRail PVS-element op het dekeinde, PDOK-profiel gebruikt",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 1 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

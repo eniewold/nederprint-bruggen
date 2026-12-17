@@ -38,15 +38,53 @@
   "terrainCorrections": [
     {
       "centre": [
-        93557.44,
-        465230.36
+        93564.18588473614,
+        465238.7509940184
       ],
       "axis": [
         0.626567,
         0.779367
       ],
-      "halfLength": 45.09,
+      "halfLength": 34.323577995432885,
       "halfWidth": 19.03,
+      "height": 47.235,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -5.56,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        93547.44039908839,
+        465194.35882461234
+      ],
+      "axis": [
+        0.626567,
+        0.779367
+      ],
+      "halfLength": 10.766422004567119,
+      "halfWidth": 4.266197603617723,
+      "height": 47.235,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -5.56,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        93522.24439076603,
+        465214.61499063746
+      ],
+      "axis": [
+        0.626567,
+        0.779367
+      ],
+      "halfLength": 10.766422004567119,
+      "halfWidth": 1.4649915507066318,
       "height": 47.235,
       "gradient": [
         0,
@@ -135,14 +173,32 @@
         }
       ],
       "osm": {
-        "id": "way/461748299",
+        "id": "way/461748300",
         "tags": {
           "bridge": "yes",
-          "highway": "cycleway",
+          "description": "Leiden Centraal",
+          "electrified": "contact_line",
+          "frequency": "0",
+          "gauge": "1435",
           "layer": "1",
-          "lit": "yes",
-          "name": "Maredijkviaduct",
-          "surface": "asphalt",
+          "maxspeed": "160",
+          "name": "Haarlemmerviaduct",
+          "operator": "ProRail",
+          "passenger_lines": "4",
+          "railway": "rail",
+          "railway:atb": "yes",
+          "railway:maximum_current": "4000",
+          "railway:track_class": "C2",
+          "railway:traffic_mode": "passenger",
+          "ref": "534b",
+          "ref:ProRailID": "2878043.0",
+          "ref:ProRailSpoortak": "534_1013BV_44.8",
+          "source": "ProRail",
+          "source:date": "2014-01-03",
+          "usage": "main",
+          "voltage": "1500",
+          "wikidata": "Q2236232",
+          "wikipedia": "nl:Spoorlijn Weesp - Leiden",
           "man_made": "bridge"
         }
       },
@@ -155,7 +211,7 @@
       "naam": "Haarlemmerviaduct",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 90100,459364,95921,466645 --run leiden-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leiden-haarlemmerviaduct --plaats leiden --punt 93557,465230 --startdek G0546.9880958115e949fd867f0a68c249fabe --type ligger --naam Haarlemmerviaduct",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -172,6 +228,11 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "reden": "gemengd cluster, terreinverlaging begrensd bij spoor",
+        "beschermdeKant": -1
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -185,16 +246,16 @@
         {
           "gmlId": "G0546.50d5970d582e470188ef0b0d374c5660",
           "klasse": "Road",
-          "oppervlak": 741.7,
-          "onderDek": 0.2,
+          "oppervlak": 556.8,
+          "onderDek": 0.27,
           "bovenDekOnderkant": 1.24,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0004.8d7c21315f694c35ab74586905a3f6a5",
           "klasse": "Road",
-          "oppervlak": 80039.2,
-          "onderDek": 0,
+          "oppervlak": 5688.1,
+          "onderDek": 0.01,
           "bovenDekOnderkant": 0.98,
           "actie": "verlagen"
         },
@@ -230,8 +291,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "6 PDOK-vorm(en) door het dek: 1 verborgen, 5 verlaagd"
+      "6 PDOK-vorm(en) door het dek: 1 verborgen, 5 verlaagd",
+      "spoorbrug controleren: gemengd cluster, terreinverlaging begrensd bij spoor"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

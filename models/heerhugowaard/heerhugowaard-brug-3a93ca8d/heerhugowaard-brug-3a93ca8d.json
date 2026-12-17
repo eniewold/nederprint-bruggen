@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        118252.06769,
+        525521.03842
+      ],
+      "axis": [
+        -0.12166,
+        -0.99257
+      ],
+      "halfLength": 13.24447,
+      "halfWidth": 5.85436,
+      "height": 44.50517,
+      "gradient": [
+        -0.01347,
+        -0.0072
+      ],
+      "minLift": -0.13112,
+      "maxLift": 0.23575
+    },
+    {
+      "centre": [
+        118258.20156,
+        525534.2803
+      ],
+      "axis": [
+        -0.12166,
+        -0.99257
+      ],
+      "halfLength": 0.12614,
+      "halfWidth": 0.13124,
+      "height": 44.66007,
+      "gradient": [
+        -0.01347,
+        -0.0072
+      ],
+      "minLift": 0.07216,
+      "maxLift": 0.20447
+    },
+    {
+      "centre": [
+        118255.34008,
+        525550.54598
+      ],
+      "axis": [
+        0.12166,
+        0.99257
+      ],
+      "halfLength": 12.34641,
+      "halfWidth": 6.2054,
+      "height": 44.59554,
+      "gradient": [
+        -0.00637,
+        -0.0034
+      ],
+      "minLift": -0.1758,
+      "maxLift": 0.32452
+    },
+    {
+      "centre": [
         118254.06,
         525536.56
       ],
@@ -39,8 +96,8 @@
         -0.121664,
         -0.992571
       ],
-      "halfLength": 4.25,
-      "halfWidth": 6.53,
+      "halfLength": 1.71,
+      "halfWidth": 5.78,
       "height": 43.384,
       "gradient": [
         0,
@@ -48,44 +105,6 @@
       ],
       "minLift": -1.77,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        118256.12,
-        525553.41
-      ],
-      "axis": [
-        0.121664,
-        0.992571
-      ],
-      "halfLength": 8.49,
-      "halfWidth": 8.03,
-      "height": 44.684,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        118251.99,
-        525519.7
-      ],
-      "axis": [
-        -0.121664,
-        -0.992571
-      ],
-      "halfLength": 8.49,
-      "halfWidth": 8.03,
-      "height": 44.656,
-      "gradient": [
-        -0.00334,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -139,7 +158,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,520000,120000,540000 --run nl-5_11 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map heerhugowaard-brug-3a93ca8d --plaats heerhugowaard --punt 118254,525537 --startdek L0004.3a93ca8dcc664dc3b4dad0f8924bef5a --type ligger --naam heerhugowaard-brug-3a93ca8d",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -153,6 +172,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.28,
+            "dwars": 1.94,
+            "dip": 0.088,
+            "sprong": 0.027,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.12,
+            "dwars": -2.09,
+            "dip": 0.044,
+            "sprong": 0.027,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.1,
+            "dwars": 1.98,
+            "dip": 0.077,
+            "sprong": 0.028,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.26,
+            "dwars": -2.07,
+            "dip": 0.019,
+            "sprong": 0.028,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 17,
       "doorstekend": [
         {
@@ -180,6 +252,6 @@
     "waarschuwingen": [
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -32,41 +32,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        185643.7,
-        331777.99
+        185616.68824,
+        331753.30947
       ],
       "axis": [
-        0.623932,
-        0.781479
+        -0.62393,
+        -0.78148
       ],
-      "halfLength": 9.45,
-      "halfWidth": 14.95,
-      "height": 112.245,
+      "halfLength": 8.43542,
+      "halfWidth": 3.54029,
+      "height": 112.32001,
       "gradient": [
-        -0.00193,
+        0.00984,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.25974,
+      "maxLift": 2.17894
     },
     {
       "centre": [
-        185620.13,
-        331748.47
+        185625.79314,
+        331743.39097
       ],
       "axis": [
-        -0.623932,
-        -0.781479
+        -0.62393,
+        -0.78148
       ],
-      "halfLength": 9.45,
-      "halfWidth": 14.95,
-      "height": 112.264,
+      "halfLength": 10.20588,
+      "halfWidth": 3.9487,
+      "height": 112.18329,
       "gradient": [
-        0,
+        -0.00553,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.11122,
+      "maxLift": 2.71935
+    },
+    {
+      "centre": [
+        185638.48882,
+        331779.75979
+      ],
+      "axis": [
+        0.62393,
+        0.78148
+      ],
+      "halfLength": 8.06061,
+      "halfWidth": 3.34912,
+      "height": 112.1838,
+      "gradient": [
+        -0.00703,
+        0
+      ],
+      "minLift": -0.20425,
+      "maxLift": 3.03026
+    },
+    {
+      "centre": [
+        185647.96457,
+        331771.7608
+      ],
+      "axis": [
+        0.62393,
+        0.78148
+      ],
+      "halfLength": 8.11081,
+      "halfWidth": 3.62227,
+      "height": 112.03928,
+      "gradient": [
+        -0.02537,
+        0
+      ],
+      "minLift": 0.08725,
+      "maxLift": 2.77524
     }
   ],
   "generated": {
@@ -91,29 +129,25 @@
       "osm": {
         "id": "way/549429991",
         "tags": {
-          "axle_load": "22.5",
           "bridge": "yes",
           "description": "Maastricht - Sittard",
-          "electrified": "contact_line",
-          "frequency": "0",
+          "electrified": "no",
           "gauge": "1435",
           "layer": "1",
-          "loading_gauge": "TSI_GB",
-          "maxspeed": "130",
-          "operator": "ProRail",
-          "passenger_lines": "2",
+          "maxspeed": "40",
+          "maxspeed:source": "Standard shunting speed limit",
           "railway": "rail",
-          "railway:atb": "yes",
-          "railway:maximum_current": "4000",
-          "railway:track_class": "D4",
-          "railway:traffic_mode": "mixed",
+          "railway:atb": "no",
+          "railway:etcs": "no",
+          "railway:gnt": "no",
+          "railway:lzb": "no",
+          "railway:pzb": "no",
           "ref": "063",
-          "ref:ProRailID": "2885910.0",
-          "ref:ProRailSpoortak": "063_81BV_17.8",
+          "ref:ProRailID": "2890936.0",
+          "ref:ProRailSpoortak": "063_101BR_19.2",
+          "service": "spur",
           "source": "ProRail",
           "source:date": "2014-01-03",
-          "usage": "main",
-          "voltage": "1500",
           "bridge:structure": "beam",
           "man_made": "bridge"
         }
@@ -124,7 +158,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,320000,200000,340000 --run nl-9_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map geleen-brug-49b19855 --plaats geleen --punt 185632,331763 --startdek L0004.49b198558a494a6eb0294e0824f74325 --type ligger --naam geleen-brug-49b19855",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -138,6 +172,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.24,
+            "dwars": -5.32,
+            "dip": 0.038,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.84,
+            "dwars": 7.75,
+            "dip": 0.143,
+            "sprong": 0.031,
+            "dwarsverschil": 0.061,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.97,
+            "dwars": -5.45,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.31,
+            "dwars": 7.75,
+            "dip": 0.099,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 18.9,
       "doorstekend": [],
       "opritHoogtes": [
@@ -146,6 +233,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

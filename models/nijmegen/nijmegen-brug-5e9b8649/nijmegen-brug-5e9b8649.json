@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        185007.96,
-        426611.44
+        185057.04199,
+        426624.76975
       ],
       "axis": [
-        -0.966043,
-        -0.258381
+        0.96604,
+        0.25838
       ],
-      "halfLength": 12,
-      "halfWidth": 12.2,
-      "height": 60.626,
+      "halfLength": 9.51007,
+      "halfWidth": 3.95504,
+      "height": 60.261,
       "gradient": [
-        0,
-        0
+        -0.04,
+        -0.0094
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.94065,
+      "maxLift": 4.64742
     },
     {
       "centre": [
-        185062.81,
-        426626.11
+        185014.02695,
+        426613.25912
       ],
       "axis": [
-        0.966043,
-        0.258381
+        -0.96604,
+        -0.25838
       ],
-      "halfLength": 12,
-      "halfWidth": 12.2,
-      "height": 60.623,
+      "halfLength": 8.9404,
+      "halfWidth": 3.8678,
+      "height": 60.74767,
       "gradient": [
-        -0.0002,
-        0
+        0.01836,
+        0.00431
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.54905,
+      "maxLift": 5.2065
     }
   ],
   "generated": {
@@ -79,7 +79,7 @@
         }
       ],
       "osm": {
-        "id": "way/6308181",
+        "id": "way/409802343",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -97,7 +97,7 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "ref": "047",
-          "ref:ProRailSpoortak": "514_49AV_65.2",
+          "ref:ProRailSpoortak": "514_49BR_65.3",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -110,7 +110,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,420000,200000,440000 --run nl-9_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map nijmegen-brug-5e9b8649 --plaats nijmegen --punt 185035,426619 --startdek L0004.5e9b8649f6c54fb7a5ff097ba1e0401d --type ligger --naam nijmegen-brug-5e9b8649",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -124,6 +124,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -13.53,
+            "dwars": -2.03,
+            "dip": 0,
+            "sprong": 0.036,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -14.48,
+            "dwars": 2,
+            "dip": 0,
+            "sprong": 0.028,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.48,
+            "dwars": -1.96,
+            "dip": 0.37,
+            "sprong": 0.044,
+            "dwarsverschil": 0.046,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.54,
+            "dwars": 2.04,
+            "dip": 0.406,
+            "sprong": 0.044,
+            "dwarsverschil": 0.046,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -135,6 +188,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

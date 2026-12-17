@@ -36,41 +36,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        197173.6,
-        355153.62
+        197148.59794,
+        355061.40855
       ],
       "axis": [
-        0.260733,
-        0.965411
+        -0.26073,
+        -0.96541
       ],
-      "halfLength": 12,
-      "halfWidth": 9.12,
-      "height": 69.196,
+      "halfLength": 6.26038,
+      "halfWidth": 7.25077,
+      "height": 68.73463,
       "gradient": [
-        0,
-        0
+        -0.00889,
+        -0.00002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.10191,
+      "maxLift": 2.28062
     },
     {
       "centre": [
-        197146.85,
-        355054.54
+        197170.40745,
+        355142.54317
       ],
       "axis": [
-        -0.260733,
-        -0.965411
+        0.26073,
+        0.96541
       ],
-      "halfLength": 12,
-      "halfWidth": 9.12,
-      "height": 69.002,
+      "halfLength": 4.99728,
+      "halfWidth": 7.33036,
+      "height": 68.95626,
       "gradient": [
-        -0.01614,
-        0
+        -0.04,
+        -0.00002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.67624,
+      "maxLift": 3.08229
     }
   ],
   "generated": {
@@ -128,8 +128,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "ref": "062",
-          "ref:ProRailID": "2885733.0",
-          "ref:ProRailSpoortak": "519_13AV_45.7",
+          "ref:ProRailID": "2885739.0",
+          "ref:ProRailSpoortak": "519_17AV_45.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -143,7 +143,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,340000,200000,360000 --run nl-9_2 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map roermond-brug-cef81503 --plaats roermond --punt 197160,355103 --startdek L0004.cef81503f9694ca3a5d5e525887761ff --type ligger --naam roermond-brug-cef81503",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -160,6 +160,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -36.61,
+            "dwars": -2.56,
+            "dip": 0.388,
+            "sprong": 0.034,
+            "dwarsverschil": 0.029,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -36.61,
+            "dwars": 3,
+            "dip": 0.337,
+            "sprong": 0.034,
+            "dwarsverschil": 0.029,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 36.62,
+            "dwars": -2.57,
+            "dip": 0.033,
+            "sprong": 0.029,
+            "dwarsverschil": 0.006,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 36.61,
+            "dwars": 3.01,
+            "dip": 0.044,
+            "sprong": 0.029,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -170,6 +223,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

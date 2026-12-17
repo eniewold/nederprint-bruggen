@@ -30,6 +30,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        127226.15088,
+        398495.87412
+      ],
+      "axis": [
+        -0.97143,
+        0.23732
+      ],
+      "halfLength": 0.2089,
+      "halfWidth": 4.76777,
+      "height": 53.31069,
+      "gradient": [
+        -0.00391,
+        -0.00024
+      ],
+      "minLift": -0.16372,
+      "maxLift": 0.06364
+    },
+    {
+      "centre": [
+        127240.24419,
+        398498.42402
+      ],
+      "axis": [
+        0.97143,
+        -0.23732
+      ],
+      "halfLength": 0.6194,
+      "halfWidth": 0.43672,
+      "height": 53.30731,
+      "gradient": [
+        -0.00687,
+        0.00041
+      ],
+      "minLift": 0.00031,
+      "maxLift": 0.14314
+    },
+    {
+      "centre": [
+        127236.10082,
+        398487.31044
+      ],
+      "axis": [
+        0.97143,
+        -0.23732
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 53.31197,
+      "gradient": [
+        -0.00687,
+        0.00041
+      ],
+      "minLift": 0.03658,
+      "maxLift": 0.15658
+    },
+    {
+      "centre": [
         127232,
         398493.64
       ],
@@ -38,7 +95,7 @@
         0.237321
       ],
       "halfLength": 3.09,
-      "halfWidth": 5.95,
+      "halfWidth": 5.2,
       "height": 52.037,
       "gradient": [
         0,
@@ -46,44 +103,6 @@
       ],
       "minLift": -1.77,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        127243.97,
-        398490.71
-      ],
-      "axis": [
-        0.971431,
-        -0.237321
-      ],
-      "halfLength": 6.17,
-      "halfWidth": 7.45,
-      "height": 53.337,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        127219.98,
-        398496.58
-      ],
-      "axis": [
-        -0.971431,
-        0.237321
-      ],
-      "halfLength": 6.17,
-      "halfWidth": 7.45,
-      "height": 53.335,
-      "gradient": [
-        -0.0003,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -117,8 +136,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "123",
-          "ref:ProRailID": "2880739.0",
-          "ref:ProRailSpoortak": "123_29BV_11.6",
+          "ref:ProRailID": "2880734.0",
+          "ref:ProRailSpoortak": "123_29AL_11.6",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -133,7 +152,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,380000,140000,400000 --run nl-6_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map tilburg-brug-a67f29a8 --plaats tilburg --punt 127232,398494 --startdek L0004.a67f29a86eb94cc6bccc42ef4e5754c9 --type ligger --naam tilburg-brug-a67f29a8",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -150,6 +169,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.94,
+            "dwars": -2.09,
+            "dip": 0.105,
+            "sprong": 0.204,
+            "dwarsverschil": 0.041,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -5.72,
+            "dwars": 1.63,
+            "dip": 0.098,
+            "sprong": 0.117,
+            "dwarsverschil": 0.094,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6,
+            "dwars": -2.09,
+            "dip": 0.041,
+            "sprong": 0.149,
+            "dwarsverschil": 0.123,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.78,
+            "dwars": 1.63,
+            "dip": 0.005,
+            "sprong": 0.131,
+            "dwarsverschil": 0.101,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 12.3,
       "doorstekend": [
         {
@@ -178,6 +250,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

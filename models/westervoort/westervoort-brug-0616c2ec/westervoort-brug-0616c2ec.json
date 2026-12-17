@@ -5,8 +5,8 @@
   "unitsPerMetre": 1,
   "crs": "EPSG:28992",
   "origin": [
-    195547.88,
-    441304.02
+    195547.89,
+    441304.06
   ],
   "xAxis": [
     0.766163,
@@ -16,11 +16,11 @@
   "groundHeight": 60.098,
   "groundSamplePoints": [
     [
-      -12.08,
+      -12.05,
       0
     ],
     [
-      12.02,
+      12.04,
       0
     ]
   ],
@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        195529.43,
-        441319.49
+        195564.13217,
+        441292.40564
       ],
       "axis": [
-        -0.766163,
-        0.642646
+        0.76616,
+        -0.64265
       ],
-      "halfLength": 12,
-      "halfWidth": 10.79,
-      "height": 60.166,
+      "halfLength": 8.10823,
+      "halfWidth": 6.9414,
+      "height": 60.02707,
       "gradient": [
-        0,
-        0
+        -0.01431,
+        0.00009
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.28416,
+      "maxLift": 0.53325
     },
     {
       "centre": [
-        195566.28,
-        441288.58
+        195535.20811,
+        441317.63468
       ],
       "axis": [
-        0.766163,
-        -0.642646
+        -0.76616,
+        0.64265
       ],
-      "halfLength": 12,
-      "halfWidth": 10.79,
-      "height": 60.132,
+      "halfLength": 6.69521,
+      "halfWidth": 7.13971,
+      "height": 60.20306,
       "gradient": [
-        -0.00281,
-        0
+        0.00957,
+        -0.00011
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.33093,
+      "maxLift": 0.66346
     }
   ],
   "generated": {
@@ -95,7 +95,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,440000,200000,460000 --run nl-9_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map westervoort-brug-0616c2ec --plaats westervoort --punt 195548,441304 --startdek L0004.0616c2ece95c48d0a68e17aca6b4c755 --type ligger --naam westervoort-brug-0616c2ec",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -109,6 +109,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.9,
+            "dwars": 4.52,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -11.95,
+            "dwars": 0.43,
+            "dip": 0.013,
+            "sprong": 0.023,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.01,
+            "dwars": 4.47,
+            "dip": 0,
+            "sprong": 0.029,
+            "dwarsverschil": 0.004,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.98,
+            "dwars": 0.36,
+            "dip": 0.046,
+            "sprong": 0.029,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -119,6 +172,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

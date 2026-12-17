@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        110717.88,
-        516590.97
-      ],
-      "axis": [
-        0.49413,
-        0.869388
-      ],
-      "halfLength": 3,
-      "halfWidth": 10.7,
-      "height": 43.873,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        110712.57,
-        516581.63
+        110710.24889,
+        516579.56136
       ],
       "axis": [
         -0.49413,
-        -0.869388
+        -0.86939
       ],
-      "halfLength": 3,
-      "halfWidth": 10.7,
-      "height": 43.867,
+      "halfLength": 6.26555,
+      "halfWidth": 9.67939,
+      "height": 43.78184,
       "gradient": [
-        -0.0019,
-        0
+        -0.0109,
+        0.00013
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.16415,
+      "maxLift": 0.96569
+    },
+    {
+      "centre": [
+        110720.84125,
+        516593.31236
+      ],
+      "axis": [
+        0.49413,
+        0.86939
+      ],
+      "halfLength": 6.9331,
+      "halfWidth": 12.2045,
+      "height": 43.8898,
+      "gradient": [
+        0.00626,
+        -0.00013
+      ],
+      "minLift": -0.20676,
+      "maxLift": 0.96861
     }
   ],
   "generated": {
@@ -113,7 +113,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,500000,120000,520000 --run nl-5_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map alkmaar-spoorbrug-hoevervaart-ns --plaats alkmaar --punt 110715,516586 --startdek L0004.3e43e96d24614dc691d49787772133a0 --type ligger --naam \"Spoorbrug Hoevervaart NS\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -130,6 +130,77 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 3,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.09,
+            "dwars": 5.59,
+            "dip": 0,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.17,
+            "dwars": 1.73,
+            "dip": 0.046,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.24,
+            "dwars": -2.1,
+            "dip": 0.025,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.34,
+            "dwars": 5.59,
+            "dip": 0.058,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.29,
+            "dwars": 1.73,
+            "dip": 0.128,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.25,
+            "dwars": -2.09,
+            "dip": 0.111,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -140,6 +211,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

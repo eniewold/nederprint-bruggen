@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        186713.75286,
+        319691.72069
+      ],
+      "axis": [
+        -0.70418,
+        0.71002
+      ],
+      "halfLength": 9.54127,
+      "halfWidth": 5.96911,
+      "height": 129.59718,
+      "gradient": [
+        -0.01499,
+        -0.0001
+      ],
+      "minLift": -0.11156,
+      "maxLift": 0.55678
+    },
+    {
+      "centre": [
+        186739.602,
+        319665.69381
+      ],
+      "axis": [
+        0.70418,
+        -0.71002
+      ],
+      "halfLength": 10.37045,
+      "halfWidth": 6.15493,
+      "height": 129.80833,
+      "gradient": [
+        0.00681,
+        -0.00005
+      ],
+      "minLift": -0.14072,
+      "maxLift": 0.74599
+    },
+    {
+      "centre": [
         186726.52,
         319678.95
       ],
@@ -38,7 +76,7 @@
         0.710017
       ],
       "halfLength": 4.29,
-      "halfWidth": 6.06,
+      "halfWidth": 5.06,
       "height": 128.464,
       "gradient": [
         0,
@@ -46,44 +84,6 @@
       ],
       "minLift": -2.08,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        186738.58,
-        319666.79
-      ],
-      "axis": [
-        0.704184,
-        -0.710017
-      ],
-      "halfLength": 8.58,
-      "halfWidth": 7.56,
-      "height": 129.764,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        186714.41,
-        319691.16
-      ],
-      "axis": [
-        -0.704184,
-        0.710017
-      ],
-      "halfLength": 8.58,
-      "halfWidth": 7.56,
-      "height": 129.707,
-      "gradient": [
-        -0.00665,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -114,8 +114,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D2",
           "ref": "070",
-          "ref:ProRailID": "2876321.0",
-          "ref:ProRailSpoortak": "070_317BV_25.1",
+          "ref:ProRailID": "2891967.0",
+          "ref:ProRailSpoortak": "504_17AV_17.1",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "branch",
@@ -129,7 +129,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,300000,200000,320000 --run nl-9_0 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map valkenburg-brug-e00ba571 --plaats valkenburg --punt 186727,319679 --startdek L0004.e00ba571caae4a01b94f1eb9314ca9fe --type ligger --naam valkenburg-brug-e00ba571",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -143,6 +143,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.51,
+            "dwars": -1.69,
+            "dip": 0.025,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.49,
+            "dwars": 1.93,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.59,
+            "dwars": -1.71,
+            "dip": 0,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.56,
+            "dwars": 1.92,
+            "dip": 0,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 17.2,
       "doorstekend": [
         {
@@ -171,6 +224,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

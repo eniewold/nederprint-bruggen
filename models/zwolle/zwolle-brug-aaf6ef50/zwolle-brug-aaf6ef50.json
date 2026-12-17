@@ -32,6 +32,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        208565.83583,
+        504315.52171
+      ],
+      "axis": [
+        -0.78783,
+        -0.61589
+      ],
+      "halfLength": 18.48562,
+      "halfWidth": 6.49289,
+      "height": 45.4053,
+      "gradient": [
+        0.00276,
+        0.00324
+      ],
+      "minLift": -0.19516,
+      "maxLift": 0.08041
+    },
+    {
+      "centre": [
         208580.22,
         504327.13
       ],
@@ -39,8 +58,8 @@
         -0.787834,
         -0.615888
       ],
-      "halfLength": 8.46,
-      "halfWidth": 6.58,
+      "halfLength": 3.38,
+      "halfWidth": 2.83,
       "height": 44.097,
       "gradient": [
         0,
@@ -63,25 +82,6 @@
       "height": 45.351,
       "gradient": [
         -0.00382,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        208559.38,
-        504310.84
-      ],
-      "axis": [
-        -0.787834,
-        -0.615888
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.08,
-      "height": 45.397,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -141,7 +141,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,500000,220000,520000 --run nl-10_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map zwolle-brug-aaf6ef50 --plaats zwolle --punt 208580,504327 --startdek L0004.aaf6ef5045f2478288789f23a8ee480b --type ligger --naam zwolle-brug-aaf6ef50",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -155,6 +155,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.28,
+            "dwars": 2.09,
+            "dip": 0,
+            "sprong": 0.029,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.32,
+            "dwars": -2.15,
+            "dip": 0,
+            "sprong": 0.021,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.19,
+            "dwars": 2.24,
+            "dip": 0,
+            "sprong": 0.024,
+            "dwarsverschil": 0.024,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.23,
+            "dwars": -2.05,
+            "dip": 0,
+            "sprong": 0.024,
+            "dwarsverschil": 0.024,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -183,6 +232,6 @@
       "geen FIS-brug binnen 35 m",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

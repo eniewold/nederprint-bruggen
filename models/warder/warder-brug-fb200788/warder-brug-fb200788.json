@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        128867.64,
-        508864.9
+        128869.6196,
+        508883.6496
       ],
       "axis": [
-        -0.068719,
-        -0.997636
+        0.06872,
+        0.99764
       ],
-      "halfLength": 3.32,
-      "halfWidth": 7.4,
-      "height": 42.236,
+      "halfLength": 9.01456,
+      "halfWidth": 6.19245,
+      "height": 42.03559,
       "gradient": [
-        -0.00139,
-        0
+        -0.02021,
+        0.0001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.03341,
+      "maxLift": 0.91162
     },
     {
       "centre": [
-        128868.56,
-        508878.16
+        128867.36668,
+        508860.75488
       ],
       "axis": [
-        0.068719,
-        0.997636
+        -0.06872,
+        -0.99764
       ],
-      "halfLength": 3.32,
-      "halfWidth": 7.4,
-      "height": 42.24,
+      "halfLength": 7.67642,
+      "halfWidth": 6.4635,
+      "height": 42.05562,
       "gradient": [
-        0,
-        0
+        -0.02125,
+        0.00011
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.02881,
+      "maxLift": 0.98353
     }
   ],
   "generated": {
@@ -89,7 +89,7 @@
         }
       ],
       "osm": {
-        "id": "way/523679533",
+        "id": "way/523679551",
         "tags": {
           "bridge": "yes",
           "description": "Zaandam - Hoorn",
@@ -106,8 +106,8 @@
           "railway:track_class": "C2",
           "railway:traffic_mode": "passenger",
           "ref": "079",
-          "ref:ProRailID": "2889355.0",
-          "ref:ProRailSpoortak": "626_3AV_31.7",
+          "ref:ProRailID": "2889366.0",
+          "ref:ProRailSpoortak": "626_3BR_31.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -120,7 +120,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,500000,140000,520000 --run nl-6_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map warder-brug-fb200788 --plaats warder --punt 128868,508872 --startdek L0004.fb2007885f154a778fc572e3fd759ed1 --type ligger --naam warder-brug-fb200788",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -137,6 +137,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.28,
+            "dwars": 2.05,
+            "dip": 0.103,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.3,
+            "dwars": -2.07,
+            "dip": 0.167,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.3,
+            "dwars": 2.05,
+            "dip": 0.125,
+            "sprong": 0.03,
+            "dwarsverschil": 0.048,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.28,
+            "dwars": -2.07,
+            "dip": 0.194,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6.6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -145,6 +198,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

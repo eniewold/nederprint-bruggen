@@ -34,41 +34,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        186403.17,
-        579787.61
-      ],
-      "axis": [
-        -0.98182,
-        -0.189815
-      ],
-      "halfLength": 12,
-      "halfWidth": 5.36,
-      "height": 43.788,
-      "gradient": [
-        -0.0003,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        186456.94,
-        579798.01
+        186445.01493,
+        579795.42777
       ],
       "axis": [
         0.98182,
-        0.189815
+        0.18982
       ],
-      "halfLength": 12,
-      "halfWidth": 5.36,
-      "height": 43.792,
+      "halfLength": 8.11138,
+      "halfWidth": 3.90516,
+      "height": 43.67734,
       "gradient": [
-        0,
+        -0.01118,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.3729,
+      "maxLift": 0.41411
+    },
+    {
+      "centre": [
+        186437.24195,
+        579793.83264
+      ],
+      "axis": [
+        0.98182,
+        0.18982
+      ],
+      "halfLength": 0.1696,
+      "halfWidth": 3.80395,
+      "height": 43.76607,
+      "gradient": [
+        -0.01118,
+        0
+      ],
+      "minLift": 2.13542,
+      "maxLift": 2.30049
+    },
+    {
+      "centre": [
+        186411.79087,
+        579788.89057
+      ],
+      "axis": [
+        -0.98182,
+        -0.18982
+      ],
+      "halfLength": 10.62652,
+      "halfWidth": 3.96043,
+      "height": 43.45555,
+      "gradient": [
+        -0.02969,
+        0
+      ],
+      "minLift": 0.01187,
+      "maxLift": 0.91673
+    },
+    {
+      "centre": [
+        186422.11883,
+        579790.78188
+      ],
+      "axis": [
+        -0.98182,
+        -0.18982
+      ],
+      "halfLength": 0.13952,
+      "halfWidth": 3.81162,
+      "height": 43.76727,
+      "gradient": [
+        -0.02969,
+        0
+      ],
+      "minLift": 1.93315,
+      "maxLift": 2.11573
     }
   ],
   "generated": {
@@ -134,7 +172,7 @@
     "type": "ligger",
     "doorvaarthoogte": 3,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,560000,200000,580000 --run nl-9_13 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leeuwarden-spoorbrug-leeuwarden --plaats leeuwarden --punt 186428,579792 --startdek L0004.67be13d123704494a9db8fe4e6bbe63e --type ligger --naam \"Spoorbrug Leeuwarden\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -151,6 +189,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.28,
+            "dwars": 0.29,
+            "dip": 0.26,
+            "sprong": 0.168,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.13,
+            "dwars": 0.41,
+            "dip": 0.117,
+            "sprong": 1.111,
+            "dwarsverschil": 1.138,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -158,7 +231,9 @@
         43.792
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

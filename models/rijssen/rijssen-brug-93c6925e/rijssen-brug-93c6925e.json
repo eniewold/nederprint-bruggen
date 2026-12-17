@@ -13,7 +13,7 @@
     0.518345
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 54.441,
+  "groundHeight": 54.445,
   "groundSamplePoints": [
     [
       -9.93,
@@ -32,6 +32,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        231540.2565,
+        480743.40143
+      ],
+      "axis": [
+        0.85517,
+        0.51834
+      ],
+      "halfLength": 10.48503,
+      "halfWidth": 6.34415,
+      "height": 54.4545,
+      "gradient": [
+        -0.00006,
+        -0.00005
+      ],
+      "minLift": -0.14149,
+      "maxLift": 0.16458
+    },
+    {
+      "centre": [
+        231542.28047,
+        480738.16455
+      ],
+      "axis": [
+        0.85517,
+        0.51834
+      ],
+      "halfLength": 0.76245,
+      "halfWidth": 0.81568,
+      "height": 54.45485,
+      "gradient": [
+        -0.00006,
+        -0.00005
+      ],
+      "minLift": -0.15051,
+      "maxLift": -0.029
+    },
+    {
+      "centre": [
+        231543.19926,
+        480737.90869
+      ],
+      "axis": [
+        0.85517,
+        0.51834
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 54.45485,
+      "gradient": [
+        -0.00006,
+        -0.00005
+      ],
+      "minLift": 2.10417,
+      "maxLift": 2.22417
+    },
+    {
+      "centre": [
+        231519.45956,
+        480731.10601
+      ],
+      "axis": [
+        -0.85517,
+        -0.51834
+      ],
+      "halfLength": 11.74839,
+      "halfWidth": 6.61967,
+      "height": 54.44453,
+      "gradient": [
+        -0.00124,
+        -0.00116
+      ],
+      "minLift": -0.11927,
+      "maxLift": 0.15336
+    },
+    {
+      "centre": [
         231530.1,
         480738.09
       ],
@@ -39,8 +115,8 @@
         0.855172,
         0.518345
       ],
-      "halfLength": 4.94,
-      "halfWidth": 6.02,
+      "halfLength": 2.33,
+      "halfWidth": 2.52,
       "height": 53.18,
       "gradient": [
         0,
@@ -48,44 +124,6 @@
       ],
       "minLift": -2.42,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        231513.16,
-        480727.82
-      ],
-      "axis": [
-        -0.855172,
-        -0.518345
-      ],
-      "halfLength": 9.88,
-      "halfWidth": 7.52,
-      "height": 54.48,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        231546.95,
-        480748.3
-      ],
-      "axis": [
-        0.855172,
-        0.518345
-      ],
-      "halfLength": 9.88,
-      "halfWidth": 7.52,
-      "height": 54.46,
-      "gradient": [
-        -0.00197,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -114,7 +152,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,480000,240000,500000 --run nl-11_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rijssen-brug-93c6925e --plaats rijssen --punt 231530,480738 --startdek L0004.93c6925e2c024df9b220e7f531e308cb --type ligger --naam rijssen-brug-93c6925e",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +166,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.97,
+            "dwars": -2,
+            "dip": 0.04,
+            "sprong": 0.025,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -6.72,
+            "dwars": 2.02,
+            "dip": 0.031,
+            "sprong": 0.025,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.56,
+            "dwars": -2,
+            "dip": 0,
+            "sprong": 0.192,
+            "dwarsverschil": 0.217,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.88,
+            "dwars": 2.02,
+            "dip": 0,
+            "sprong": 0.208,
+            "dwarsverschil": 0.233,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 19.8,
       "doorstekend": [
         {
@@ -141,12 +232,12 @@
       ],
       "opritHoogtes": [
         54.48,
-        54.441
+        54.445
       ]
     },
     "waarschuwingen": [
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

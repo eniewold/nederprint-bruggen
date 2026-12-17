@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        159033.37,
-        464350.17
+        159019.6012,
+        464351.92836
       ],
       "axis": [
-        0.993247,
-        -0.116015
+        -0.99325,
+        0.11602
       ],
-      "halfLength": 3,
-      "halfWidth": 7.63,
-      "height": 46.936,
+      "halfLength": 6.57138,
+      "halfWidth": 5.65091,
+      "height": 46.91147,
       "gradient": [
-        0,
+        0.00013,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.19985,
+      "maxLift": 2.34467
     },
     {
       "centre": [
-        159022.95,
-        464351.39
+        159041.10813,
+        464349.86293
       ],
       "axis": [
-        -0.993247,
-        0.116015
+        0.99325,
+        -0.11602
       ],
-      "halfLength": 3,
-      "halfWidth": 7.63,
-      "height": 46.935,
+      "halfLength": 10.86442,
+      "halfWidth": 6.43312,
+      "height": 46.93148,
       "gradient": [
-        -0.00009,
-        0
+        0.00194,
+        -0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.21396,
+      "maxLift": 0.17808
     }
   ],
   "generated": {
@@ -79,7 +79,7 @@
         }
       ],
       "osm": {
-        "id": "way/424763495",
+        "id": "way/89633060",
         "tags": {
           "bridge": "yes",
           "description": "Amersfoort Aansl. - Barneveld Noord",
@@ -100,8 +100,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "020",
-          "ref:ProRailID": "2878188.0",
-          "ref:ProRailSpoortak": "020_3AV_60.2",
+          "ref:ProRailID": "2878192.0",
+          "ref:ProRailSpoortak": "020_3BR_60.3",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -114,7 +114,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,460000,160000,480000 --run nl-7_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amersfoort-brug-853a458d --plaats amersfoort --punt 159028,464351 --startdek L0004.853a458d7c0b4f9fbc41dc8b2832570b --type ligger --naam amersfoort-brug-853a458d",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +131,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.23,
+            "dwars": -2.07,
+            "dip": 0.012,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.22,
+            "dwars": 1.96,
+            "dip": 0.022,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.22,
+            "dwars": -2.08,
+            "dip": 0.013,
+            "sprong": 0.025,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.23,
+            "dwars": 1.95,
+            "dip": 0.024,
+            "sprong": 0.025,
+            "dwarsverschil": 0.004,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -141,6 +194,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

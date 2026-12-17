@@ -16,7 +16,7 @@
   "groundHeight": 43.693,
   "groundSamplePoints": [
     [
-      -5.85,
+      -5.84,
       0
     ],
     [
@@ -37,6 +37,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        113010.85888,
+        551355.92499
+      ],
+      "axis": [
+        0.05779,
+        0.99833
+      ],
+      "halfLength": 6.85085,
+      "halfWidth": 3.1727,
+      "height": 43.71622,
+      "gradient": [
+        0.0077,
+        0
+      ],
+      "minLift": -0.27651,
+      "maxLift": -0.02615
+    },
+    {
+      "centre": [
+        113006.48187,
+        551353.13074
+      ],
+      "axis": [
+        0.05779,
+        0.99833
+      ],
+      "halfLength": 2.71429,
+      "halfWidth": 0.14471,
+      "height": 43.6928,
+      "gradient": [
+        0.0077,
+        0
+      ],
+      "minLift": -0.15812,
+      "maxLift": 0.01982
+    },
+    {
+      "centre": [
+        113007.12072,
+        551350.49469
+      ],
+      "axis": [
+        0.05779,
+        0.99833
+      ],
+      "halfLength": 0.12505,
+      "halfWidth": 0.12809,
+      "height": 43.67282,
+      "gradient": [
+        0.0077,
+        0
+      ],
+      "minLift": -0.1626,
+      "maxLift": -0.03361
+    },
+    {
+      "centre": [
+        113009.62509,
+        551342.52115
+      ],
+      "axis": [
+        -0.05779,
+        -0.99833
+      ],
+      "halfLength": 1.4312,
+      "halfWidth": 2.6129,
+      "height": 43.66786,
+      "gradient": [
+        -0.00387,
+        0
+      ],
+      "minLift": -0.28144,
+      "maxLift": -0.04446
+    },
+    {
+      "centre": [
         113008.38,
         551345.71
       ],
@@ -45,52 +121,14 @@
         0.998329
       ],
       "halfLength": 2.48,
-      "halfWidth": 5.05,
+      "halfWidth": 1.05,
       "height": 42.396,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.19,
+      "minLift": -2.2,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        113007.72,
-        551334.31
-      ],
-      "axis": [
-        -0.05779,
-        -0.998329
-      ],
-      "halfLength": 5.57,
-      "halfWidth": 6.55,
-      "height": 43.696,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        113009.01,
-        551356.57
-      ],
-      "axis": [
-        0.05779,
-        0.998329
-      ],
-      "halfLength": 5.57,
-      "halfWidth": 6.55,
-      "height": 43.694,
-      "gradient": [
-        -0.00025,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -163,7 +201,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,540000,120000,560000 --run nl-5_12 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map den-helder-brug-3236e980 --plaats den-helder --punt 113008,551346 --startdek L0004.3236e98097814d4cbb12f145d6a7c3e2 --type ligger --naam den-helder-brug-3236e980",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -177,31 +215,74 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.38,
+            "dwars": -1.76,
+            "dip": 0.055,
+            "sprong": 0.028,
+            "dwarsverschil": 0.04,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.43,
+            "dwars": -1.81,
+            "dip": 0.008,
+            "sprong": 0.023,
+            "dwarsverschil": 0.023,
+            "ontbrekend": 1
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 11.1,
       "doorstekend": [
         {
-          "gmlId": "G0400.2ffc03f8a3c347aeb48566a7d1f90898",
-          "klasse": "Forest",
-          "oppervlak": 6.3,
-          "onderDek": 0.28,
-          "bovenDekOnderkant": 1.19,
-          "actie": "verlagen"
-        },
-        {
           "gmlId": "L0004.4cd67a7bfe2f41c99a52000595f6ea6f",
           "klasse": "Road",
-          "oppervlak": 227.8,
+          "oppervlak": 228,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.19,
+          "bovenDekOnderkant": 1.2,
           "actie": "verlagen"
         },
         {
           "gmlId": "G0400.f7cd66398d144b3888142105a7db94d1",
           "klasse": "Forest",
-          "oppervlak": 7.3,
-          "onderDek": 0.75,
-          "bovenDekOnderkant": 1.05,
+          "oppervlak": 7.2,
+          "onderDek": 0.98,
+          "bovenDekOnderkant": 1.06,
           "actie": "verbergen"
+        },
+        {
+          "gmlId": "G0400.2ffc03f8a3c347aeb48566a7d1f90898",
+          "klasse": "Forest",
+          "oppervlak": 6.3,
+          "onderDek": 0.26,
+          "bovenDekOnderkant": 0.81,
+          "actie": "verlagen"
+        },
+        {
+          "gmlId": "G0400.7b7940c7b6834baeb92213dad26cc746",
+          "klasse": "Separation",
+          "oppervlak": 8.8,
+          "onderDek": 0.18,
+          "bovenDekOnderkant": 0.05,
+          "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
@@ -210,8 +291,9 @@
       ]
     },
     "waarschuwingen": [
-      "3 PDOK-vorm(en) door het dek: 1 verborgen, 2 verlaagd"
+      "4 PDOK-vorm(en) door het dek: 1 verborgen, 3 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

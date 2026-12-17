@@ -35,6 +35,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        200125.13361,
+        323151.96295
+      ],
+      "axis": [
+        -0.94993,
+        0.31245
+      ],
+      "halfLength": 10.89775,
+      "halfWidth": 4.40689,
+      "height": 184.10962,
+      "gradient": [
+        -0.03891,
+        0
+      ],
+      "minLift": -0.10209,
+      "maxLift": 5.86615
+    },
+    {
+      "centre": [
+        200110.92408,
+        323152.33207
+      ],
+      "axis": [
+        -0.94993,
+        0.31245
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 183.5799,
+      "gradient": [
+        -0.03891,
+        0
+      ],
+      "minLift": -0.23732,
+      "maxLift": -0.11732
+    },
+    {
+      "centre": [
         200183.62,
         323133.59
       ],
@@ -42,34 +80,15 @@
         0.949934,
         -0.312449
       ],
-      "halfLength": 44.45,
-      "halfWidth": 4.57,
-      "height": 183.257,
+      "halfLength": 36.27,
+      "halfWidth": 3.32,
+      "height": 182.95377003226733,
       "gradient": [
-        0,
+        -0.006421136722850436,
         0
       ],
       "minLift": -2.08,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        200124.29,
-        323153.11
-      ],
-      "axis": [
-        -0.949934,
-        0.312449
-      ],
-      "halfLength": 12,
-      "halfWidth": 6.07,
-      "height": 184.557,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -82,9 +101,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 6.07,
-      "height": 184.224,
+      "height": 183.8053340984222,
       "gradient": [
-        -0.02776,
+        -0.007236449937517857,
         0
       ],
       "minLift": 0.05,
@@ -154,7 +173,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,320000,220000,340000 --run nl-10_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map landgraaf-brug-8ea9f91b --plaats landgraaf --punt 200184,323134 --startdek L0004.8ea9f91b540448b596c7ab966c525bce --type ligger --naam landgraaf-brug-8ea9f91b",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -168,12 +187,43 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -50.44,
+            "dwars": -0.73,
+            "dip": 0.373,
+            "sprong": 0.034,
+            "dwarsverschil": 0.05,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 36.7,
+            "dwars": -0.72,
+            "dip": 8.651,
+            "sprong": 9.855,
+            "dwarsverschil": 0.918,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.d48a24b97eab4914b0056e6777049cd5",
           "klasse": "Forest",
-          "oppervlak": 893.6,
+          "oppervlak": 374.3,
           "onderDek": 0,
           "bovenDekOnderkant": 1.08,
           "actie": "verlagen"
@@ -194,8 +244,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

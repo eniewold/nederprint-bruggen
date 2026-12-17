@@ -44,9 +44,9 @@
       ],
       "halfLength": 30.53,
       "halfWidth": 15.64,
-      "height": 50.261,
+      "height": 49.920076006132284,
       "gradient": [
-        0,
+        0.009478314242879952,
         0
       ],
       "minLift": -1.66,
@@ -63,9 +63,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 17.14,
-      "height": 51.177,
+      "height": 50.77068069287394,
       "gradient": [
-        -0.03199,
+        -0.008347228638168799,
         0
       ],
       "minLift": 0.05,
@@ -82,9 +82,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 17.14,
-      "height": 51.561,
+      "height": 51.61959646043178,
       "gradient": [
-        0,
+        0.005648382829686642,
         0
       ],
       "minLift": 0.05,
@@ -145,7 +145,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-2075e353 --plaats amsterdam --punt 117748,483454 --startdek L0004.2075e3532c6546e99ae8e9db63b6271f --type ligger --naam \"Zuidelijke Ringspoorbaan\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -159,16 +159,88 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -24.53,
+            "dwars": 11.13,
+            "dip": 1.151,
+            "sprong": 1.278,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -36.52,
+            "dwars": -11.12,
+            "dip": 0,
+            "sprong": 0.005,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -24.69,
+            "dwars": 6.62,
+            "dip": 1.214,
+            "sprong": 1.29,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -36.52,
+            "dwars": -6.85,
+            "dip": 0,
+            "sprong": 0.005,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 36.37,
+            "dwars": 8.53,
+            "dip": 0.298,
+            "sprong": 0.546,
+            "dwarsverschil": 0.169,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 24.29,
+            "dwars": -10.83,
+            "dip": 0.952,
+            "sprong": 1.309,
+            "dwarsverschil": 0.067,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 36.18,
+            "dwars": 4.04,
+            "dip": 0.485,
+            "sprong": 0.703,
+            "dwarsverschil": 0.114,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 24.29,
+            "dwars": -6.58,
+            "dip": 0.95,
+            "sprong": 1.309,
+            "dwarsverschil": 0.067,
+            "ontbrekend": 0
+          }
+        ],
+        "reden": "geen veilige verkleining van de verlaging",
+        "dekGevormd": true
+      },
       "oprithelling": 24,
       "doorstekend": [
-        {
-          "gmlId": "L0002.9f63fe46cd3d6125e05332a1e90a5116",
-          "klasse": "Forest",
-          "oppervlak": 22110.9,
-          "onderDek": 0.01,
-          "bovenDekOnderkant": 0.66,
-          "actie": "verlagen"
-        },
         {
           "gmlId": "L0002.8f71343a7f354efcab09f526712ad56a",
           "klasse": "Terrain",
@@ -176,6 +248,14 @@
           "onderDek": 0.9,
           "bovenDekOnderkant": 0.66,
           "actie": "verbergen"
+        },
+        {
+          "gmlId": "L0002.9f63fe46cd3d6125e05332a1e90a5116",
+          "klasse": "Forest",
+          "oppervlak": 7060.5,
+          "onderDek": 0.01,
+          "bovenDekOnderkant": 0.66,
+          "actie": "verlagen"
         },
         {
           "gmlId": "L0004.7b477f6fbffa47539a576e61f78eed3d",
@@ -188,7 +268,7 @@
         {
           "gmlId": "L0004.31725e76d03443d7a9dbaec7af49f206",
           "klasse": "Road",
-          "oppervlak": 16615.2,
+          "oppervlak": 6303.8,
           "onderDek": 0,
           "bovenDekOnderkant": 0.21,
           "actie": "verlagen"
@@ -209,8 +289,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "5 PDOK-vorm(en) door het dek: 2 verborgen, 3 verlaagd"
+      "5 PDOK-vorm(en) door het dek: 2 verborgen, 3 verlaagd",
+      "spoorbrug controleren: geen veilige verkleining van de verlaging"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

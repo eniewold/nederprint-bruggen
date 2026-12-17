@@ -30,22 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        104160.82,
-        495310.31
+        104164.37767,
+        495312.76238
       ],
       "axis": [
-        -0.816421,
-        -0.577457
+        -0.81642,
+        -0.57746
       ],
-      "halfLength": 12,
-      "halfWidth": 5.52,
-      "height": 47.14,
+      "halfLength": 9.18085,
+      "halfWidth": 3.5712,
+      "height": 47.15882,
       "gradient": [
-        0,
+        0.00516,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.16104,
+      "maxLift": 3.9311
+    },
+    {
+      "centre": [
+        104158.79498,
+        495304.45961
+      ],
+      "axis": [
+        -0.81642,
+        -0.57746
+      ],
+      "halfLength": 0.12067,
+      "halfWidth": 0.12386,
+      "height": 47.20713,
+      "gradient": [
+        0.00516,
+        0
+      ],
+      "minLift": -0.14307,
+      "maxLift": -0.01859
     },
     {
       "centre": [
@@ -93,7 +112,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map driehuis-nh-brug-d0a3143f --plaats driehuis-nh --punt 104181,495325 --startdek L0004.d0a3143f463b4cdbbd350f4b954bd1ca --type ligger --naam driehuis-nh-brug-d0a3143f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -107,6 +126,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.15,
+            "dwars": -0.7,
+            "dip": 0.016,
+            "sprong": 0.024,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.75,
+            "dwars": -0.7,
+            "dip": 0.021,
+            "sprong": 0.064,
+            "dwarsverschil": 0.05,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -118,6 +168,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

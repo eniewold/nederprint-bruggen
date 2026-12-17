@@ -32,6 +32,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        204671.37159,
+        483718.24531
+      ],
+      "axis": [
+        0.39208,
+        0.91993
+      ],
+      "halfLength": 0.98383,
+      "halfWidth": 4.44445,
+      "height": 47.66468,
+      "gradient": [
+        -0.0063,
+        0.00126
+      ],
+      "minLift": 0.02313,
+      "maxLift": 0.16099
+    },
+    {
+      "centre": [
+        204668.13258,
+        483724.76392
+      ],
+      "axis": [
+        0.39208,
+        0.91993
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 47.64185,
+      "gradient": [
+        -0.0063,
+        0.00126
+      ],
+      "minLift": 0.08189,
+      "maxLift": 0.20189
+    },
+    {
+      "centre": [
+        204661.77971,
+        483710.17833
+      ],
+      "axis": [
+        -0.39208,
+        -0.91993
+      ],
+      "halfLength": 0.12294,
+      "halfWidth": 0.16683,
+      "height": 47.62877,
+      "gradient": [
+        -0.00878,
+        0.00175
+      ],
+      "minLift": 0.01948,
+      "maxLift": 0.14001
+    },
+    {
+      "centre": [
+        204661.98225,
+        483710.10483
+      ],
+      "axis": [
+        -0.39208,
+        -0.91993
+      ],
+      "halfLength": 0.12576,
+      "halfWidth": 0.12429,
+      "height": 47.62925,
+      "gradient": [
+        -0.00878,
+        0.00175
+      ],
+      "minLift": 0.08774,
+      "maxLift": 0.20853
+    },
+    {
+      "centre": [
         204669.76,
         483714.46
       ],
@@ -39,8 +115,8 @@
         0.392084,
         0.919929
       ],
-      "halfLength": 4.4,
-      "halfWidth": 6.32,
+      "halfLength": 3.17,
+      "halfWidth": 5.57,
       "height": 46.39,
       "gradient": [
         0,
@@ -48,44 +124,6 @@
       ],
       "minLift": -1.16,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        204662.85,
-        483698.26
-      ],
-      "axis": [
-        -0.392084,
-        -0.919929
-      ],
-      "halfLength": 8.81,
-      "halfWidth": 7.82,
-      "height": 47.676,
-      "gradient": [
-        -0.00158,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        204676.66,
-        483730.67
-      ],
-      "axis": [
-        0.392084,
-        0.919929
-      ],
-      "halfLength": 8.81,
-      "halfWidth": 7.82,
-      "height": 47.69,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -114,7 +152,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,480000,220000,500000 --run nl-10_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map olst-brug-fdafe95b --plaats olst --punt 204670,483714 --startdek L0004.fdafe95b54c912c7e0530b29a8c08e6b --type ligger --naam olst-brug-fdafe95b",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +166,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.68,
+            "dwars": 2.03,
+            "dip": 0.03,
+            "sprong": 0.075,
+            "dwarsverschil": 0.007,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.48,
+            "dwars": -2,
+            "dip": 0.103,
+            "sprong": 0.064,
+            "dwarsverschil": 0.014,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.48,
+            "dwars": 2.04,
+            "dip": 0.052,
+            "sprong": 0.035,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 3.68,
+            "dwars": -2,
+            "dip": 0.13,
+            "sprong": 0.035,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 1
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 17.6,
       "doorstekend": [
         {
@@ -145,8 +236,9 @@
       ]
     },
     "waarschuwingen": [
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        230447.53,
-        594621.1
+        230440.69619,
+        594675.36627
       ],
       "axis": [
-        0.125067,
-        -0.992148
+        -0.12507,
+        0.99215
       ],
-      "halfLength": 12,
-      "halfWidth": 4.08,
-      "height": 42.913,
+      "halfLength": 10.01906,
+      "halfWidth": 3.04105,
+      "height": 42.79167,
       "gradient": [
-        0,
+        -0.00977,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.15248,
+      "maxLift": 0.09314
     },
     {
       "centre": [
-        230440.24,
-        594678.89
+        230446.40929,
+        594632.26209
       ],
       "axis": [
-        -0.125067,
-        0.992148
+        0.12507,
+        -0.99215
       ],
-      "halfLength": 12,
-      "halfWidth": 4.08,
-      "height": 42.894,
+      "halfLength": 2.52198,
+      "halfWidth": 2.59829,
+      "height": 42.98409,
       "gradient": [
-        -0.00159,
+        0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.20398,
+      "maxLift": 0.52793
     }
   ],
   "generated": {
@@ -124,7 +124,7 @@
     "type": "ligger",
     "doorvaarthoogte": 3.22,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,580000,240000,600000 --run nl-11_14 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map winsum-spoorbrug-winsum --plaats winsum --punt 230444,594650 --startdek G0053.338350b058a86d16e053660013ac006a --type ligger --naam \"Spoorbrug Winsum\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -141,6 +141,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -15.5,
+            "dwars": 0.31,
+            "dip": 0,
+            "sprong": 0.069,
+            "dwarsverschil": 0.338,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.75,
+            "dwars": 0.31,
+            "dip": 0.02,
+            "sprong": 0.138,
+            "dwarsverschil": 0.111,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -148,7 +183,9 @@
         42.875
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

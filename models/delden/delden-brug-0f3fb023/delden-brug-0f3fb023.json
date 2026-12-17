@@ -32,6 +32,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        245921.38961,
+        475521.51312
+      ],
+      "axis": [
+        0.99749,
+        0.0708
+      ],
+      "halfLength": 9.98663,
+      "halfWidth": 6.17538,
+      "height": 62.57042,
+      "gradient": [
+        -0.00526,
+        0.00004
+      ],
+      "minLift": -0.25488,
+      "maxLift": 0.43008
+    },
+    {
+      "centre": [
         245876.58,
         475519.41
       ],
@@ -44,25 +63,6 @@
       "height": 62.647,
       "gradient": [
         -0.00001,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        245923.2,
-        475522.72
-      ],
-      "axis": [
-        0.997491,
-        0.0708
-      ],
-      "halfLength": 11.68,
-      "halfWidth": 7.2,
-      "height": 62.647,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -126,7 +126,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map delden-brug-0f3fb023 --plaats delden --punt 245900,475521",
+    "opdracht": "node scripts/bridges/genereer.mjs --map delden-brug-0f3fb023 --plaats delden --punt 245900,475521 --startdek L0004.0f3fb023a4e34d5c8cbffa2da5bc0d2e --type ligger --naam delden-brug-0f3fb023",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -140,6 +140,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.61,
+            "dwars": 1.93,
+            "dip": 0,
+            "sprong": 0.014,
+            "dwarsverschil": 0.015,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -11.65,
+            "dwars": -2.22,
+            "dip": 0,
+            "sprong": 0.028,
+            "dwarsverschil": 0.016,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.66,
+            "dwars": 1.85,
+            "dip": 0.041,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.63,
+            "dwars": -2.28,
+            "dip": 0.036,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 23.4,
       "doorstekend": [],
       "opritHoogtes": [
@@ -150,6 +199,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

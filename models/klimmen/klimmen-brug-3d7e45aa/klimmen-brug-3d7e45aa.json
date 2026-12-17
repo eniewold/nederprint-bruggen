@@ -32,6 +32,101 @@
   "terrainCorrections": [
     {
       "centre": [
+        189667.2403,
+        319035.36408
+      ],
+      "axis": [
+        -0.64749,
+        -0.76207
+      ],
+      "halfLength": 11.75928,
+      "halfWidth": 6.97437,
+      "height": 148.81138,
+      "gradient": [
+        -0.0334,
+        0.00005
+      ],
+      "minLift": -0.2284,
+      "maxLift": 0.49682
+    },
+    {
+      "centre": [
+        189694.68905,
+        319069.56881
+      ],
+      "axis": [
+        0.64749,
+        0.76207
+      ],
+      "halfLength": 2.33062,
+      "halfWidth": 4.70448,
+      "height": 149.44132,
+      "gradient": [
+        -0.02234,
+        -0.00036
+      ],
+      "minLift": 0.54468,
+      "maxLift": 0.91052
+    },
+    {
+      "centre": [
+        189697.87501,
+        319064.4328
+      ],
+      "axis": [
+        0.64749,
+        0.76207
+      ],
+      "halfLength": 0.36815,
+      "halfWidth": 0.21581,
+      "height": 149.48473,
+      "gradient": [
+        -0.02234,
+        -0.00036
+      ],
+      "minLift": 0.46875,
+      "maxLift": 0.6237
+    },
+    {
+      "centre": [
+        189698.65736,
+        319064.28274
+      ],
+      "axis": [
+        0.64749,
+        0.76207
+      ],
+      "halfLength": 0.28505,
+      "halfWidth": 0.12596,
+      "height": 149.47622,
+      "gradient": [
+        -0.02234,
+        -0.00036
+      ],
+      "minLift": 0.41628,
+      "maxLift": 0.56341
+    },
+    {
+      "centre": [
+        189699.85075,
+        319064.95786
+      ],
+      "axis": [
+        0.64749,
+        0.76207
+      ],
+      "halfLength": 1.25494,
+      "halfWidth": 0.44038,
+      "height": 149.44763,
+      "gradient": [
+        -0.02234,
+        -0.00036
+      ],
+      "minLift": 0.28577,
+      "maxLift": 0.5371
+    },
+    {
+      "centre": [
         189684.49,
         319055.85
       ],
@@ -40,52 +135,14 @@
         -0.762073
       ],
       "halfLength": 10.01,
-      "halfWidth": 6.07,
-      "height": 148.226,
+      "halfWidth": 5.32,
+      "height": 148.07302060502053,
       "gradient": [
-        0,
+        -0.0095135881644615,
         0
       ],
       "minLift": -1.39,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        189702.62,
-        319077.19
-      ],
-      "axis": [
-        0.647491,
-        0.762073
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.57,
-      "height": 149.526,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        189666.36,
-        319034.51
-      ],
-      "axis": [
-        -0.647491,
-        -0.762073
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.57,
-      "height": 149.373,
-      "gradient": [
-        -0.01276,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -139,7 +196,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,300000,200000,320000 --run nl-9_0 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map klimmen-brug-3d7e45aa --plaats klimmen --punt 189684,319056 --startdek L0004.3d7e45aadbdc420fb32315f9dfa6adcf --type ligger --naam klimmen-brug-3d7e45aa",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -153,20 +210,73 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -14.95,
+            "dwars": -1.88,
+            "dip": 0.195,
+            "sprong": 0.029,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -15.01,
+            "dwars": 2.14,
+            "dip": 0.123,
+            "sprong": 0.029,
+            "dwarsverschil": 0.007,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.07,
+            "dwars": -1.87,
+            "dip": 0.217,
+            "sprong": 0.036,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.08,
+            "dwars": 2.14,
+            "dip": 0.16,
+            "sprong": 0.036,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 4
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.f5851bfcb95a4530a3638a964de832a3",
           "klasse": "Road",
-          "oppervlak": 23969.2,
-          "onderDek": 0.01,
+          "oppervlak": 1692.7,
+          "onderDek": 0.02,
           "bovenDekOnderkant": 0.39,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0004.c4b1b4574c064e489b91b79ed5ca33e2",
           "klasse": "Forest",
-          "oppervlak": 4355.2,
+          "oppervlak": 2634.2,
           "onderDek": 0.02,
           "bovenDekOnderkant": 0.36,
           "actie": "verlagen"
@@ -174,8 +284,8 @@
         {
           "gmlId": "L0004.76007b72a364465888904996265c8486",
           "klasse": "Road",
-          "oppervlak": 33452.9,
-          "onderDek": 0.01,
+          "oppervlak": 6486.3,
+          "onderDek": 0.02,
           "bovenDekOnderkant": 0.36,
           "actie": "verlagen"
         },
@@ -213,6 +323,6 @@
       "geen FIS-brug binnen 35 m",
       "6 PDOK-vorm(en) door het dek: 0 verborgen, 6 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

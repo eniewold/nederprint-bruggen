@@ -33,6 +33,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        201410.3124,
+        500782.94785
+      ],
+      "axis": [
+        0.72826,
+        0.6853
+      ],
+      "halfLength": 12.81691,
+      "halfWidth": 6.93562,
+      "height": 48.5872,
+      "gradient": [
+        -0.01811,
+        0.01355
+      ],
+      "minLift": -0.37729,
+      "maxLift": 0.26033
+    },
+    {
+      "centre": [
+        201386.35619,
+        500759.24055
+      ],
+      "axis": [
+        -0.72826,
+        -0.6853
+      ],
+      "halfLength": 13.38408,
+      "halfWidth": 6.59493,
+      "height": 48.96004,
+      "gradient": [
+        0.00295,
+        -0.00221
+      ],
+      "minLift": -0.2495,
+      "maxLift": 0.19202
+    },
+    {
+      "centre": [
+        201397.13896,
+        500761.39078
+      ],
+      "axis": [
+        -0.72826,
+        -0.6853
+      ],
+      "halfLength": 0.12314,
+      "halfWidth": 0.12535,
+      "height": 48.91963,
+      "gradient": [
+        0.00295,
+        -0.00221
+      ],
+      "minLift": 1.0179,
+      "maxLift": 1.15634
+    },
+    {
+      "centre": [
         201400.04,
         500772.1
       ],
@@ -40,53 +97,15 @@
         0.728259,
         0.685302
       ],
-      "halfLength": 5.26,
-      "halfWidth": 6.74,
-      "height": 47.745,
+      "halfLength": 1.61,
+      "halfWidth": 5.99,
+      "height": 47.58630068626497,
       "gradient": [
-        0,
+        -0.015831110095487076,
         0
       ],
       "minLift": -2.3,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        201384.73,
-        500757.7
-      ],
-      "axis": [
-        -0.728259,
-        -0.685302
-      ],
-      "halfLength": 10.52,
-      "halfWidth": 8.24,
-      "height": 49.045,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        201415.36,
-        500786.52
-      ],
-      "axis": [
-        0.728259,
-        0.685302
-      ],
-      "halfLength": 10.52,
-      "halfWidth": 8.24,
-      "height": 48.877,
-      "gradient": [
-        -0.0159,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -115,7 +134,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,500000,220000,520000 --run nl-10_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map zwolle-brug-0141a730 --plaats zwolle --punt 201400,500772 --startdek L0004.0141a7302ac34e009bc0501871c68979 --type ligger --naam zwolle-brug-0141a730",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -129,6 +148,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.96,
+            "dwars": -2.16,
+            "dip": 0.177,
+            "sprong": 0.084,
+            "dwarsverschil": 0.081,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.77,
+            "dwars": 2.11,
+            "dip": 0.127,
+            "sprong": 0.016,
+            "dwarsverschil": 0.018,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.75,
+            "dwars": -2.16,
+            "dip": 0.108,
+            "sprong": 0.087,
+            "dwarsverschil": 0.095,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.97,
+            "dwars": 2.14,
+            "dip": 0.051,
+            "sprong": 0.034,
+            "dwarsverschil": 0.042,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 21,
       "doorstekend": [
         {
@@ -173,6 +245,6 @@
       "geen FIS-brug binnen 35 m",
       "4 PDOK-vorm(en) door het dek: 1 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

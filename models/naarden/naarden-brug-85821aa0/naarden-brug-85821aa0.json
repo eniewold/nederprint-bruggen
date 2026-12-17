@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        137406.85203,
+        481556.65646
+      ],
+      "axis": [
+        0.87305,
+        0.48763
+      ],
+      "halfLength": 0.7223,
+      "halfWidth": 4.25188,
+      "height": 55.60818,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 1.69626,
+      "maxLift": 2.82438
+    },
+    {
+      "centre": [
+        137416.18442,
+        481562.37828
+      ],
+      "axis": [
+        0.87305,
+        0.48763
+      ],
+      "halfLength": 10.74948,
+      "halfWidth": 6.33001,
+      "height": 55.60801,
+      "gradient": [
+        -0.00002,
+        0
+      ],
+      "minLift": -0.19552,
+      "maxLift": 1.99517
+    },
+    {
+      "centre": [
         137233.6,
         481460.11
       ],
@@ -41,28 +79,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 9.22,
-      "height": 55.012,
+      "height": 54.26080484576494,
       "gradient": [
-        -0.05191,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        137417.09,
-        481562.59
-      ],
-      "axis": [
-        0.873052,
-        0.487627
-      ],
-      "halfLength": 12,
-      "halfWidth": 9.22,
-      "height": 55.635,
-      "gradient": [
-        0,
+        -0.010610247095537595,
         0
       ],
       "minLift": 0.05,
@@ -126,7 +145,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map naarden-brug-85821aa0 --plaats naarden --punt 137325,481511",
+    "opdracht": "node scripts/bridges/genereer.mjs --map naarden-brug-85821aa0 --plaats naarden --punt 137325,481511 --startdek L0004.85821aa02bec4934bcfd288bfe4915c4 --type ligger --naam naarden-brug-85821aa0",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -140,6 +159,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -93.02,
+            "dwars": -2.28,
+            "dip": 0,
+            "sprong": 0.341,
+            "dwarsverschil": 0.183,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -92.95,
+            "dwars": 1.72,
+            "dip": 0,
+            "sprong": 0.139,
+            "dwarsverschil": 0.176,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 92.93,
+            "dwars": -2.18,
+            "dip": 0.061,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 92.76,
+            "dwars": 1.82,
+            "dip": 0.064,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -148,8 +216,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

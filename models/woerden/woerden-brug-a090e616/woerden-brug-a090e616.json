@@ -13,7 +13,7 @@
     -0.466033
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 43.602,
+  "groundHeight": 43.598,
   "groundSamplePoints": [
     [
       -6.21,
@@ -30,6 +30,120 @@
   "terrainCorrections": [
     {
       "centre": [
+        122744.05889,
+        456163.2007
+      ],
+      "axis": [
+        -0.88477,
+        -0.46603
+      ],
+      "halfLength": 12.04942,
+      "halfWidth": 5.28212,
+      "height": 43.37418,
+      "gradient": [
+        -0.01695,
+        0.0003
+      ],
+      "minLift": -0.28301,
+      "maxLift": 0.26945
+    },
+    {
+      "centre": [
+        122749.17736,
+        456159.07786
+      ],
+      "axis": [
+        -0.88477,
+        -0.46603
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 43.42017,
+      "gradient": [
+        -0.01695,
+        0.0003
+      ],
+      "minLift": 0.10372,
+      "maxLift": 0.22372
+    },
+    {
+      "centre": [
+        122774.4664,
+        456179.04889
+      ],
+      "axis": [
+        0.88477,
+        0.46603
+      ],
+      "halfLength": 10.31318,
+      "halfWidth": 5.62135,
+      "height": 43.55625,
+      "gradient": [
+        -0.00186,
+        0.00002
+      ],
+      "minLift": -0.1635,
+      "maxLift": 0.24987
+    },
+    {
+      "centre": [
+        122779.00646,
+        456175.14423
+      ],
+      "axis": [
+        0.88477,
+        0.46603
+      ],
+      "halfLength": 0.1203,
+      "halfWidth": 0.12392,
+      "height": 43.55204,
+      "gradient": [
+        -0.00186,
+        0.00002
+      ],
+      "minLift": -0.14015,
+      "maxLift": 0.00575
+    },
+    {
+      "centre": [
+        122769.30196,
+        456167.54873
+      ],
+      "axis": [
+        0.88477,
+        0.46603
+      ],
+      "halfLength": 0.43723,
+      "halfWidth": 0.37602,
+      "height": 43.57449,
+      "gradient": [
+        -0.00186,
+        0.00002
+      ],
+      "minLift": -0.16247,
+      "maxLift": -0.00443
+    },
+    {
+      "centre": [
+        122769.1398,
+        456167.19688
+      ],
+      "axis": [
+        0.88477,
+        0.46603
+      ],
+      "halfLength": 0.12495,
+      "halfWidth": 0.13156,
+      "height": 43.57506,
+      "gradient": [
+        -0.00186,
+        0.00002
+      ],
+      "minLift": 0.39643,
+      "maxLift": 0.52975
+    },
+    {
+      "centre": [
         122760.29,
         456170.95
       ],
@@ -38,52 +152,14 @@
         -0.466033
       ],
       "halfLength": 3.11,
-      "halfWidth": 5.41,
-      "height": 42.304,
+      "halfWidth": 4.66,
+      "height": 42.3,
       "gradient": [
         0,
         0
       ],
       "minLift": -1.52,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        122771.28,
-        456176.74
-      ],
-      "axis": [
-        0.884767,
-        0.466033
-      ],
-      "halfLength": 6.21,
-      "halfWidth": 6.91,
-      "height": 43.604,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        122749.3,
-        456165.16
-      ],
-      "axis": [
-        -0.884767,
-        -0.466033
-      ],
-      "halfLength": 6.21,
-      "halfWidth": 6.91,
-      "height": 43.603,
-      "gradient": [
-        -0.0001,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -137,7 +213,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,440000,140000,460000 --run nl-6_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map woerden-brug-a090e616 --plaats woerden --punt 122760,456171 --startdek L0004.a090e616760c4d1495bf6701066b0277 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -154,34 +230,87 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.12,
+            "dwars": 2.54,
+            "dip": 0.019,
+            "sprong": 0.054,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -6.17,
+            "dwars": -1.57,
+            "dip": 0.028,
+            "sprong": 0.148,
+            "dwarsverschil": 0.123,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.17,
+            "dwars": 2.55,
+            "dip": 0.147,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.1,
+            "dwars": -1.56,
+            "dip": 0.146,
+            "sprong": 0.106,
+            "dwarsverschil": 0.076,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 4
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 12.4,
       "doorstekend": [
         {
           "gmlId": "L0004.51ea54d731854a36bae51ac8b95b2665",
           "klasse": "Forest",
-          "oppervlak": 6239.8,
-          "onderDek": 0.01,
+          "oppervlak": 743.4,
+          "onderDek": 0.04,
           "bovenDekOnderkant": 0.52,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0004.c25c2617e1d24b5a895d182467804025",
           "klasse": "Forest",
-          "oppervlak": 724.3,
-          "onderDek": 0.03,
-          "bovenDekOnderkant": 0.43,
+          "oppervlak": 528.1,
+          "onderDek": 0.04,
+          "bovenDekOnderkant": 0.44,
           "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
-        43.604,
-        43.602
+        43.6,
+        43.598
       ]
     },
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

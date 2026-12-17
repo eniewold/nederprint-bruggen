@@ -37,11 +37,11 @@
         0.569747,
         -0.82182
       ],
-      "halfLength": 15.53,
-      "halfWidth": 13.36,
-      "height": 44.681,
+      "halfLength": 6.87,
+      "halfWidth": 10.36,
+      "height": 44.40874502939427,
       "gradient": [
-        0,
+        -0.014152150739241769,
         0
       ],
       "minLift": -1.47,
@@ -58,9 +58,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 14.86,
-      "height": 45.981,
+      "height": 46.08392812905036,
       "gradient": [
-        0,
+        0.008571241916724462,
         0
       ],
       "minLift": 0.05,
@@ -77,9 +77,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 14.86,
-      "height": 45.676,
+      "height": 45.13483575856803,
       "gradient": [
-        -0.02542,
+        -0.01974168381330177,
         0
       ],
       "minLift": 0.05,
@@ -118,6 +118,7 @@
           "ref": "112",
           "source": "ProRail",
           "source:date": "2024-07-18",
+          "start_date": "2024-07-27 05:12",
           "usage": "main",
           "voltage": "1500",
           "wikidata": "Q801843",
@@ -132,7 +133,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map delft-brug-e552603a --plaats delft --punt 83596,448230 --startdek L0004.e552603a62d84d14a5f04ec6b884eb60 --type ligger --naam \"Oude Lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -146,6 +147,85 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -7.82,
+            "dwars": 9.03,
+            "dip": 0.867,
+            "sprong": 1.601,
+            "dwarsverschil": 1.696,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.05,
+            "dwars": 2.38,
+            "dip": 0.254,
+            "sprong": 0.939,
+            "dwarsverschil": 0.946,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -15.08,
+            "dwars": -2.39,
+            "dip": 0.156,
+            "sprong": 0.628,
+            "dwarsverschil": 0.633,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -19.28,
+            "dwars": -8.99,
+            "dip": 0.365,
+            "sprong": 0.553,
+            "dwarsverschil": 0.603,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.11,
+            "dwars": 8.86,
+            "dip": 0.071,
+            "sprong": 0.504,
+            "dwarsverschil": 0.496,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.95,
+            "dwars": 2.28,
+            "dip": 0.181,
+            "sprong": 0.413,
+            "dwarsverschil": 0.396,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.76,
+            "dwars": -2.76,
+            "dip": 0.549,
+            "sprong": 0.694,
+            "dwarsverschil": 0.686,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.64,
+            "dwars": -9.28,
+            "dip": 1.262,
+            "sprong": 1.543,
+            "dwarsverschil": 1.658,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -159,9 +239,9 @@
         {
           "gmlId": "G0503.c1b222697b554eb4a8c33cd6ad4250b4",
           "klasse": "Terrain",
-          "oppervlak": 22959.1,
-          "onderDek": 0.02,
-          "bovenDekOnderkant": 0.37,
+          "oppervlak": 8843.8,
+          "onderDek": 0.03,
+          "bovenDekOnderkant": 0.36,
           "actie": "verlagen"
         }
       ],
@@ -173,8 +253,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

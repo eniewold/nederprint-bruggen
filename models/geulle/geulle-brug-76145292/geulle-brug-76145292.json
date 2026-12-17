@@ -32,41 +32,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        180653.64,
-        325970.87
+        180652.92807,
+        325957.63063
       ],
       "axis": [
-        0.033526,
-        0.999438
+        -0.03353,
+        -0.99944
       ],
-      "halfLength": 3,
-      "halfWidth": 7.74,
-      "height": 106.625,
+      "halfLength": 4.71122,
+      "halfWidth": 5.83019,
+      "height": 106.4193,
       "gradient": [
-        0,
-        0
+        -0.04,
+        0.00023
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.10782,
+      "maxLift": 0.89798
     },
     {
       "centre": [
-        180653.25,
-        325959.11
+        180648.16177,
+        325962.41736
       ],
       "axis": [
-        -0.033526,
-        -0.999438
+        -0.03353,
+        -0.99944
       ],
-      "halfLength": 3,
-      "halfWidth": 7.74,
-      "height": 106.613,
+      "halfLength": 0.12912,
+      "halfWidth": 0.37025,
+      "height": 106.60316,
       "gradient": [
-        -0.00412,
-        0
+        -0.04,
+        0.00023
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.22492,
+      "maxLift": 0.45829
+    },
+    {
+      "centre": [
+        180658.70694,
+        325955.79628
+      ],
+      "axis": [
+        -0.03353,
+        -0.99944
+      ],
+      "halfLength": 2.15343,
+      "halfWidth": 0.18442,
+      "height": 106.35503,
+      "gradient": [
+        -0.04,
+        0.00023
+      ],
+      "minLift": -0.2377,
+      "maxLift": 0.0214
+    },
+    {
+      "centre": [
+        180653.85714,
+        325974.90256
+      ],
+      "axis": [
+        0.03353,
+        0.99944
+      ],
+      "halfLength": 7.13769,
+      "halfWidth": 6.93565,
+      "height": 106.46615,
+      "gradient": [
+        -0.019,
+        0.00002
+      ],
+      "minLift": 0.06546,
+      "maxLift": 1.85872
+    },
+    {
+      "centre": [
+        180653.96455,
+        325986.61806
+      ],
+      "axis": [
+        0.03353,
+        0.99944
+      ],
+      "halfLength": 2.67159,
+      "halfWidth": 6.76845,
+      "height": 106.24362,
+      "gradient": [
+        -0.019,
+        0.00002
+      ],
+      "minLift": -0.2359,
+      "maxLift": 0.07935
     }
   ],
   "generated": {
@@ -108,8 +165,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "063",
-          "ref:ProRailID": "2885718.0",
-          "ref:ProRailSpoortak": "063_1AR_5.7",
+          "ref:ProRailID": "2885725.0",
+          "ref:ProRailSpoortak": "063_1BV_5.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -123,7 +180,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,320000,200000,340000 --run nl-9_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map geulle-brug-76145292 --plaats geulle --punt 180653,325965 --startdek L0004.76145292a8454c21a112428a2e56d6fa --type ligger --naam geulle-brug-76145292",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -137,6 +194,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.87,
+            "dwars": 1.91,
+            "dip": 0.214,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.88,
+            "dwars": -1.9,
+            "dip": 0,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.86,
+            "dwars": 1.89,
+            "dip": 0.279,
+            "sprong": 0.035,
+            "dwarsverschil": 0.014,
+            "ontbrekend": 3
+          },
+          {
+            "kant": 1,
+            "start": 2.84,
+            "dwars": -1.92,
+            "dip": 0.037,
+            "sprong": 0.035,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 4
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -144,7 +254,9 @@
         106.6
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

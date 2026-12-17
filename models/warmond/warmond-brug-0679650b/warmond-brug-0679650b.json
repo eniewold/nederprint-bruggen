@@ -32,6 +32,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        93926.08912,
+        468590.2372
+      ],
+      "axis": [
+        0.23446,
+        0.97213
+      ],
+      "halfLength": 10.19241,
+      "halfWidth": 5.53863,
+      "height": 47.68617,
+      "gradient": [
+        -0.01511,
+        0.00011
+      ],
+      "minLift": -0.27796,
+      "maxLift": 0.13658
+    },
+    {
+      "centre": [
         93916.88,
         468552.22
       ],
@@ -41,28 +60,9 @@
       ],
       "halfLength": 10.39,
       "halfWidth": 7.75,
-      "height": 48.128,
+      "height": 48.25102159018016,
       "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        93926.63,
-        468592.63
-      ],
-      "axis": [
-        0.23446,
-        0.972126
-      ],
-      "halfLength": 10.39,
-      "halfWidth": 7.75,
-      "height": 47.979,
-      "gradient": [
-        -0.01435,
+        0.014385898199731798,
         0
       ],
       "minLift": 0.05,
@@ -92,7 +92,7 @@
         "id": "way/468856803",
         "tags": {
           "bridge": "yes",
-          "description": "Amsterdam Riekerpolder - Warmond",
+          "description": "Warmond",
           "electrified": "contact_line",
           "frequency": "0",
           "gauge": "1435",
@@ -109,7 +109,7 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "C2",
           "railway:traffic_mode": "passenger",
-          "ref": "133",
+          "ref": "559",
           "ref:ProRailID": "2878022.0",
           "ref:ProRailSpoortak": "534_1001BL_44.6",
           "source": "mapservices.prorail.nl",
@@ -127,7 +127,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,460000,100000,480000 --run nl-4_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map warmond-brug-0679650b --plaats warmond --punt 93922,468572 --startdek L0004.0679650b6e43415488dc096448f11fa7 --type ligger --naam Schiphollijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -141,6 +141,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.24,
+            "dwars": 1.9,
+            "dip": 0,
+            "sprong": 1.346,
+            "dwarsverschil": 0.207,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.27,
+            "dwars": -2.12,
+            "dip": 0,
+            "sprong": 1.688,
+            "dwarsverschil": 0.207,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.26,
+            "dwars": 1.8,
+            "dip": 0.031,
+            "sprong": 0.032,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.23,
+            "dwars": -2.22,
+            "dip": 0,
+            "sprong": 0.033,
+            "dwarsverschil": 0.033,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 20.8,
       "doorstekend": [],
       "opritHoogtes": [
@@ -148,7 +197,9 @@
         47.829
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -37,8 +37,8 @@
         0.978391,
         0.206765
       ],
-      "halfLength": 5.61,
-      "halfWidth": 14.06,
+      "halfLength": 2.76,
+      "halfWidth": 5.81,
       "height": 41.536,
       "gradient": [
         0,
@@ -104,7 +104,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,580000,240000,600000 --run nl-11_14 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map groningen-brug-430e3f7c --plaats groningen --punt 233911,581095 --startdek L0004.430e3f7cfb91484883162dafbc0ee386 --type ligger --naam groningen-brug-430e3f7c",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,13 +118,19 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [],
+        "reden": "onzeker spoorprofiel of meer niveaus"
+      },
       "oprithelling": 22.5,
       "doorstekend": [
         {
           "gmlId": "L0004.bacc0f4f60a2420e8926a978ab486ebe",
           "klasse": "Road",
-          "oppervlak": 186292,
-          "onderDek": 0.01,
+          "oppervlak": 35933.8,
+          "onderDek": 0.02,
           "bovenDekOnderkant": 1.65,
           "actie": "verlagen"
         }
@@ -137,8 +143,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: onzeker spoorprofiel of meer niveaus"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

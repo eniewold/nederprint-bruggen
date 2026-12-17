@@ -32,41 +32,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        181138.13,
-        436610.51
+        181127.6875,
+        436611.05047
       ],
       "axis": [
-        0.996655,
-        -0.081721
+        -0.99666,
+        0.08172
       ],
-      "halfLength": 3.53,
-      "halfWidth": 6.94,
-      "height": 51.731,
+      "halfLength": 0.17261,
+      "halfWidth": 4.71625,
+      "height": 51.70773,
       "gradient": [
-        -0.00014,
-        0
+        -0.00895,
+        0.00005
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.0599,
+      "maxLift": 1.39718
     },
     {
       "centre": [
-        181124.08,
-        436611.66
+        181116.59754,
+        436617.30738
       ],
       "axis": [
-        -0.996655,
-        0.081721
+        -0.99666,
+        0.08172
       ],
-      "halfLength": 3.53,
-      "halfWidth": 6.94,
-      "height": 51.732,
+      "halfLength": 11.64555,
+      "halfWidth": 0.40328,
+      "height": 51.60392,
       "gradient": [
-        0,
-        0
+        -0.00895,
+        0.00005
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.00996,
+      "maxLift": 1.39462
+    },
+    {
+      "centre": [
+        181134.41805,
+        436610.7709
+      ],
+      "axis": [
+        0.99666,
+        -0.08172
+      ],
+      "halfLength": 0.16549,
+      "halfWidth": 5.06646,
+      "height": 51.70619,
+      "gradient": [
+        0.00425,
+        -0.00002
+      ],
+      "minLift": 0.05174,
+      "maxLift": 1.3937
     }
   ],
   "generated": {
@@ -104,8 +123,8 @@
           "railway:atb": "yes",
           "railway:track_class": "D2",
           "ref": "042",
-          "ref:ProRailID": "2883330.0",
-          "ref:ProRailSpoortak": "042_323L_21.2",
+          "ref:ProRailID": "2883351.0",
+          "ref:ProRailSpoortak": "042_435L_2.9",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "branch",
@@ -121,7 +140,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,420000,200000,440000 --run nl-9_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map valburg-spoorbrug-zeegstraat-2 --plaats valburg --punt 181131,436611 --startdek L0004.638c2833ed9942709fe9f0d49d6cd189 --type ligger --naam \"Spoorbrug Zeegstraat\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -138,6 +157,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.51,
+            "dwars": -2.07,
+            "dip": 0.055,
+            "sprong": 0.035,
+            "dwarsverschil": 0.03,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.49,
+            "dwars": 1.92,
+            "dip": 0.033,
+            "sprong": 0.034,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.48,
+            "dwars": -2.05,
+            "dip": 0.064,
+            "sprong": 0.027,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.51,
+            "dwars": 1.94,
+            "dip": 0.073,
+            "sprong": 0.027,
+            "dwarsverschil": 0.007,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 7.1,
       "doorstekend": [],
       "opritHoogtes": [
@@ -146,6 +218,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -13,7 +13,7 @@
     0.832295
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 47.57,
+  "groundHeight": 47.561,
   "groundSamplePoints": [
     [
       -20.77,
@@ -45,8 +45,8 @@
         -0.554334,
         0.832295
       ],
-      "halfLength": 13.98,
-      "halfWidth": 59.68,
+      "halfLength": 7.1,
+      "halfWidth": 55.18,
       "height": 46.424,
       "gradient": [
         0,
@@ -58,7 +58,7 @@
     {
       "centre": [
         135913.85,
-        455937.2
+        455937.19
       ],
       "axis": [
         0.554334,
@@ -85,9 +85,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 61.18,
-      "height": 47.647,
+      "height": 47.643,
       "gradient": [
-        -0.00642,
+        -0.00682,
         0
       ],
       "minLift": 0.05,
@@ -114,7 +114,7 @@
         }
       ],
       "osm": {
-        "id": "way/1150701447",
+        "id": "way/1059455575",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -124,17 +124,15 @@
           "gauge": "1435",
           "layer": "1",
           "loading_gauge": "TSI_GB",
-          "maxspeed": "40",
+          "maxspeed": "80",
           "operator": "ProRail",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:maximum_current": "4000",
-          "railway:track_ref": "3",
+          "railway:track_class": "D4",
           "ref": "531c",
-          "voltage": "1500",
-          "bridge:structure": "beam",
-          "man_made": "bridge",
-          "name": "Smakkelaarsbrug"
+          "usage": "main",
+          "voltage": "1500"
         }
       },
       "fis": null,
@@ -146,7 +144,7 @@
       "naam": "Smakkelaarsbrug",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-39578a3f --plaats utrecht --punt 135896,455964 --startdek L0004.39578a3f05cf497ba7d16b66074402b7 --type ligger --naam Smakkelaarsbrug",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -163,6 +161,12 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 16,
+        "aansluitingen": [],
+        "reden": "onzeker spoorprofiel of meer niveaus"
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -232,13 +236,14 @@
       ],
       "opritHoogtes": [
         47.724,
-        47.57
+        47.561
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "8 PDOK-vorm(en) door het dek: 6 verborgen, 2 verlaagd"
+      "8 PDOK-vorm(en) door het dek: 6 verborgen, 2 verlaagd",
+      "spoorbrug controleren: onzeker spoorprofiel of meer niveaus"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

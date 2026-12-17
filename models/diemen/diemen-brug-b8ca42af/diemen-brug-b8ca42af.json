@@ -48,8 +48,8 @@
         0.857523,
         -0.514445
       ],
-      "halfLength": 62.33,
-      "halfWidth": 18.37,
+      "halfLength": 50.28,
+      "halfWidth": 5.37,
       "height": 48.358,
       "gradient": [
         0,
@@ -186,7 +186,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map diemen-brug-b8ca42af --plaats diemen --punt 128980,482424 --startdek L0004.b8ca42afbfee5d84e0531529a8c01171 --type ligger --naam diemen-brug-b8ca42af",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -203,12 +203,18 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 6,
+        "aansluitingen": [],
+        "reden": "onzeker spoorprofiel of meer niveaus"
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.a38b1de2912f4551ab442be97da5543a",
           "klasse": "Road",
-          "oppervlak": 6836.6,
+          "oppervlak": 5361.4,
           "onderDek": 0,
           "bovenDekOnderkant": 0.55,
           "actie": "verlagen"
@@ -229,8 +235,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "2 PDOK-vorm(en) door het dek: 1 verborgen, 1 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 1 verborgen, 1 verlaagd",
+      "spoorbrug controleren: onzeker spoorprofiel of meer niveaus"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

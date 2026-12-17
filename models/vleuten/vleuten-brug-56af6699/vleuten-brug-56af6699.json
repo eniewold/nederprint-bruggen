@@ -13,7 +13,7 @@
     -0.131108
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 50.295,
+  "groundHeight": 50.298,
   "groundSamplePoints": [
     [
       -15.54,
@@ -31,6 +31,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        129122.0919,
+        457243.16646
+      ],
+      "axis": [
+        -0.99137,
+        0.13111
+      ],
+      "halfLength": 3.17454,
+      "halfWidth": 9.92052,
+      "height": 50.36492,
+      "gradient": [
+        0.00149,
+        -0.00032
+      ],
+      "minLift": -0.78436,
+      "maxLift": -0.17187
+    },
+    {
+      "centre": [
         129135.59,
         457241.36
       ],
@@ -40,12 +59,12 @@
       ],
       "halfLength": 9.47,
       "halfWidth": 14.06,
-      "height": 49.08,
+      "height": 49.088,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.61,
+      "minLift": -2.6,
       "maxLift": -0.01
     },
     {
@@ -59,7 +78,7 @@
       ],
       "halfLength": 12,
       "halfWidth": 15.56,
-      "height": 50.38,
+      "height": 50.388,
       "gradient": [
         0,
         0
@@ -78,9 +97,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 15.56,
-      "height": 50.337,
+      "height": 50.343,
       "gradient": [
-        -0.00353,
+        -0.00377,
         0
       ],
       "minLift": 0.05,
@@ -144,7 +163,7 @@
       "naam": "Goudse lijn",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map vleuten-brug-56af6699 --plaats vleuten --punt 129136,457241 --startdek L0004.56af669927e649868d90bfd3466de7f6 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -158,6 +177,91 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -13.44,
+            "dwars": -3.84,
+            "dip": 0.097,
+            "sprong": 0.027,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -14.34,
+            "dwars": -8.13,
+            "dip": 0.29,
+            "sprong": 0.034,
+            "dwarsverschil": 0.047,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -10.92,
+            "dwars": 8.1,
+            "dip": 0.315,
+            "sprong": 0.021,
+            "dwarsverschil": 0.083,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -11.82,
+            "dwars": 3.82,
+            "dip": 0.13,
+            "sprong": 0.015,
+            "dwarsverschil": 0.048,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 12.05,
+            "dwars": -3.78,
+            "dip": 0,
+            "sprong": 0.274,
+            "dwarsverschil": 0.105,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.2,
+            "dwars": -8.07,
+            "dip": 0.127,
+            "sprong": 0.468,
+            "dwarsverschil": 0.114,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.41,
+            "dwars": 8.16,
+            "dip": 0,
+            "sprong": 0.244,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.57,
+            "dwars": 3.88,
+            "dip": 0,
+            "sprong": 0.182,
+            "dwarsverschil": 0.131,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -165,7 +269,7 @@
           "klasse": "Terrain",
           "oppervlak": 82.1,
           "onderDek": 0.55,
-          "bovenDekOnderkant": 1.61,
+          "bovenDekOnderkant": 1.6,
           "actie": "verlagen"
         },
         {
@@ -173,7 +277,7 @@
           "klasse": "Terrain",
           "oppervlak": 242.9,
           "onderDek": 0.29,
-          "bovenDekOnderkant": 1.26,
+          "bovenDekOnderkant": 1.25,
           "actie": "verlagen"
         },
         {
@@ -181,19 +285,20 @@
           "klasse": "Separation",
           "oppervlak": 55.9,
           "onderDek": 0.01,
-          "bovenDekOnderkant": 1.13,
+          "bovenDekOnderkant": 1.12,
           "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
-        50.38,
-        50.295
+        50.388,
+        50.298
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
+      "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

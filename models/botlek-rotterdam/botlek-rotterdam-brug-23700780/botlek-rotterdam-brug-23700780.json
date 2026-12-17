@@ -38,6 +38,120 @@
   "terrainCorrections": [
     {
       "centre": [
+        74677.84299,
+        435380.11355
+      ],
+      "axis": [
+        -0.77975,
+        0.62609
+      ],
+      "halfLength": 1.86197,
+      "halfWidth": 4.35284,
+      "height": 55.99332,
+      "gradient": [
+        -0.01964,
+        -0.00196
+      ],
+      "minLift": -0.1811,
+      "maxLift": 2.71146
+    },
+    {
+      "centre": [
+        74665.87102,
+        435381.19542
+      ],
+      "axis": [
+        -0.77975,
+        0.62609
+      ],
+      "halfLength": 5.55195,
+      "halfWidth": 0.81503,
+      "height": 55.7836,
+      "gradient": [
+        -0.01964,
+        -0.00196
+      ],
+      "minLift": -0.31295,
+      "maxLift": -0.0454
+    },
+    {
+      "centre": [
+        74674.26497,
+        435376.73187
+      ],
+      "axis": [
+        -0.77975,
+        0.62609
+      ],
+      "halfLength": 0.1276,
+      "halfWidth": 0.12992,
+      "height": 55.97053,
+      "gradient": [
+        -0.01964,
+        -0.00196
+      ],
+      "minLift": -0.156,
+      "maxLift": 1.22292
+    },
+    {
+      "centre": [
+        74681.39311,
+        435383.08136
+      ],
+      "axis": [
+        -0.77975,
+        0.62609
+      ],
+      "halfLength": 0.13127,
+      "halfWidth": 0.13016,
+      "height": 56.02011,
+      "gradient": [
+        -0.01964,
+        -0.00196
+      ],
+      "minLift": 0.34974,
+      "maxLift": 0.47918
+    },
+    {
+      "centre": [
+        74680.63011,
+        435384.67186
+      ],
+      "axis": [
+        -0.77975,
+        0.62609
+      ],
+      "halfLength": 1.59187,
+      "halfWidth": 0.76115,
+      "height": 55.99036,
+      "gradient": [
+        -0.01964,
+        -0.00196
+      ],
+      "minLift": 0.38119,
+      "maxLift": 0.68938
+    },
+    {
+      "centre": [
+        74682.03487,
+        435384.04397
+      ],
+      "axis": [
+        -0.77975,
+        0.62609
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 56.02037,
+      "gradient": [
+        -0.01964,
+        -0.00196
+      ],
+      "minLift": 0.51428,
+      "maxLift": 0.63428
+    },
+    {
+      "centre": [
         74495.11,
         435170.49
       ],
@@ -129,7 +243,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 60000,420000,80000,440000 --run nl-3_6-startdek --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map botlek-rotterdam-brug-23700780 --plaats botlek-rotterdam --punt 75862,434073 --startdek L0004.2370078042a3456ca7d8108d243e3ab0 --type ligger --naam botlek-rotterdam-brug-23700780",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -146,6 +260,38 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 0,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -1740.57,
+            "dwars": 275.84,
+            "dip": 0.133,
+            "sprong": 0.032,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -1741.02,
+            "dwars": 280.31,
+            "dip": 0.149,
+            "sprong": 0.032,
+            "dwarsverschil": 0.056,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "reden": "wisselgebied, alleen lokale dekranden",
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 6
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -154,8 +300,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: wisselgebied, alleen lokale dekranden"
     ],
-    "gegenereerd": "2026-10-21"
+    "gegenereerd": "2026-12-17"
   }
 }

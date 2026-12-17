@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        102977.67746,
+        413186.46653
+      ],
+      "axis": [
+        -0.05455,
+        -0.99851
+      ],
+      "halfLength": 10.35083,
+      "halfWidth": 3.15665,
+      "height": 43.87389,
+      "gradient": [
+        0.00391,
+        0
+      ],
+      "minLift": -0.17729,
+      "maxLift": 0.06955
+    },
+    {
+      "centre": [
         102978.78,
         413205.43
       ],
@@ -38,13 +57,13 @@
         -0.998511
       ],
       "halfLength": 4.47,
-      "halfWidth": 3.68,
+      "halfWidth": 2.93,
       "height": 42.559,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.48,
+      "minLift": -1.47,
       "maxLift": -0.01
     },
     {
@@ -61,25 +80,6 @@
       "height": 43.856,
       "gradient": [
         -0.00032,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        102977.8,
-        413187.55
-      ],
-      "axis": [
-        -0.05455,
-        -0.998511
-      ],
-      "halfLength": 8.95,
-      "halfWidth": 4.76,
-      "height": 43.859,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -130,7 +130,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map moerdijk-brug-77ebb204 --plaats moerdijk --punt 102979,413205 --startdek L0004.77ebb20447184ae294952903741d1cdf --type ligger --naam \"Havenspoorlijn Moerdijk\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -147,21 +147,52 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.88,
+            "dwars": -0.39,
+            "dip": 0.018,
+            "sprong": 0.166,
+            "dwarsverschil": 0.097,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.88,
+            "dwars": -0.39,
+            "dip": 0.019,
+            "sprong": 0.027,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 17.9,
       "doorstekend": [
         {
-          "gmlId": "L0004.b9ca330507a04332ba8af01a661961ed",
-          "klasse": "Forest",
-          "oppervlak": 6819.6,
-          "onderDek": 0,
-          "bovenDekOnderkant": 0.48,
+          "gmlId": "G1709.79ec09e003a90914e05332a1e90a6c3c",
+          "klasse": "Terrain",
+          "oppervlak": 650,
+          "onderDek": 0.02,
+          "bovenDekOnderkant": 0.47,
           "actie": "verlagen"
         },
         {
-          "gmlId": "G1709.79ec09e003a90914e05332a1e90a6c3c",
-          "klasse": "Terrain",
-          "oppervlak": 1271.9,
-          "onderDek": 0.01,
+          "gmlId": "L0004.b9ca330507a04332ba8af01a661961ed",
+          "klasse": "Forest",
+          "oppervlak": 1046.1,
+          "onderDek": 0,
           "bovenDekOnderkant": 0.47,
           "actie": "verlagen"
         },
@@ -183,6 +214,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

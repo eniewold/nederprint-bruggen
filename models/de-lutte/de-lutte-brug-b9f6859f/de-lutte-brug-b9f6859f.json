@@ -30,22 +30,117 @@
   "terrainCorrections": [
     {
       "centre": [
-        266049.85,
-        481272.16
+        266054.08408,
+        481272.59431
       ],
       "axis": [
-        -0.996604,
-        -0.082343
+        -0.9966,
+        -0.08234
       ],
-      "halfLength": 4.14,
-      "halfWidth": 8.27,
-      "height": 77.054,
+      "halfLength": 0.73935,
+      "halfWidth": 4.65308,
+      "height": 77.02779,
       "gradient": [
-        0,
-        0
+        -0.00311,
+        -0.00019
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.00277,
+      "maxLift": 0.49515
+    },
+    {
+      "centre": [
+        266054.82921,
+        481268.31802
+      ],
+      "axis": [
+        -0.9966,
+        -0.08234
+      ],
+      "halfLength": 0.34164,
+      "halfWidth": 0.20238,
+      "height": 77.02819,
+      "gradient": [
+        -0.00311,
+        -0.00019
+      ],
+      "minLift": 0.80379,
+      "maxLift": 1.24618
+    },
+    {
+      "centre": [
+        266054.83322,
+        481268.25899
+      ],
+      "axis": [
+        -0.9966,
+        -0.08234
+      ],
+      "halfLength": 0.33999,
+      "halfWidth": 0.26624,
+      "height": 77.02818,
+      "gradient": [
+        -0.00311,
+        -0.00019
+      ],
+      "minLift": 1.68628,
+      "maxLift": 2.41987
+    },
+    {
+      "centre": [
+        266050.72421,
+        481278.2635
+      ],
+      "axis": [
+        -0.9966,
+        -0.08234
+      ],
+      "halfLength": 1.70487,
+      "halfWidth": 0.15797,
+      "height": 77.01995,
+      "gradient": [
+        -0.00311,
+        -0.00019
+      ],
+      "minLift": 0.03342,
+      "maxLift": 0.17418
+    },
+    {
+      "centre": [
+        266052.99651,
+        481278.46718
+      ],
+      "axis": [
+        -0.9966,
+        -0.08234
+      ],
+      "halfLength": 0.12158,
+      "halfWidth": 0.12755,
+      "height": 77.02705,
+      "gradient": [
+        -0.00311,
+        -0.00019
+      ],
+      "minLift": -0.27371,
+      "maxLift": -0.14761
+    },
+    {
+      "centre": [
+        266052.7731,
+        481266.37715
+      ],
+      "axis": [
+        -0.9966,
+        -0.08234
+      ],
+      "halfLength": 2.09648,
+      "halfWidth": 0.18983,
+      "height": 77.02099,
+      "gradient": [
+        -0.00311,
+        -0.00019
+      ],
+      "minLift": 0.04369,
+      "maxLift": 1.43567
     },
     {
       "centre": [
@@ -117,7 +212,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 260000,480000,280000,500000 --run nl-13_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map de-lutte-brug-b9f6859f --plaats de-lutte --punt 266058,481273 --startdek G0168.b9f6859f20a7221de053f6962d0a6466 --type ligger --naam de-lutte-brug-b9f6859f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +226,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.64,
+            "dwars": -1.99,
+            "dip": 0.122,
+            "sprong": 0.026,
+            "dwarsverschil": 0.015,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.89,
+            "dwars": 2.04,
+            "dip": 0.1,
+            "sprong": 0.026,
+            "dwarsverschil": 0.022,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.88,
+            "dwars": -1.99,
+            "dip": 0.393,
+            "sprong": 0.314,
+            "dwarsverschil": 0.329,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.62,
+            "dwars": 2.04,
+            "dip": 0.375,
+            "sprong": 0.512,
+            "dwarsverschil": 0.347,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 6
+          }
+        ]
+      },
       "oprithelling": 8.3,
       "doorstekend": [],
       "opritHoogtes": [
@@ -139,8 +283,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

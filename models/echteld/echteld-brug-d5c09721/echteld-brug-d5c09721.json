@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        160020.78701,
+        435114.45753
+      ],
+      "axis": [
+        0.9512,
+        0.30859
+      ],
+      "halfLength": 0.12964,
+      "halfWidth": 0.13282,
+      "height": 56.39324,
+      "gradient": [
+        -0.02018,
+        0
+      ],
+      "minLift": 0.02961,
+      "maxLift": 3.08661
+    },
+    {
+      "centre": [
         160002.13,
         435109.42
       ],
@@ -37,14 +56,14 @@
         0.951196,
         0.308588
       ],
-      "halfLength": 19.36,
-      "halfWidth": 6.16,
-      "height": 55.36,
+      "halfLength": 11.08,
+      "halfWidth": 5.41,
+      "height": 55.261038589220675,
       "gradient": [
-        0,
+        -0.004246734654535369,
         0
       ],
-      "minLift": -1.66,
+      "minLift": -1.64,
       "maxLift": -0.01
     },
     {
@@ -58,28 +77,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 7.66,
-      "height": 56.66,
+      "height": 56.696487038429325,
       "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        160037.66,
-        435120.95
-      ],
-      "axis": [
-        0.951196,
-        0.308588
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.66,
-      "height": 56.554,
-      "gradient": [
-        -0.00883,
+        0.0030530459357172766,
         0
       ],
       "minLift": 0.05,
@@ -129,7 +129,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,420000,180000,440000 --run nl-8_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map echteld-brug-d5c09721 --plaats echteld --punt 160002,435109 --startdek L0004.d5c09721bc604c168953cd41a604823c --type ligger --naam \"Oostelijke Betuwelijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -143,14 +143,45 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -20.72,
+            "dwars": 2.02,
+            "dip": 0.947,
+            "sprong": 1.163,
+            "dwarsverschil": 1.141,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.64,
+            "dwars": 1.95,
+            "dip": 0.298,
+            "sprong": 0.237,
+            "dwarsverschil": 0.298,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.cf4a277cca6444cbb12eb7036a9c5f5a",
           "klasse": "Road",
-          "oppervlak": 11341.4,
+          "oppervlak": 1411.1,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.66,
+          "bovenDekOnderkant": 0.64,
           "actie": "verlagen"
         }
       ],
@@ -162,8 +193,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

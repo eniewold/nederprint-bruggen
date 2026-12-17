@@ -13,7 +13,7 @@
     -0.561614
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 45.339,
+  "groundHeight": 45.345,
   "groundSamplePoints": [
     [
       -7.3,
@@ -30,41 +30,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        121053.98,
-        455276.92
+        121036.64431,
+        455264.08518
       ],
       "axis": [
-        0.827399,
-        0.561614
+        -0.8274,
+        -0.56161
       ],
-      "halfLength": 7.3,
-      "halfWidth": 5.48,
-      "height": 45.341,
-      "gradient": [
-        -0.00033,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        121029.83,
-        455260.53
-      ],
-      "axis": [
-        -0.827399,
-        -0.561614
-      ],
-      "halfLength": 7.3,
-      "halfWidth": 5.48,
-      "height": 45.344,
+      "halfLength": 0.34059,
+      "halfWidth": 1.8567,
+      "height": 45.32026,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.24144,
+      "maxLift": -0.06079
+    },
+    {
+      "centre": [
+        121027.10455,
+        455257.39126
+      ],
+      "axis": [
+        -0.8274,
+        -0.56161
+      ],
+      "halfLength": 12.12554,
+      "halfWidth": 5.12911,
+      "height": 45.36561,
+      "gradient": [
+        0.00386,
+        0
+      ],
+      "minLift": -0.27023,
+      "maxLift": 0.07725
+    },
+    {
+      "centre": [
+        121039.79632,
+        455257.36465
+      ],
+      "axis": [
+        -0.8274,
+        -0.56161
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.32511,
+      "gradient": [
+        0.00386,
+        0
+      ],
+      "minLift": -0.25943,
+      "maxLift": -0.13943
+    },
+    {
+      "centre": [
+        121047.89599,
+        455272.45733
+      ],
+      "axis": [
+        0.8274,
+        0.56161
+      ],
+      "halfLength": 0.46217,
+      "halfWidth": 1.5088,
+      "height": 45.32026,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -0.41292,
+      "maxLift": 0.04726
+    },
+    {
+      "centre": [
+        121054.44593,
+        455278.26549
+      ],
+      "axis": [
+        0.8274,
+        0.56161
+      ],
+      "halfLength": 8.80785,
+      "halfWidth": 2.82013,
+      "height": 45.49954,
+      "gradient": [
+        0.0202,
+        0
+      ],
+      "minLift": -0.46662,
+      "maxLift": 0.05101
     }
   ],
   "generated": {
@@ -117,7 +174,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,440000,140000,460000 --run nl-6_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map woerden-brug-86194f9c --plaats woerden --punt 121042,455269 --startdek L0004.86194f9c8cc742d7b082c7e3b7150782 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -134,16 +191,51 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.86,
+            "dwars": 0.04,
+            "dip": 0,
+            "sprong": 0.14,
+            "dwarsverschil": 0.115,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.87,
+            "dwars": 0.05,
+            "dip": 0.018,
+            "sprong": 0.064,
+            "dwarsverschil": 0.068,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 14.6,
       "doorstekend": [],
       "opritHoogtes": [
-        45.339,
-        45.344
+        45.345,
+        45.345
       ]
     },
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

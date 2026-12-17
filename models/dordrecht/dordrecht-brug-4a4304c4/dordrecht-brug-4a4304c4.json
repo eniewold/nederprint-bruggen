@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        104807.32967,
+        421189.74499
+      ],
+      "axis": [
+        0.49396,
+        0.86949
+      ],
+      "halfLength": 11.96221,
+      "halfWidth": 7.21203,
+      "height": 43.91498,
+      "gradient": [
+        -0.01435,
+        -0.00009
+      ],
+      "minLift": -0.18653,
+      "maxLift": 0.42808
+    },
+    {
+      "centre": [
+        104792.97072,
+        421164.7301
+      ],
+      "axis": [
+        -0.49396,
+        -0.86949
+      ],
+      "halfLength": 7.41443,
+      "halfWidth": 6.42776,
+      "height": 43.8376,
+      "gradient": [
+        -0.03427,
+        0.00006
+      ],
+      "minLift": -0.38004,
+      "maxLift": 1.9764
+    },
+    {
+      "centre": [
         104798.11,
         421175.76
       ],
@@ -38,7 +76,7 @@
         0.869486
       ],
       "halfLength": 2.45,
-      "halfWidth": 7.06,
+      "halfWidth": 6.31,
       "height": 42.81,
       "gradient": [
         0,
@@ -46,44 +84,6 @@
       ],
       "minLift": -1.88,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        104793.26,
-        421167.23
-      ],
-      "axis": [
-        -0.493957,
-        -0.869486
-      ],
-      "halfLength": 4.9,
-      "halfWidth": 8.56,
-      "height": 44.11,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        104802.95,
-        421184.27
-      ],
-      "axis": [
-        0.493957,
-        0.869486
-      ],
-      "halfLength": 4.9,
-      "halfWidth": 8.56,
-      "height": 44.105,
-      "gradient": [
-        -0.00111,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -104,7 +104,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,420000,120000,440000 --run nl-5_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map dordrecht-brug-4a4304c4 --plaats dordrecht --punt 104798,421176 --startdek L0004.4a4304c46022486ca855d05b961e97a5 --type ligger --naam dordrecht-brug-4a4304c4",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -121,6 +121,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.91,
+            "dwars": -2.98,
+            "dip": 0.274,
+            "sprong": 0.034,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.9,
+            "dwars": 1.17,
+            "dip": 0.318,
+            "sprong": 0.034,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.87,
+            "dwars": -2.98,
+            "dip": 0.105,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.84,
+            "dwars": 1.16,
+            "dip": 0.122,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 9.8,
       "doorstekend": [
         {
@@ -149,6 +202,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

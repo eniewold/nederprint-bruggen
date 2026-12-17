@@ -34,6 +34,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        211850.52449,
+        464137.85858
+      ],
+      "axis": [
+        -0.8659,
+        -0.50021
+      ],
+      "halfLength": 11.37829,
+      "halfWidth": 6.24065,
+      "height": 54.63879,
+      "gradient": [
+        -0.01038,
+        -0.00005
+      ],
+      "minLift": -0.26176,
+      "maxLift": 0.42981
+    },
+    {
+      "centre": [
+        211886.66762,
+        464159.70424
+      ],
+      "axis": [
+        0.8659,
+        0.50021
+      ],
+      "halfLength": 11.243,
+      "halfWidth": 6.24307,
+      "height": 54.60884,
+      "gradient": [
+        -0.01322,
+        0.00006
+      ],
+      "minLift": -0.07937,
+      "maxLift": 0.23055
+    },
+    {
+      "centre": [
         211868.53,
         464149.09
       ],
@@ -42,7 +80,7 @@
         -0.500215
       ],
       "halfLength": 4.99,
-      "halfWidth": 7.81,
+      "halfWidth": 7.06,
       "height": 53.48,
       "gradient": [
         0,
@@ -50,44 +88,6 @@
       ],
       "minLift": -2.07,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        211885.8,
-        464159.07
-      ],
-      "axis": [
-        0.865901,
-        0.500215
-      ],
-      "halfLength": 9.99,
-      "halfWidth": 9.31,
-      "height": 54.78,
-      "gradient": [
-        -0.00008,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        211851.21,
-        464139.08
-      ],
-      "axis": [
-        -0.865901,
-        -0.500215
-      ],
-      "halfLength": 9.99,
-      "halfWidth": 9.31,
-      "height": 54.78,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -147,7 +147,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map eefde-brug-fcdb6052 --plaats eefde --punt 211869,464149 --startdek L0004.fcdb60524acf45dc87e8eecb3c5335c3 --type ligger --naam Twentekanaallijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -161,6 +161,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.94,
+            "dwars": -1.99,
+            "dip": 0.113,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.92,
+            "dwars": 2,
+            "dip": 0.104,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.99,
+            "dwars": -1.87,
+            "dip": 0.119,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.97,
+            "dwars": 2.13,
+            "dip": 0.099,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 20,
       "doorstekend": [
         {
@@ -212,6 +265,6 @@
     "waarschuwingen": [
       "5 PDOK-vorm(en) door het dek: 2 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

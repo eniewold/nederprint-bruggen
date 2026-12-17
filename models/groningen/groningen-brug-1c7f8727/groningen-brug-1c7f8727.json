@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        232190.72,
-        581328.56
+        232212.56284,
+        581285.90765
       ],
       "axis": [
-        -0.459369,
-        0.888245
+        0.45937,
+        -0.88825
       ],
-      "halfLength": 12,
-      "halfWidth": 6,
-      "height": 42.224,
+      "halfLength": 10.33713,
+      "halfWidth": 4.56365,
+      "height": 42.01207,
       "gradient": [
-        0,
+        -0.01843,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.12013,
+      "maxLift": 0.2873
     },
     {
       "centre": [
-        232213.6,
-        581284.31
+        232194.27341,
+        581322.03528
       ],
       "axis": [
-        0.459369,
-        -0.888245
+        -0.45937,
+        0.88825
       ],
-      "halfLength": 12,
-      "halfWidth": 6,
-      "height": 42.219,
+      "halfLength": 4.66625,
+      "halfWidth": 3.6992,
+      "height": 42.17079,
       "gradient": [
-        -0.00037,
+        -0.00608,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.32031,
+      "maxLift": 0.3956
     }
   ],
   "generated": {
@@ -119,7 +119,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,580000,240000,600000 --run nl-11_14 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map groningen-brug-1c7f8727 --plaats groningen --punt 232202,581306 --startdek L0004.1c7f87274f1d7127e0630b29a8c00f59 --type ligger --naam groningen-brug-1c7f8727",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -133,6 +133,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.9,
+            "dwars": -0.16,
+            "dip": 0.07,
+            "sprong": 0.251,
+            "dwarsverschil": 0.047,
+            "ontbrekend": 6
+          },
+          {
+            "kant": 1,
+            "start": 12.88,
+            "dwars": -0.09,
+            "dip": 0.159,
+            "sprong": 0.198,
+            "dwarsverschil": 0.017,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -141,8 +176,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -33,22 +33,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        176769.25,
-        577856.17
+        176774.88492,
+        577859.09175
       ],
       "axis": [
-        -0.978093,
-        -0.208169
+        -0.97809,
+        -0.20817
       ],
-      "halfLength": 6.64,
-      "halfWidth": 5.03,
-      "height": 43.306,
+      "halfLength": 4.64192,
+      "halfWidth": 3.44187,
+      "height": 43.19804,
       "gradient": [
-        0,
+        -0.02176,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.14176,
+      "maxLift": 0.93751
     },
     {
       "centre": [
@@ -124,7 +124,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,560000,180000,580000 --run nl-8_13 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map deinum-brug-17dbcef8 --plaats deinum --punt 176783,577859 --startdek L0004.17dbcef832f345e0bc6045df97806730 --type ligger --naam deinum-brug-17dbcef8",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -141,6 +141,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.62,
+            "dwars": 2,
+            "dip": 0.205,
+            "sprong": 0.041,
+            "dwarsverschil": 0.03,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 1.97,
+            "dwars": 1.93,
+            "dip": 0.966,
+            "sprong": 0.763,
+            "dwarsverschil": 0.596,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 13.3,
       "doorstekend": [],
       "opritHoogtes": [
@@ -148,7 +179,9 @@
         43.297
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

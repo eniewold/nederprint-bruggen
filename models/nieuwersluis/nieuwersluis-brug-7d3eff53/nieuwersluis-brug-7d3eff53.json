@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        128824.26227,
+        470475.30429
+      ],
+      "axis": [
+        0.17307,
+        0.98491
+      ],
+      "halfLength": 7.35424,
+      "halfWidth": 14.23174,
+      "height": 43.5219,
+      "gradient": [
+        -0.01178,
+        -0.00002
+      ],
+      "minLift": -0.06123,
+      "maxLift": 0.23588
+    },
+    {
+      "centre": [
+        128822.18746,
+        470465.53901
+      ],
+      "axis": [
+        0.17307,
+        0.98491
+      ],
+      "halfLength": 0.15908,
+      "halfWidth": 12.46489,
+      "height": 43.63941,
+      "gradient": [
+        -0.01178,
+        -0.00002
+      ],
+      "minLift": -0.07642,
+      "maxLift": 0.24978
+    },
+    {
+      "centre": [
         128821.58,
         470461.75
       ],
@@ -39,8 +77,8 @@
         0.173065,
         0.98491
       ],
-      "halfLength": 3.64,
-      "halfWidth": 14.56,
+      "halfLength": 3.41,
+      "halfWidth": 4.56,
       "height": 42.365,
       "gradient": [
         0,
@@ -63,25 +101,6 @@
       "height": 43.662,
       "gradient": [
         -0.00039,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        128824.1,
-        470476.1
-      ],
-      "axis": [
-        0.173065,
-        0.98491
-      ],
-      "halfLength": 7.28,
-      "halfWidth": 16.06,
-      "height": 43.665,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -143,7 +162,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map nieuwersluis-brug-7d3eff53 --plaats nieuwersluis --punt 128822,470462",
+    "opdracht": "node scripts/bridges/genereer.mjs --map nieuwersluis-brug-7d3eff53 --plaats nieuwersluis --punt 128822,470462 --startdek L0004.7d3eff53bd3941c996097739eebf7696 --type ligger --naam nieuwersluis-brug-7d3eff53",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -157,12 +176,97 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.47,
+            "dwars": 1.96,
+            "dip": 1.922,
+            "sprong": 2.159,
+            "dwarsverschil": 0.287,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.48,
+            "dwars": 9.74,
+            "dip": 1.213,
+            "sprong": 1.771,
+            "dwarsverschil": 0.78,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.45,
+            "dwars": -10.08,
+            "dip": 1.483,
+            "sprong": 1.587,
+            "dwarsverschil": 0.527,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.46,
+            "dwars": -2.32,
+            "dip": 1.964,
+            "sprong": 2.192,
+            "dwarsverschil": 0.287,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.79,
+            "dwars": 1.98,
+            "dip": 0.123,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.78,
+            "dwars": 9.76,
+            "dip": 0.09,
+            "sprong": 0.028,
+            "dwarsverschil": 0.011,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.81,
+            "dwars": -10.06,
+            "dip": 0.105,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.79,
+            "dwars": -2.3,
+            "dip": 0.131,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 14.6,
       "doorstekend": [
         {
           "gmlId": "G1904.f95e72f4f3a04c04b25211ed9b84e402",
           "klasse": "Separation",
-          "oppervlak": 125.2,
+          "oppervlak": 99.6,
           "onderDek": 0,
           "bovenDekOnderkant": 0.96,
           "actie": "verlagen"
@@ -190,8 +294,9 @@
       ]
     },
     "waarschuwingen": [
-      "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
+      "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

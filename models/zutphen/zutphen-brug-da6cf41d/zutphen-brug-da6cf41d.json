@@ -37,8 +37,8 @@
         0.830939,
         0.556364
       ],
-      "halfLength": 3.84,
-      "halfWidth": 13.1,
+      "halfLength": 1.89,
+      "halfWidth": 7.35,
       "height": 53.335,
       "gradient": [
         0,
@@ -104,7 +104,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map zutphen-brug-da6cf41d --plaats zutphen --punt 210328,462223 --startdek L0004.da6cf41d3a50419f858ee28d30398381 --type ligger --naam zutphen-brug-da6cf41d",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,6 +118,67 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 3,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.13,
+            "dwars": -4.64,
+            "dip": 0,
+            "sprong": 0.681,
+            "dwarsverschil": 0.763,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -2.75,
+            "dwars": 4.35,
+            "dip": 0,
+            "sprong": 0.195,
+            "dwarsverschil": 0.143,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.95,
+            "dwars": -0.19,
+            "dip": 0,
+            "sprong": 0.317,
+            "dwarsverschil": 0.405,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.92,
+            "dwars": -4.68,
+            "dip": 0,
+            "sprong": 0.372,
+            "dwarsverschil": 0.366,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.64,
+            "dwars": 4.37,
+            "dip": 0,
+            "sprong": 0.268,
+            "dwarsverschil": 0.352,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.27,
+            "dwars": -0.19,
+            "dip": 0,
+            "sprong": 0.276,
+            "dwarsverschil": 0.286,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false
+      },
       "oprithelling": 15.4,
       "doorstekend": [
         {
@@ -176,8 +237,9 @@
     },
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "6 PDOK-vorm(en) door het dek: 0 verborgen, 6 verlaagd"
+      "6 PDOK-vorm(en) door het dek: 0 verborgen, 6 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -37,8 +37,8 @@
         -0.176961,
         -0.984218
       ],
-      "halfLength": 13.14,
-      "halfWidth": 21.45,
+      "halfLength": 8.44,
+      "halfWidth": 16.7,
       "height": 66.257,
       "gradient": [
         0,
@@ -98,36 +98,32 @@
         }
       ],
       "osm": {
-        "id": "way/1274411993",
+        "id": "way/1274411992",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
           "description": "Venlo",
-          "detail": "track",
-          "electrified": "contact_line",
-          "frequency": "16.7",
+          "electrified": "no",
           "gauge": "1435",
           "layer": "1",
           "loading_gauge": "TSI_GB",
-          "maxspeed": "70",
-          "name": "Staatslijn G",
+          "maxspeed": "40",
+          "name": "Maaslijn",
           "operator": "ProRail",
-          "passenger_lines": "2",
+          "passenger_lines": "1",
+          "proposed:electrified": "contact_line",
+          "proposed:frequency": "0",
+          "proposed:voltage": "1500",
           "railway": "rail",
-          "railway:atb": "yes",
-          "railway:pzb": "yes",
-          "railway:radio": "gsm-r",
+          "railway:atb-eg": "yes",
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "517b",
-          "ref:ProRailID": "2885082.0",
-          "ref:ProRailSpoortak": "517_11BV_68.7",
+          "ref:ProRailID": "2885786.0",
+          "ref:ProRailSpoortak": "517_35BR_69.1",
           "source": "ProRail",
           "source:date": "2014-01-03",
-          "usage": "main",
-          "voltage": "15000",
-          "wikidata": "Q803399",
-          "wikipedia": "nl:Spoorlijn Viersen - Venlo",
+          "usage": "branch",
           "man_made": "bridge"
         }
       },
@@ -137,7 +133,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,360000,220000,380000 --run nl-10_3 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map venlo-brug-5e5d97c0 --plaats venlo --punt 210015,374463 --startdek L0004.5e5d97c042cd472c97d3a238f7a0abe2 --type ligger --naam \"Staatslijn G\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -151,13 +147,19 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [],
+        "reden": "onzeker spoorprofiel of meer niveaus"
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "G0983.6a93e79cbba846bfb0fcdc0d638a21fa",
           "klasse": "Terrain",
           "oppervlak": 3395.4,
-          "onderDek": 0.59,
+          "onderDek": 0.58,
           "bovenDekOnderkant": 1.76,
           "actie": "verlagen"
         }
@@ -170,8 +172,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: onzeker spoorprofiel of meer niveaus"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

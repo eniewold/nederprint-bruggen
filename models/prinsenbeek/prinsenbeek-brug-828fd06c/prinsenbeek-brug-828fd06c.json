@@ -33,6 +33,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        109731.54512,
+        400751.26342
+      ],
+      "axis": [
+        -0.99143,
+        -0.13066
+      ],
+      "halfLength": 10.30232,
+      "halfWidth": 6.41874,
+      "height": 49.80763,
+      "gradient": [
+        -0.01108,
+        -0.00044
+      ],
+      "minLift": -0.18127,
+      "maxLift": 0.23832
+    },
+    {
+      "centre": [
+        109727.83183,
+        400765.56374
+      ],
+      "axis": [
+        -0.99143,
+        -0.13066
+      ],
+      "halfLength": 11.46974,
+      "halfWidth": 6.32234,
+      "height": 49.98433,
+      "gradient": [
+        0.00601,
+        0.00047
+      ],
+      "minLift": -0.48246,
+      "maxLift": 0.32307
+    },
+    {
+      "centre": [
+        109768.63046,
+        400770.52651
+      ],
+      "axis": [
+        0.99143,
+        0.13066
+      ],
+      "halfLength": 8.92987,
+      "halfWidth": 6.50204,
+      "height": 49.8668,
+      "gradient": [
+        -0.00609,
+        -0.00046
+      ],
+      "minLift": -0.0737,
+      "maxLift": 0.1616
+    },
+    {
+      "centre": [
         109750.74,
         400761.2
       ],
@@ -49,44 +106,6 @@
       ],
       "minLift": -1.86,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        109776.96,
-        400764.66
-      ],
-      "axis": [
-        0.991427,
-        0.13066
-      ],
-      "halfLength": 12,
-      "halfWidth": 15.22,
-      "height": 49.943,
-      "gradient": [
-        -0.00003,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        109724.37,
-        400757.73
-      ],
-      "axis": [
-        -0.991427,
-        -0.13066
-      ],
-      "halfLength": 12,
-      "halfWidth": 15.22,
-      "height": 49.944,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -147,7 +166,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map prinsenbeek-brug-828fd06c --plaats prinsenbeek --punt 109751,400761 --startdek G0758.828fd06c3ab145f6a84f971f2283f11c --type ligger --naam prinsenbeek-brug-828fd06c",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -161,6 +180,96 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.23,
+            "dwars": 4.8,
+            "dip": 0.192,
+            "sprong": 0.191,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -10.31,
+            "dwars": -8.89,
+            "dip": 0.099,
+            "sprong": 0.027,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -10.61,
+            "dwars": -4.88,
+            "dip": 0.09,
+            "sprong": 0.027,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -11.39,
+            "dwars": 8.88,
+            "dip": 0.255,
+            "sprong": 0.254,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.43,
+            "dwars": 4.79,
+            "dip": 0.114,
+            "sprong": 0.028,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.32,
+            "dwars": -8.91,
+            "dip": 0.017,
+            "sprong": 0.024,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11,
+            "dwars": -4.91,
+            "dip": 0.015,
+            "sprong": 0.024,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.26,
+            "dwars": 8.86,
+            "dip": 0.114,
+            "sprong": 0.028,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "reden": "geen veilige verkleining van de verlaging",
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -187,8 +296,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: geen veilige verkleining van de verlaging"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

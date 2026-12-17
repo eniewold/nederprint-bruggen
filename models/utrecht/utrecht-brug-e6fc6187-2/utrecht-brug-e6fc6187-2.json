@@ -13,7 +13,7 @@
     -0.708304
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 47.63,
+  "groundHeight": 47.643,
   "groundSamplePoints": [
     [
       -8.32,
@@ -30,6 +30,139 @@
   "terrainCorrections": [
     {
       "centre": [
+        134892.00228,
+        456966.49789
+      ],
+      "axis": [
+        0.70591,
+        -0.7083
+      ],
+      "halfLength": 9.6107,
+      "halfWidth": 8.54446,
+      "height": 47.42232,
+      "gradient": [
+        -0.02879,
+        0.00898
+      ],
+      "minLift": -0.07233,
+      "maxLift": 2.1488
+    },
+    {
+      "centre": [
+        134879.1392,
+        456970.35386
+      ],
+      "axis": [
+        0.70591,
+        -0.7083
+      ],
+      "halfLength": 0.43194,
+      "halfWidth": 0.82705,
+      "height": 47.705,
+      "gradient": [
+        -0.02879,
+        0.00898
+      ],
+      "minLift": 0.39137,
+      "maxLift": 0.53605
+    },
+    {
+      "centre": [
+        134872.62527,
+        456983.25787
+      ],
+      "axis": [
+        -0.70591,
+        0.7083
+      ],
+      "halfLength": 2.60782,
+      "halfWidth": 5.04485,
+      "height": 47.72803,
+      "gradient": [
+        0.00293,
+        -0.00092
+      ],
+      "minLift": 0.2747,
+      "maxLift": 0.52097
+    },
+    {
+      "centre": [
+        134865.27739,
+        456982.98019
+      ],
+      "axis": [
+        -0.70591,
+        0.7083
+      ],
+      "halfLength": 0.38849,
+      "halfWidth": 0.31167,
+      "height": 47.73769,
+      "gradient": [
+        0.00293,
+        -0.00092
+      ],
+      "minLift": 0.19803,
+      "maxLift": 0.33874
+    },
+    {
+      "centre": [
+        134869.5015,
+        456979.03024
+      ],
+      "axis": [
+        -0.70591,
+        0.7083
+      ],
+      "halfLength": 0.12634,
+      "halfWidth": 0.12155,
+      "height": 47.72093,
+      "gradient": [
+        0.00293,
+        -0.00092
+      ],
+      "minLift": 0.35337,
+      "maxLift": 0.49085
+    },
+    {
+      "centre": [
+        134862.82662,
+        456985.52673
+      ],
+      "axis": [
+        -0.70591,
+        0.7083
+      ],
+      "halfLength": 2.00706,
+      "halfWidth": 0.18756,
+      "height": 47.74811,
+      "gradient": [
+        0.00293,
+        -0.00092
+      ],
+      "minLift": 0.07629,
+      "maxLift": 0.30044
+    },
+    {
+      "centre": [
+        134879.50895,
+        456983.85182
+      ],
+      "axis": [
+        -0.70591,
+        0.7083
+      ],
+      "halfLength": 0.52333,
+      "halfWidth": 0.84346,
+      "height": 47.71989,
+      "gradient": [
+        0.00293,
+        -0.00092
+      ],
+      "minLift": 0.41554,
+      "maxLift": 0.57662
+    },
+    {
+      "centre": [
         134877.2,
         456976.18
       ],
@@ -37,53 +170,15 @@
         0.705908,
         -0.708304
       ],
-      "halfLength": 4.16,
-      "halfWidth": 8.43,
-      "height": 46.453,
+      "halfLength": 3.35,
+      "halfWidth": 7.68,
+      "height": 46.444,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.29,
+      "minLift": -2.3,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        134865.46,
-        456987.97
-      ],
-      "axis": [
-        -0.705908,
-        0.708304
-      ],
-      "halfLength": 8.32,
-      "halfWidth": 9.93,
-      "height": 47.753,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        134888.95,
-        456964.39
-      ],
-      "axis": [
-        0.705908,
-        -0.708304
-      ],
-      "halfLength": 8.32,
-      "halfWidth": 9.93,
-      "height": 47.691,
-      "gradient": [
-        -0.00738,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -107,7 +202,7 @@
       "naam": "utrecht-brug-e6fc6187-2",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-e6fc6187-2 --plaats utrecht --punt 134877,456976 --startdek L0004.e6fc6187dfbb5f61e0530b29a8c0e64a --type ligger --naam utrecht-brug-e6fc6187-2",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -121,6 +216,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.83,
+            "dwars": 0.01,
+            "dip": 0.037,
+            "sprong": 0.141,
+            "dwarsverschil": 0.166,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.49,
+            "dwars": 4.27,
+            "dip": 0.005,
+            "sprong": 0.024,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.85,
+            "dwars": -0.01,
+            "dip": 0.148,
+            "sprong": 0.036,
+            "dwarsverschil": 0.043,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.17,
+            "dwars": 4.24,
+            "dip": 0.131,
+            "sprong": 0.036,
+            "dwarsverschil": 0.043,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 5
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 16.6,
       "doorstekend": [
         {
@@ -128,7 +276,7 @@
           "klasse": "Separation",
           "oppervlak": 31.5,
           "onderDek": 0.44,
-          "bovenDekOnderkant": 1.29,
+          "bovenDekOnderkant": 1.3,
           "actie": "verlagen"
         },
         {
@@ -136,7 +284,7 @@
           "klasse": "Terrain",
           "oppervlak": 136.9,
           "onderDek": 0.14,
-          "bovenDekOnderkant": 1.25,
+          "bovenDekOnderkant": 1.26,
           "actie": "verlagen"
         },
         {
@@ -144,19 +292,19 @@
           "klasse": "Separation",
           "oppervlak": 28.4,
           "onderDek": 0.03,
-          "bovenDekOnderkant": 1.15,
+          "bovenDekOnderkant": 1.16,
           "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
-        47.753,
-        47.63
+        47.744,
+        47.643
       ]
     },
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

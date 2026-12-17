@@ -33,6 +33,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        135957.11802,
+        478227.32632
+      ],
+      "axis": [
+        0.99391,
+        -0.11022
+      ],
+      "halfLength": 11.82589,
+      "halfWidth": 6.80521,
+      "height": 43.85502,
+      "gradient": [
+        -0.01527,
+        -0.00001
+      ],
+      "minLift": -0.16272,
+      "maxLift": 0.46196
+    },
+    {
+      "centre": [
+        135930.00162,
+        478230.30834
+      ],
+      "axis": [
+        -0.99391,
+        0.11022
+      ],
+      "halfLength": 11.1212,
+      "halfWidth": 6.92245,
+      "height": 43.83681,
+      "gradient": [
+        -0.0178,
+        -0.00001
+      ],
+      "minLift": -0.22087,
+      "maxLift": 0.47403
+    },
+    {
+      "centre": [
         135943.28,
         478229.13
       ],
@@ -40,8 +78,8 @@
         0.993908,
         -0.110217
       ],
-      "halfLength": 1.15,
-      "halfWidth": 8.78,
+      "halfLength": 1.14,
+      "halfWidth": 8.03,
       "height": 42.758,
       "gradient": [
         0,
@@ -49,44 +87,6 @@
       ],
       "minLift": -2.24,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        135937.41,
-        478229.78
-      ],
-      "axis": [
-        -0.993908,
-        0.110217
-      ],
-      "halfLength": 3,
-      "halfWidth": 10.28,
-      "height": 44.054,
-      "gradient": [
-        -0.00138,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        135949.14,
-        478228.48
-      ],
-      "axis": [
-        0.993908,
-        -0.110217
-      ],
-      "halfLength": 3,
-      "halfWidth": 10.28,
-      "height": 44.058,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -115,7 +115,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,460000,140000,480000 --run nl-6_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map naarden-brug-63228637 --plaats naarden --punt 135943,478229 --startdek L0004.6322863764864498af1f02f66da803b5 --type ligger --naam naarden-brug-63228637",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -132,6 +132,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.3,
+            "dwars": -2.22,
+            "dip": 0.124,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.3,
+            "dwars": 2.03,
+            "dip": 0.153,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.3,
+            "dwars": -2.22,
+            "dip": 0.127,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.3,
+            "dwars": 2.03,
+            "dip": 0.161,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [
         {
@@ -167,6 +220,6 @@
     "waarschuwingen": [
       "3 PDOK-vorm(en) door het dek: 1 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

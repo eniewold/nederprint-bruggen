@@ -32,22 +32,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        238662.66,
-        486817.78
+        238664.59916,
+        486818.31845
       ],
       "axis": [
-        -0.992899,
-        -0.118958
+        -0.9929,
+        -0.11896
       ],
-      "halfLength": 12,
-      "halfWidth": 8.08,
-      "height": 58.731,
+      "halfLength": 10.80106,
+      "halfWidth": 6.41726,
+      "height": 58.4466,
       "gradient": [
-        -0.00534,
-        0
+        -0.03127,
+        -0.00189
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.24833,
+      "maxLift": 3.53871
     },
     {
       "centre": [
@@ -123,7 +123,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map almelo-brug-3aaad7eb --plaats almelo --punt 238688,486821",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almelo-brug-3aaad7eb --plaats almelo --punt 238688,486821 --startdek L0004.3aaad7ebdb704562bd97a57dc4c0ce5a --type ligger --naam almelo-brug-3aaad7eb",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -137,6 +137,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -13.28,
+            "dwars": 2,
+            "dip": 0.047,
+            "sprong": 0.035,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -13.03,
+            "dwars": -2.05,
+            "dip": 0.119,
+            "sprong": 0.035,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.47,
+            "dwars": 2,
+            "dip": 1.25,
+            "sprong": 2.79,
+            "dwarsverschil": 0.271,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13,
+            "dwars": -2.05,
+            "dip": 1.204,
+            "sprong": 2.735,
+            "dwarsverschil": 0.271,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -145,8 +194,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

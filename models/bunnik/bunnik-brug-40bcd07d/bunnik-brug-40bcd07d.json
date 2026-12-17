@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        143079.34926,
+        452851.45199
+      ],
+      "axis": [
+        -0.99854,
+        -0.05394
+      ],
+      "halfLength": 6.93618,
+      "halfWidth": 5.7283,
+      "height": 47.21827,
+      "gradient": [
+        -0.00741,
+        0.00005
+      ],
+      "minLift": -0.03947,
+      "maxLift": 0.16448
+    },
+    {
+      "centre": [
+        143110.06084,
+        452853.05873
+      ],
+      "axis": [
+        0.99854,
+        0.05394
+      ],
+      "halfLength": 11.8589,
+      "halfWidth": 5.45881,
+      "height": 47.17911,
+      "gradient": [
+        -0.00771,
+        0.00014
+      ],
+      "minLift": -0.1491,
+      "maxLift": 1.6536
+    },
+    {
+      "centre": [
         143092.34,
         452852.01
       ],
@@ -38,7 +76,7 @@
         -0.053942
       ],
       "halfLength": 3.11,
-      "halfWidth": 6.03,
+      "halfWidth": 5.28,
       "height": 45.994,
       "gradient": [
         0,
@@ -46,44 +84,6 @@
       ],
       "minLift": -1.35,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        143104.77,
-        452852.68
-      ],
-      "axis": [
-        0.998544,
-        0.053942
-      ],
-      "halfLength": 6.23,
-      "halfWidth": 7.53,
-      "height": 47.294,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        143079.9,
-        452851.34
-      ],
-      "axis": [
-        -0.998544,
-        -0.053942
-      ],
-      "halfLength": 6.23,
-      "halfWidth": 7.53,
-      "height": 47.277,
-      "gradient": [
-        -0.00273,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -131,7 +131,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map bunnik-brug-40bcd07d --plaats bunnik --punt 143092,452852",
+    "opdracht": "node scripts/bridges/genereer.mjs --map bunnik-brug-40bcd07d --plaats bunnik --punt 143092,452852 --startdek L0004.40bcd07d69624d87bb7c1333b0a108f8 --type ligger --naam bunnik-brug-40bcd07d",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -148,6 +148,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.17,
+            "dwars": -1.99,
+            "dip": 0.068,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -6.1,
+            "dwars": 2.06,
+            "dip": 0.089,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.17,
+            "dwars": -1.98,
+            "dip": 0.043,
+            "sprong": 0.174,
+            "dwarsverschil": 0.116,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.2,
+            "dwars": 2.07,
+            "dip": 0.066,
+            "sprong": 0.155,
+            "dwarsverschil": 0.065,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 12.5,
       "doorstekend": [
         {
@@ -168,6 +221,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

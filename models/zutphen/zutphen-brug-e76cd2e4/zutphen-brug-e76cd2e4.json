@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        210324.72384,
+        462194.35092
+      ],
+      "axis": [
+        -0.8072,
+        -0.59028
+      ],
+      "halfLength": 10.42133,
+      "halfWidth": 4.15455,
+      "height": 54.96923,
+      "gradient": [
+        0.04,
+        -0.01231
+      ],
+      "minLift": -1.16246,
+      "maxLift": 0.36441
+    },
+    {
+      "centre": [
         210336.31,
         462198.93
       ],
@@ -37,8 +56,8 @@
         0.807199,
         0.590279
       ],
-      "halfLength": 3.48,
-      "halfWidth": 10.58,
+      "halfLength": 1.75,
+      "halfWidth": 5.08,
       "height": 53.33,
       "gradient": [
         0,
@@ -46,25 +65,6 @@
       ],
       "minLift": -4.09,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        210325.07,
-        462190.72
-      ],
-      "axis": [
-        -0.807199,
-        -0.590279
-      ],
-      "halfLength": 6.96,
-      "halfWidth": 12.08,
-      "height": 54.618,
-      "gradient": [
-        -0.00177,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -104,7 +104,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,460000,220000,480000 --run nl-10_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map zutphen-brug-e76cd2e4 --plaats zutphen --punt 210336,462199 --startdek L0004.e76cd2e4da694276b579b4f17a397192 --type ligger --naam zutphen-brug-e76cd2e4",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,6 +118,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.32,
+            "dwars": 5.21,
+            "dip": 0,
+            "sprong": 0.02,
+            "dwarsverschil": 0.03,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.66,
+            "dwars": 0.86,
+            "dip": 0,
+            "sprong": 0.02,
+            "dwarsverschil": 0.03,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.35,
+            "dwars": 5.19,
+            "dip": 0,
+            "sprong": 0.913,
+            "dwarsverschil": 0.909,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.85,
+            "dwars": 0.83,
+            "dip": 0,
+            "sprong": 0.32,
+            "dwarsverschil": 0.316,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 13.9,
       "doorstekend": [
         {
@@ -155,7 +204,7 @@
         {
           "gmlId": "L0004.91ce9f7e9dfb4525a41af31bad02616a",
           "klasse": "Forest",
-          "oppervlak": 941,
+          "oppervlak": 934,
           "onderDek": 0,
           "bovenDekOnderkant": 1.47,
           "actie": "verlagen"
@@ -176,8 +225,9 @@
     },
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "6 PDOK-vorm(en) door het dek: 0 verborgen, 6 verlaagd"
+      "6 PDOK-vorm(en) door het dek: 0 verborgen, 6 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

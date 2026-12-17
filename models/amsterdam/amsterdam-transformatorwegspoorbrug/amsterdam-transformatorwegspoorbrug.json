@@ -36,15 +36,53 @@
   "terrainCorrections": [
     {
       "centre": [
-        119442.84,
-        489569.82
+        119434.5155597027,
+        489577.94079731754
       ],
       "axis": [
         -0.715808,
         0.698297
       ],
-      "halfLength": 32.26,
+      "halfLength": 20.630568228771562,
       "halfWidth": 37.41,
+      "height": 44.162,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -3.45,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        119467.43157876037,
+        489565.4841441243
+      ],
+      "axis": [
+        -0.715808,
+        0.698297
+      ],
+      "halfLength": 11.629431771228436,
+      "halfWidth": 23.341411737899428,
+      "height": 44.162,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -3.45,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        119437.0095205893,
+        489534.2992004466
+      ],
+      "axis": [
+        -0.715808,
+        0.698297
+      ],
+      "halfLength": 11.629431771228436,
+      "halfWidth": 7.912515128373268,
       "height": 44.162,
       "gradient": [
         0,
@@ -126,7 +164,7 @@
         }
       ],
       "osm": {
-        "id": "way/852430575",
+        "id": "way/852430592",
         "tags": {
           "bridge": "yes",
           "description": "Amsterdam Lijnwerkplaats",
@@ -160,7 +198,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-transformatorwegspoorbrug --plaats amsterdam --punt 119443,489570 --startdek G0363.b3b0fa45d1d24b21bfd1a46e9bcb4ad2 --type ligger --naam Transformatorwegspoorbrug",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -174,6 +212,11 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "reden": "gemengd cluster, terreinverlaging begrensd bij spoor",
+        "beschermdeKant": -1
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -219,7 +262,7 @@
         {
           "gmlId": "G0363.56de71ef8e22403eb1beac4d35029a14",
           "klasse": "Forest",
-          "oppervlak": 21133.4,
+          "oppervlak": 1890.4,
           "onderDek": 0,
           "bovenDekOnderkant": 1.86,
           "actie": "verlagen"
@@ -235,8 +278,8 @@
         {
           "gmlId": "G0363.69686a59f90d49118bf0da85c91e5a58",
           "klasse": "Forest",
-          "oppervlak": 2474.3,
-          "onderDek": 0.04,
+          "oppervlak": 1647.3,
+          "onderDek": 0.06,
           "bovenDekOnderkant": 1.8,
           "actie": "verlagen"
         },
@@ -275,7 +318,7 @@
         {
           "gmlId": "L0004.f335ccc8180a45d1a4442912371ac5e4",
           "klasse": "Forest",
-          "oppervlak": 1163.9,
+          "oppervlak": 1111.3,
           "onderDek": 0,
           "bovenDekOnderkant": 1.56,
           "actie": "verlagen"
@@ -315,15 +358,15 @@
         {
           "gmlId": "L0004.2ebab5e278a04ad095a89a6bd5014ddc",
           "klasse": "Road",
-          "oppervlak": 59036.2,
+          "oppervlak": 12019.8,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.25,
+          "bovenDekOnderkant": 1.24,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0004.bd64c769470a49ba937b7dac1396460a",
           "klasse": "Terrain",
-          "oppervlak": 21273,
+          "oppervlak": 6195.4,
           "onderDek": 0,
           "bovenDekOnderkant": 1.18,
           "actie": "verlagen"
@@ -352,8 +395,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "21 PDOK-vorm(en) door het dek: 1 verborgen, 20 verlaagd"
+      "21 PDOK-vorm(en) door het dek: 1 verborgen, 20 verlaagd",
+      "spoorbrug controleren: gemengd cluster, terreinverlaging begrensd bij spoor"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

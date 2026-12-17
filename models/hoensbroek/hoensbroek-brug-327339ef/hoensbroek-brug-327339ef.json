@@ -34,6 +34,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        191862.35868,
+        324837.34866
+      ],
+      "axis": [
+        0.88557,
+        -0.4645
+      ],
+      "halfLength": 11.95568,
+      "halfWidth": 6.31684,
+      "height": 120.97294,
+      "gradient": [
+        -0.01751,
+        -0.00028
+      ],
+      "minLift": -0.29952,
+      "maxLift": 0.73643
+    },
+    {
+      "centre": [
+        191854.17904,
+        324847.61426
+      ],
+      "axis": [
+        0.88557,
+        -0.4645
+      ],
+      "halfLength": 0.13398,
+      "halfWidth": 0.12416,
+      "height": 121.18186,
+      "gradient": [
+        -0.01751,
+        -0.00028
+      ],
+      "minLift": 0.64009,
+      "maxLift": 0.76243
+    },
+    {
+      "centre": [
+        191837.97675,
+        324850.26231
+      ],
+      "axis": [
+        -0.88557,
+        0.4645
+      ],
+      "halfLength": 8.88568,
+      "halfWidth": 5.74998,
+      "height": 120.93199,
+      "gradient": [
+        -0.02806,
+        -0.00026
+      ],
+      "minLift": -0.05873,
+      "maxLift": 0.2898
+    },
+    {
+      "centre": [
         191848.9,
         324844.34
       ],
@@ -42,7 +99,7 @@
         -0.464502
       ],
       "halfLength": 2.82,
-      "halfWidth": 11.4,
+      "halfWidth": 5.65,
       "height": 119.905,
       "gradient": [
         0,
@@ -50,44 +107,6 @@
       ],
       "minLift": -1.28,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        191838.9,
-        324849.58
-      ],
-      "axis": [
-        -0.885572,
-        0.464502
-      ],
-      "halfLength": 5.64,
-      "halfWidth": 12.9,
-      "height": 121.132,
-      "gradient": [
-        -0.01293,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        191858.89,
-        324839.1
-      ],
-      "axis": [
-        0.885572,
-        -0.464502
-      ],
-      "halfLength": 5.64,
-      "halfWidth": 12.9,
-      "height": 121.205,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -155,7 +174,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,320000,200000,340000 --run nl-9_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map hoensbroek-brug-327339ef --plaats hoensbroek --punt 191849,324844 --startdek L0004.327339ef885946c5af0b0afe7c27b100 --type ligger --naam hoensbroek-brug-327339ef",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -172,6 +191,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.6,
+            "dwars": 1.92,
+            "dip": 0.017,
+            "sprong": 0.032,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.56,
+            "dwars": -2.1,
+            "dip": 0.024,
+            "sprong": 0.032,
+            "dwarsverschil": 0.022,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.32,
+            "dwars": 1.86,
+            "dip": 0.232,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.38,
+            "dwars": -2.16,
+            "dip": 0.251,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 11.3,
       "doorstekend": [
         {
@@ -207,6 +279,6 @@
     "waarschuwingen": [
       "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

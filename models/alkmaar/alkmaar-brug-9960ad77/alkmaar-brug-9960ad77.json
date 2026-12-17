@@ -31,6 +31,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        112348.37339,
+        517209.43226
+      ],
+      "axis": [
+        0.82075,
+        0.57128
+      ],
+      "halfLength": 12.5189,
+      "halfWidth": 5.90272,
+      "height": 43.95052,
+      "gradient": [
+        -0.00829,
+        -0.00459
+      ],
+      "minLift": -0.14873,
+      "maxLift": 0.22425
+    },
+    {
+      "centre": [
         112337.57,
         517201.36
       ],
@@ -38,8 +57,8 @@
         0.820753,
         0.571284
       ],
-      "halfLength": 3.44,
-      "halfWidth": 6.35,
+      "halfLength": 1.78,
+      "halfWidth": 3.35,
       "height": 42.758,
       "gradient": [
         0,
@@ -62,25 +81,6 @@
       "height": 44.058,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        112348.89,
-        517209.24
-      ],
-      "axis": [
-        0.820753,
-        0.571284
-      ],
-      "halfLength": 6.88,
-      "halfWidth": 7.85,
-      "height": 44.035,
-      "gradient": [
-        -0.00344,
         0
       ],
       "minLift": 0.05,
@@ -113,7 +113,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,500000,120000,520000 --run nl-5_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map alkmaar-brug-9960ad77 --plaats alkmaar --punt 112338,517201 --startdek L0004.9960ad7791ea4c469795e0cb25dbb0e1 --type ligger --naam alkmaar-brug-9960ad77",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -127,6 +127,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.71,
+            "dwars": -1.8,
+            "dip": 0,
+            "sprong": 0.032,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.9,
+            "dwars": 2.2,
+            "dip": 0,
+            "sprong": 0.047,
+            "dwarsverschil": 0.047,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.72,
+            "dwars": -1.8,
+            "dip": 0.033,
+            "sprong": 0.027,
+            "dwarsverschil": 0.033,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.51,
+            "dwars": 2.19,
+            "dip": 0.001,
+            "sprong": 0.027,
+            "dwarsverschil": 0.033,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 13.8,
       "doorstekend": [
         {
@@ -171,6 +220,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "4 PDOK-vorm(en) door het dek: 1 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

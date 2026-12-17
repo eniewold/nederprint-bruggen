@@ -36,6 +36,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        123133.5376,
+        485416.98615
+      ],
+      "axis": [
+        0.90968,
+        0.4153
+      ],
+      "halfLength": 0.68445,
+      "halfWidth": 6.22708,
+      "height": 48.4714,
+      "gradient": [
+        -0.04,
+        -0.00026
+      ],
+      "minLift": 0.81364,
+      "maxLift": 1.44588
+    },
+    {
+      "centre": [
+        123131.09714,
+        485423.41524
+      ],
+      "axis": [
+        0.90968,
+        0.4153
+      ],
+      "halfLength": 0.21254,
+      "halfWidth": 0.1264,
+      "height": 48.45164,
+      "gradient": [
+        -0.04,
+        -0.00026
+      ],
+      "minLift": 0.75843,
+      "maxLift": 0.88557
+    },
+    {
+      "centre": [
         123087.51,
         485396.42
       ],
@@ -48,25 +86,6 @@
       "height": 48.516,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        123143.87,
-        485422.16
-      ],
-      "axis": [
-        0.909682,
-        0.415305
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.81,
-      "height": 48.469,
-      "gradient": [
-        -0.00393,
         0
       ],
       "minLift": 0.05,
@@ -145,7 +164,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-beukenwegspoorbrug --plaats amsterdam --punt 123116,485409 --startdek L0004.34d09bf6596148bfb2a25e83218b0107 --type ligger --naam Beukenwegspoorbrug",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -159,6 +178,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -18.98,
+            "dwars": 2.11,
+            "dip": 0.027,
+            "sprong": 0.009,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -18.98,
+            "dwars": -2.12,
+            "dip": 0.129,
+            "sprong": 0.009,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 18.93,
+            "dwars": 2.02,
+            "dip": 0.026,
+            "sprong": 0.035,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 18.96,
+            "dwars": -2.1,
+            "dip": 0.103,
+            "sprong": 0.035,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -169,6 +237,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

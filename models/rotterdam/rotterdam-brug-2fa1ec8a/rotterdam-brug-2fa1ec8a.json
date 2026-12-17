@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        90411.9801,
+        437604.19881
+      ],
+      "axis": [
+        -0.99873,
+        -0.05046
+      ],
+      "halfLength": 11.26362,
+      "halfWidth": 3.42032,
+      "height": 48.35999,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.26832,
+      "maxLift": 1.40076
+    },
+    {
+      "centre": [
+        90411.75302,
+        437608.75019
+      ],
+      "axis": [
+        -0.99873,
+        -0.05046
+      ],
+      "halfLength": 4.39373,
+      "halfWidth": 1.2555,
+      "height": 48.36011,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.09688,
+      "maxLift": 0.23792
+    },
+    {
+      "centre": [
         90889.35,
         437640.84
       ],
@@ -39,9 +77,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 11.02,
-      "height": 49.077,
+      "height": 48.130799982911576,
       "gradient": [
-        -0.05491,
+        -0.024394998403144186,
         0
       ],
       "minLift": 0.05,
@@ -58,9 +96,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 11.02,
-      "height": 49.736,
+      "height": 49.45097329191471,
       "gradient": [
-        0,
+        -0.023684167551244844,
         0
       ],
       "minLift": 0.05,
@@ -88,7 +126,7 @@
           "gauge": "1435",
           "layer": "1",
           "loading_gauge": "TSI_GB",
-          "maxspeed": "80",
+          "maxspeed": "100",
           "name": "Oude Lijn",
           "operator": "ProRail",
           "passenger_lines": "4",
@@ -96,8 +134,8 @@
           "railway:atb": "yes",
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
-          "ref:ProRailID": "2894209.0",
-          "ref:ProRailSpoortak": "540_171R_82.1",
+          "ref:ProRailID": "2877585.0",
+          "ref:ProRailSpoortak": "540_169AR_82.0",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -114,7 +152,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,420000,100000,440000 --run nl-4_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-brug-2fa1ec8a --plaats rotterdam --punt 90669,437630 --startdek L0004.2fa1ec8aae73479986a60c5f72f251ee --type ligger --naam \"Oude Lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +166,63 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -208.31,
+            "dwars": 5.21,
+            "dip": 0,
+            "sprong": 0.012,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 208.29,
+            "dwars": 5.15,
+            "dip": 0,
+            "sprong": 0.012,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "vervolgdekken": [
+          {
+            "kant": -1,
+            "id": "L0004.74aee4d8e1974067ba3ca3527301a844",
+            "einde": {
+              "kant": -1,
+              "start": -213.93,
+              "dip": 0,
+              "sprong": 0.012,
+              "dwarsverschil": 0,
+              "ontbrekend": 0
+            }
+          },
+          {
+            "kant": 1,
+            "id": "L0004.a6d26b01d442410a9cc8f71bf16d857a",
+            "einde": {
+              "kant": 1,
+              "start": 247.52,
+              "dip": 0.161,
+              "sprong": 0.043,
+              "dwarsverschil": 0.023,
+              "ontbrekend": 0
+            }
+          }
+        ],
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -137,8 +232,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

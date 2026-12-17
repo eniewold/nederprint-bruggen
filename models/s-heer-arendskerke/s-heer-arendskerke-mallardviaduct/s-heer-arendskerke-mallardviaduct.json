@@ -38,41 +38,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        38455.06,
-        391811.84
+        38311.12561,
+        391724.60468
       ],
       "axis": [
-        0.883175,
-        0.469044
+        -0.88317,
+        -0.46904
       ],
-      "halfLength": 12,
-      "halfWidth": 12.02,
-      "height": 50.037,
+      "halfLength": 6.55661,
+      "halfWidth": 5.0607,
+      "height": 49.90986,
       "gradient": [
-        -0.00934,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.37907,
+      "maxLift": 1.98038
     },
     {
       "centre": [
-        38300.07,
-        391729.52
+        38448.91018,
+        391799.55948
       ],
       "axis": [
-        -0.883175,
-        -0.469044
+        0.88317,
+        0.46904
       ],
-      "halfLength": 12,
-      "halfWidth": 12.02,
-      "height": 50.149,
+      "halfLength": 3.57987,
+      "halfWidth": 5.51206,
+      "height": 50.01792,
       "gradient": [
-        0,
+        -0.00808,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.00399,
+      "maxLift": 0.20961
     }
   ],
   "generated": {
@@ -157,7 +157,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 20000,380000,40000,400000 --run nl-1_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map s-heer-arendskerke-mallardviaduct --plaats s-heer-arendskerke --punt 38378,391771 --startdek L0004.ff5305873d6f4e54a60973c57d47adb6 --type ligger --naam Mallardviaduct",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -171,6 +171,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -74.5,
+            "dwars": 6.05,
+            "dip": 0.026,
+            "sprong": 0.03,
+            "dwarsverschil": 0.024,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 74.55,
+            "dwars": 6.17,
+            "dip": 0.225,
+            "sprong": 0.052,
+            "dwarsverschil": 0.032,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -179,8 +214,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

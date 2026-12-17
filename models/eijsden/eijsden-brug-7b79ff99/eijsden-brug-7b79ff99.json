@@ -33,41 +33,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        177635.46,
-        308748.42
-      ],
-      "axis": [
-        0.31262,
-        0.949878
-      ],
-      "halfLength": 3.05,
-      "halfWidth": 8.25,
-      "height": 102.308,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        177631.64,
-        308736.82
+        177626.83938,
+        308742.36555
       ],
       "axis": [
         -0.31262,
-        -0.949878
+        -0.94988
       ],
-      "halfLength": 3.05,
-      "halfWidth": 8.25,
-      "height": 102.307,
+      "halfLength": 0.1224,
+      "halfWidth": 0.12311,
+      "height": 102.28252,
       "gradient": [
-        -0.00033,
-        0
+        -0.00287,
+        0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.14945,
+      "maxLift": -0.02158
+    },
+    {
+      "centre": [
+        177628.13785,
+        308746.3669
+      ],
+      "axis": [
+        0.31262,
+        0.94988
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 102.2834,
+      "gradient": [
+        -0.00396,
+        0.00002
+      ],
+      "minLift": -0.19588,
+      "maxLift": -0.07588
     }
   ],
   "generated": {
@@ -109,14 +109,15 @@
           "operator": "ProRail",
           "passenger_lines": "2",
           "railway": "rail",
-          "railway:etcs": "1",
+          "railway:atb": "yes",
+          "railway:etcs": "no",
           "railway:maximum_current": "2400",
           "railway:memor": "yes",
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "071",
-          "ref:ProRailID": "2883144.0",
-          "ref:ProRailSpoortak": "071_5BR_20.0",
+          "ref:ProRailID": "2894337.0",
+          "ref:ProRailSpoortak": "071_9R_19.6",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -130,7 +131,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,300000,180000,320000 --run nl-8_0 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map eijsden-brug-7b79ff99 --plaats eijsden --punt 177634,308743 --startdek L0004.7b79ff9983a0435e8892e57bcd3e40f1 --type ligger --naam eijsden-brug-7b79ff99",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -147,6 +148,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.05,
+            "dwars": 2.17,
+            "dip": 0.034,
+            "sprong": 0.006,
+            "dwarsverschil": 0.011,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.07,
+            "dwars": -2.38,
+            "dip": 0.055,
+            "sprong": 0.007,
+            "dwarsverschil": 0.011,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.07,
+            "dwars": 2.17,
+            "dip": 0.018,
+            "sprong": 0.026,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.05,
+            "dwars": -2.38,
+            "dip": 0.015,
+            "sprong": 0.034,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6.1,
       "doorstekend": [],
       "opritHoogtes": [
@@ -155,6 +209,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

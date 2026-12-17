@@ -32,41 +32,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        195027.56,
-        352618.11
-      ],
-      "axis": [
-        0.70761,
-        0.706603
-      ],
-      "halfLength": 4.31,
-      "halfWidth": 7.4,
-      "height": 73.112,
-      "gradient": [
-        -0.00575,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        195015.37,
-        352605.94
+        195012.10275,
+        352602.53933
       ],
       "axis": [
         -0.70761,
-        -0.706603
+        -0.7066
       ],
-      "halfLength": 4.31,
-      "halfWidth": 7.4,
-      "height": 73.136,
+      "halfLength": 10.45395,
+      "halfWidth": 5.72173,
+      "height": 73.03565,
       "gradient": [
-        0,
-        0
+        -0.00773,
+        -0.00265
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.13852,
+      "maxLift": 3.15582
+    },
+    {
+      "centre": [
+        195024.94204,
+        352616.68321
+      ],
+      "axis": [
+        0.70761,
+        0.7066
+      ],
+      "halfLength": 3.05424,
+      "halfWidth": 4.80292,
+      "height": 73.06805,
+      "gradient": [
+        -0.01769,
+        -0.00595
+      ],
+      "minLift": 0.10908,
+      "maxLift": 3.0092
+    },
+    {
+      "centre": [
+        195023.00956,
+        352614.50765
+      ],
+      "axis": [
+        0.70761,
+        0.7066
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 73.12048,
+      "gradient": [
+        -0.01769,
+        -0.00595
+      ],
+      "minLift": 3.01625,
+      "maxLift": 3.13625
+    },
+    {
+      "centre": [
+        195030.08659,
+        352615.02012
+      ],
+      "axis": [
+        0.70761,
+        0.7066
+      ],
+      "halfLength": 0.58891,
+      "halfWidth": 0.12936,
+      "height": 73.05307,
+      "gradient": [
+        -0.01769,
+        -0.00595
+      ],
+      "minLift": 0.24454,
+      "maxLift": 0.37453
+    },
+    {
+      "centre": [
+        195030.6335,
+        352613.80784
+      ],
+      "axis": [
+        0.70761,
+        0.7066
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 73.06879,
+      "gradient": [
+        -0.01769,
+        -0.00595
+      ],
+      "minLift": 0.12695,
+      "maxLift": 0.24695
     }
   ],
   "generated": {
@@ -107,8 +164,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "ref": "062",
-          "ref:ProRailID": "2885735.0",
-          "ref:ProRailSpoortak": "519_13AV_45.7",
+          "ref:ProRailID": "2885741.0",
+          "ref:ProRailSpoortak": "519_17AV_45.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -122,7 +179,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,340000,200000,360000 --run nl-9_2 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map herten-brug-6ef6b2e5 --plaats herten --punt 195021,352612 --startdek L0004.6ef6b2e5e91e44afbbc7d4f6b5acf947 --type ligger --naam herten-brug-6ef6b2e5",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -136,6 +193,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.93,
+            "dwars": -1.88,
+            "dip": 0.125,
+            "sprong": 0.037,
+            "dwarsverschil": 0.014,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.21,
+            "dwars": 1.92,
+            "dip": 0.073,
+            "sprong": 0.037,
+            "dwarsverschil": 0.014,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.23,
+            "dwars": -1.88,
+            "dip": 0.085,
+            "sprong": 0.03,
+            "dwarsverschil": 0.012,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.93,
+            "dwars": 1.92,
+            "dip": 0.039,
+            "sprong": 0.03,
+            "dwarsverschil": 0.006,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 4
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 8.6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -144,6 +254,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

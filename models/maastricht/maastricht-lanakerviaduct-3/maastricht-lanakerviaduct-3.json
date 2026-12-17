@@ -32,41 +32,117 @@
   "terrainCorrections": [
     {
       "centre": [
-        175121.91,
-        320816.81
+        175103.3112,
+        320829.2107
       ],
       "axis": [
-        0.769961,
-        -0.638091
+        -0.76996,
+        0.63809
       ],
-      "halfLength": 7.17,
-      "halfWidth": 3.26,
-      "height": 101.325,
+      "halfLength": 5.05806,
+      "halfWidth": 2.80065,
+      "height": 101.17672,
       "gradient": [
-        -0.00037,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 3.92776,
+      "maxLift": 4.80004
     },
     {
       "centre": [
-        175099.84,
-        320835.1
+        175105.78096,
+        320824.52731
       ],
       "axis": [
-        -0.769961,
-        0.638091
+        -0.76996,
+        0.63809
       ],
-      "halfLength": 7.17,
-      "halfWidth": 3.26,
-      "height": 101.328,
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 101.37232,
       "gradient": [
-        0,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 4.68353,
+      "maxLift": 4.80353
+    },
+    {
+      "centre": [
+        175107.22917,
+        320829.34696
+      ],
+      "axis": [
+        -0.76996,
+        0.63809
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 101.29391,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 4.92762,
+      "maxLift": 5.04762
+    },
+    {
+      "centre": [
+        175102.48866,
+        320836.00058
+      ],
+      "axis": [
+        -0.76996,
+        0.63809
+      ],
+      "halfLength": 5.67372,
+      "halfWidth": 0.36739,
+      "height": 100.97808,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 1.47491,
+      "maxLift": 4.70893
+    },
+    {
+      "centre": [
+        175120.38604,
+        320816.3391
+      ],
+      "axis": [
+        0.76996,
+        -0.63809
+      ],
+      "halfLength": 6.5613,
+      "halfWidth": 3.68958,
+      "height": 101.05132,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 2.92125,
+      "maxLift": 4.87755
+    },
+    {
+      "centre": [
+        175113.99327,
+        320819.74689
+      ],
+      "axis": [
+        0.76996,
+        -0.63809
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 101.33518,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 4.99849,
+      "maxLift": 5.11849
     }
   ],
   "generated": {
@@ -122,7 +198,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,320000,180000,340000 --run nl-8_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map maastricht-lanakerviaduct-3 --plaats maastricht --punt 175111,320826 --startdek L0004.f61112053f4445da85cf0b375ed99053 --type ligger --naam Lanakerviaduct",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -136,6 +212,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -7.17,
+            "dwars": 1.24,
+            "dip": 0.346,
+            "sprong": 2.174,
+            "dwarsverschil": 2.209,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.74,
+            "dwars": 1.22,
+            "dip": 0.353,
+            "sprong": 0.035,
+            "dwarsverschil": 0.015,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 4
+          }
+        ]
+      },
       "oprithelling": 14.3,
       "doorstekend": [],
       "opritHoogtes": [
@@ -143,7 +254,9 @@
         101.328
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

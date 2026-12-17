@@ -42,6 +42,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        91511.09083,
+        462808.83161
+      ],
+      "axis": [
+        -0.645,
+        -0.76418
+      ],
+      "halfLength": 19.03484,
+      "halfWidth": 12.88787,
+      "height": 48.89793,
+      "gradient": [
+        -0.01371,
+        -0.01121
+      ],
+      "minLift": -0.18967,
+      "maxLift": 0.42851
+    },
+    {
+      "centre": [
+        91554.78091,
+        462859.74567
+      ],
+      "axis": [
+        0.645,
+        0.76418
+      ],
+      "halfLength": 19.21823,
+      "halfWidth": 13.43162,
+      "height": 48.8751,
+      "gradient": [
+        -0.01503,
+        -0.01222
+      ],
+      "minLift": -0.16879,
+      "maxLift": 0.37957
+    },
+    {
+      "centre": [
         91532.97,
         462834.01
       ],
@@ -49,8 +87,8 @@
         -0.645,
         -0.764182
       ],
-      "halfLength": 26.15,
-      "halfWidth": 12.85,
+      "halfLength": 14.45,
+      "halfWidth": 12.1,
       "height": 47.755,
       "gradient": [
         0,
@@ -58,44 +96,6 @@
       ],
       "minLift": -1.83,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        91561.44,
-        462867.75
-      ],
-      "axis": [
-        0.645,
-        0.764182
-      ],
-      "halfLength": 12,
-      "halfWidth": 14.35,
-      "height": 49.055,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        91504.49,
-        462800.28
-      ],
-      "axis": [
-        -0.645,
-        -0.764182
-      ],
-      "halfLength": 12,
-      "halfWidth": 14.35,
-      "height": 49.036,
-      "gradient": [
-        -0.00158,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -189,7 +189,7 @@
       "naam": "De Vink",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 90100,459364,95921,466645 --run leiden-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leiden-de-vink --plaats leiden --punt 91533,462834 --startdek L0004.50ce6947993041d5a5021fa1a547ab46 --type ligger --naam \"De Vink\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -203,6 +203,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -25.42,
+            "dwars": 2.54,
+            "dip": 0.142,
+            "sprong": 0.029,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -30.27,
+            "dwars": 8.51,
+            "dip": 0.172,
+            "sprong": 0.029,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -16.41,
+            "dwars": -8.55,
+            "dip": 0.133,
+            "sprong": 0.029,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -21.32,
+            "dwars": -2.51,
+            "dip": 0.164,
+            "sprong": 0.029,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 21.25,
+            "dwars": 2.54,
+            "dip": 0.107,
+            "sprong": 0.029,
+            "dwarsverschil": 0.049,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.37,
+            "dwars": 8.51,
+            "dip": 0.124,
+            "sprong": 0.029,
+            "dwarsverschil": 0.049,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 30.32,
+            "dwars": -8.56,
+            "dip": 0.108,
+            "sprong": 0.029,
+            "dwarsverschil": 0.049,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 25.32,
+            "dwars": -2.45,
+            "dip": 0.144,
+            "sprong": 0.029,
+            "dwarsverschil": 0.049,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -255,6 +344,6 @@
       "geen FIS-brug binnen 35 m",
       "5 PDOK-vorm(en) door het dek: 2 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

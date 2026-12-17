@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        173903.4961,
+        562763.89691
+      ],
+      "axis": [
+        -0.32383,
+        -0.94612
+      ],
+      "halfLength": 11.61344,
+      "halfWidth": 3.36801,
+      "height": 42.47439,
+      "gradient": [
+        -0.00392,
+        0
+      ],
+      "minLift": -0.24383,
+      "maxLift": 0.1761
+    },
+    {
+      "centre": [
+        173912.01327,
+        562789.14944
+      ],
+      "axis": [
+        0.32383,
+        0.94612
+      ],
+      "halfLength": 11.11454,
+      "halfWidth": 3.18636,
+      "height": 42.50704,
+      "gradient": [
+        -0.00104,
+        0
+      ],
+      "minLift": -0.18929,
+      "maxLift": 0.14546
+    },
+    {
+      "centre": [
         173908.07,
         562776.64
       ],
@@ -40,7 +78,7 @@
         -0.946116
       ],
       "halfLength": 1.38,
-      "halfWidth": 4.49,
+      "halfWidth": 3.74,
       "height": 41.243,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.76,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        173910.24,
-        562782.97
-      ],
-      "axis": [
-        0.323827,
-        0.946116
-      ],
-      "halfLength": 3.35,
-      "halfWidth": 5.98,
-      "height": 42.543,
-      "gradient": [
-        -0.00011,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        173905.91,
-        562770.31
-      ],
-      "axis": [
-        -0.323827,
-        -0.946116
-      ],
-      "halfLength": 3.35,
-      "halfWidth": 5.98,
-      "height": 42.543,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -137,7 +137,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,560000,180000,580000 --run nl-8_13 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map sneek-brug-ecbff460 --plaats sneek --punt 173908,562777 --startdek L0004.ecbff4603b014eacb9de70bebd687e1b --type ligger --naam sneek-brug-ecbff460",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -151,6 +151,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.38,
+            "dwars": 0.04,
+            "dip": 0.032,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.36,
+            "dwars": 0.07,
+            "dip": 0.056,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6.7,
       "doorstekend": [
         {
@@ -170,6 +205,6 @@
     "waarschuwingen": [
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

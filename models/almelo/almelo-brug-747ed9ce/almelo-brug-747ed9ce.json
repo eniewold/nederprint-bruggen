@@ -39,15 +39,53 @@
   "terrainCorrections": [
     {
       "centre": [
-        242693.77,
-        484138.47
+        242695.69288397327,
+        484136.8482123417
       ],
       "axis": [
         0.764418,
         -0.644721
       ],
-      "halfLength": 16.25,
+      "halfLength": 13.734512435251343,
       "halfWidth": 15.49,
+      "height": 54.083,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -2.06,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        242677.32617106746,
+        484140.27629179106
+      ],
+      "axis": [
+        0.764418,
+        -0.644721
+      ],
+      "halfLength": 2.515487564748657,
+      "halfWidth": 6.269080554519902,
+      "height": 54.083,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -2.06,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        242690.16297736295,
+        484155.496341696
+      ],
+      "axis": [
+        0.764418,
+        -0.644721
+      ],
+      "halfLength": 2.515487564748657,
+      "halfWidth": 4.8002816727122966,
       "height": 54.083,
       "gradient": [
         0,
@@ -180,7 +218,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map almelo-brug-747ed9ce --plaats almelo --punt 242694,484138",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almelo-brug-747ed9ce --plaats almelo --punt 242694,484138 --startdek G0141.747ed9ced5614594a48cfe1688ec2641 --type ligger --naam almelo-brug-747ed9ce",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -194,20 +232,25 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "reden": "gemengd cluster, terreinverlaging begrensd bij spoor",
+        "beschermdeKant": -1
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "G0141.a2bfa007504c49fb9fb1dc22b490c7ff",
           "klasse": "Separation",
-          "oppervlak": 227.3,
-          "onderDek": 0.1,
+          "oppervlak": 226.8,
+          "onderDek": 0.11,
           "bovenDekOnderkant": 1.06,
           "actie": "verlagen"
         },
         {
           "gmlId": "G0141.894af2dc8d4c4fa4b780d099c8939f69",
           "klasse": "Terrain",
-          "oppervlak": 1877.1,
+          "oppervlak": 525.7,
           "onderDek": 0,
           "bovenDekOnderkant": 0.97,
           "actie": "verlagen"
@@ -228,8 +271,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
+      "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd",
+      "spoorbrug controleren: gemengd cluster, terreinverlaging begrensd bij spoor"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

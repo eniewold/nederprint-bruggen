@@ -36,6 +36,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        107974.11679,
+        424058.5937
+      ],
+      "axis": [
+        0.98241,
+        -0.18672
+      ],
+      "halfLength": 11.35176,
+      "halfWidth": 6.90271,
+      "height": 46.78973,
+      "gradient": [
+        -0.00659,
+        0.0038
+      ],
+      "minLift": -0.14159,
+      "maxLift": 0.69488
+    },
+    {
+      "centre": [
+        107932.36915,
+        424066.72899
+      ],
+      "axis": [
+        -0.98241,
+        0.18672
+      ],
+      "halfLength": 9.79911,
+      "halfWidth": 6.55344,
+      "height": 46.53772,
+      "gradient": [
+        -0.02238,
+        0.0069
+      ],
+      "minLift": -0.13682,
+      "maxLift": 0.46877
+    },
+    {
+      "centre": [
         107953.91,
         424062.84
       ],
@@ -43,53 +81,15 @@
         0.982414,
         -0.186718
       ],
-      "halfLength": 11.86,
-      "halfWidth": 6.43,
-      "height": 45.598,
+      "halfLength": 9.37,
+      "halfWidth": 5.68,
+      "height": 45.51236834949986,
       "gradient": [
-        0,
+        0.0049209919305418124,
         0
       ],
       "minLift": -1.64,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        107924.57,
-        424068.42
-      ],
-      "axis": [
-        -0.982414,
-        0.186718
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.93,
-      "height": 46.809,
-      "gradient": [
-        -0.00738,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        107983.24,
-        424057.26
-      ],
-      "axis": [
-        0.982414,
-        -0.186718
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.93,
-      "height": 46.898,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -134,7 +134,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,420000,120000,440000 --run nl-5_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map dordrecht-brug-f514cd31 --plaats dordrecht --punt 107954,424063 --startdek L0004.f514cd31023549eb87a7b6507f94e238 --type ligger --naam dordrecht-brug-f514cd31",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -148,12 +148,65 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -14.37,
+            "dwars": -2.39,
+            "dip": 0.171,
+            "sprong": 0.025,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -13.13,
+            "dwars": 1.64,
+            "dip": 0.173,
+            "sprong": 0.032,
+            "dwarsverschil": 0.038,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.52,
+            "dwars": -2.39,
+            "dip": 0.093,
+            "sprong": 0.016,
+            "dwarsverschil": 0.022,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.84,
+            "dwars": 1.64,
+            "dip": 0.12,
+            "sprong": 0.027,
+            "dwarsverschil": 0.032,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "G0505.047fc0f7cb02c003e0532b00500a66e1",
           "klasse": "Forest",
-          "oppervlak": 654.2,
+          "oppervlak": 605.3,
           "onderDek": 0,
           "bovenDekOnderkant": 0.64,
           "actie": "verlagen"
@@ -176,6 +229,6 @@
       "geen FIS-brug binnen 35 m",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

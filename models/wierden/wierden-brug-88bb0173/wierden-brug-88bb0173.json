@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        238429.34457,
+        486789.50548
+      ],
+      "axis": [
+        -0.99284,
+        -0.11949
+      ],
+      "halfLength": 6.45341,
+      "halfWidth": 5.9677,
+      "height": 57.54025,
+      "gradient": [
+        -0.01215,
+        -0.00359
+      ],
+      "minLift": -0.33065,
+      "maxLift": 0.12566
+    },
+    {
+      "centre": [
+        238463.82799,
+        486795.15134
+      ],
+      "axis": [
+        0.99284,
+        0.11949
+      ],
+      "halfLength": 9.82039,
+      "halfWidth": 5.37602,
+      "height": 57.61324,
+      "gradient": [
+        0.00113,
+        0.00036
+      ],
+      "minLift": -0.07352,
+      "maxLift": 0.23683
+    },
+    {
+      "centre": [
+        238464.8673,
+        486788.05706
+      ],
+      "axis": [
+        0.99284,
+        0.11949
+      ],
+      "halfLength": 6.91763,
+      "halfWidth": 0.62983,
+      "height": 57.61088,
+      "gradient": [
+        0.00113,
+        0.00036
+      ],
+      "minLift": -0.15373,
+      "maxLift": 0.02887
+    },
+    {
+      "centre": [
         238444.93,
         486791.67
       ],
@@ -40,7 +97,7 @@
         -0.119492
       ],
       "halfLength": 6.63,
-      "halfWidth": 6.21,
+      "halfWidth": 5.46,
       "height": 56.328,
       "gradient": [
         0,
@@ -48,44 +105,6 @@
       ],
       "minLift": -2.16,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        238469.38,
-        486794.61
-      ],
-      "axis": [
-        0.992835,
-        0.119492
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.71,
-      "height": 57.628,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        238420.47,
-        486788.73
-      ],
-      "axis": [
-        -0.992835,
-        -0.119492
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.71,
-      "height": 57.568,
-      "gradient": [
-        -0.00501,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -142,7 +161,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map wierden-brug-88bb0173 --plaats wierden --punt 238445,486792",
+    "opdracht": "node scripts/bridges/genereer.mjs --map wierden-brug-88bb0173 --plaats wierden --punt 238445,486792 --startdek L0004.88bb01730a2b467c994fecc650be2589 --type ligger --naam wierden-brug-88bb0173",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -156,6 +175,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -10.07,
+            "dwars": -1.98,
+            "dip": 0.035,
+            "sprong": 0.025,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -11.35,
+            "dwars": 2.06,
+            "dip": 0.05,
+            "sprong": 0.025,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.22,
+            "dwars": -1.99,
+            "dip": 0,
+            "sprong": 0.03,
+            "dwarsverschil": 0.032,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.02,
+            "dwars": 2.05,
+            "dip": 0,
+            "sprong": 0.03,
+            "dwarsverschil": 0.032,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -176,6 +248,6 @@
       "geen FIS-brug binnen 35 m",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

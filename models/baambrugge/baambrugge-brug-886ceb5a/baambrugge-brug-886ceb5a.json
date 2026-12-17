@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        128705.7219,
+        473682.94999
+      ],
+      "axis": [
+        -0.48201,
+        0.87617
+      ],
+      "halfLength": 0.12036,
+      "halfWidth": 0.13289,
+      "height": 43.33652,
+      "gradient": [
+        -0.0277,
+        -0.0001
+      ],
+      "minLift": 0.29312,
+      "maxLift": 0.44433
+    },
+    {
+      "centre": [
+        128702.44402,
+        473676.5156
+      ],
+      "axis": [
+        -0.48201,
+        0.87617
+      ],
+      "halfLength": 0.14623,
+      "halfWidth": 5.35957,
+      "height": 43.44832,
+      "gradient": [
+        -0.0277,
+        -0.0001
+      ],
+      "minLift": 0.39891,
+      "maxLift": 0.56533
+    },
+    {
+      "centre": [
+        128715.57963,
+        473666.94888
+      ],
+      "axis": [
+        0.48201,
+        -0.87617
+      ],
+      "halfLength": 10.49252,
+      "halfWidth": 12.91033,
+      "height": 43.2967,
+      "gradient": [
+        -0.01501,
+        -0.00005
+      ],
+      "minLift": -0.20794,
+      "maxLift": 0.99719
+    },
+    {
+      "centre": [
         128706.79,
         473682.32
       ],
@@ -44,25 +101,6 @@
       "height": 43.475,
       "gradient": [
         -0.00017,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        128711.85,
-        473673.13
-      ],
-      "axis": [
-        0.482009,
-        -0.876166
-      ],
-      "halfLength": 3,
-      "halfWidth": 14.66,
-      "height": 43.476,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -95,7 +133,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,460000,140000,480000 --run nl-6_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map baambrugge-brug-886ceb5a --plaats baambrugge --punt 128709,473678 --startdek L0004.886ceb5a3df745d8828307706e2dabb5 --type ligger --naam baambrugge-brug-886ceb5a",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -109,6 +147,96 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.18,
+            "dwars": -3.88,
+            "dip": 0.157,
+            "sprong": 0.175,
+            "dwarsverschil": 0.143,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.17,
+            "dwars": -8.13,
+            "dip": 0.169,
+            "sprong": 0.032,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.22,
+            "dwars": 8.18,
+            "dip": 0.2,
+            "sprong": 0.028,
+            "dwarsverschil": 0.011,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.21,
+            "dwars": 3.79,
+            "dip": 0.219,
+            "sprong": 0.17,
+            "dwarsverschil": 0.124,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.21,
+            "dwars": -3.88,
+            "dip": 0.105,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.22,
+            "dwars": -8.12,
+            "dip": 0.125,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.17,
+            "dwars": 8.18,
+            "dip": 0.149,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.18,
+            "dwars": 3.79,
+            "dip": 0.161,
+            "sprong": 0.029,
+            "dwarsverschil": 0.067,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          },
+          {
+            "kant": -1,
+            "vlakken": 2,
+            "herstel": true
+          }
+        ]
+      },
       "oprithelling": 6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -117,6 +245,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -13,7 +13,7 @@
     0.391098
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 42.492,
+  "groundHeight": 42.455,
   "groundSamplePoints": [
     [
       -11.41,
@@ -32,41 +32,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        96876.03,
-        450042.46
+        96845.09654,
+        450053.84475
       ],
       "axis": [
-        0.920349,
-        -0.391098
+        -0.92035,
+        0.3911
       ],
-      "halfLength": 11.41,
-      "halfWidth": 8.73,
-      "height": 42.55,
+      "halfLength": 2.1895,
+      "halfWidth": 5.98978,
+      "height": 42.45353,
       "gradient": [
-        0,
-        0
+        -0.03657,
+        -0.00956
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.09927,
+      "maxLift": 0.84114
     },
     {
       "centre": [
-        96834.02,
-        450060.31
+        96847.16114,
+        450060.89155
       ],
       "axis": [
-        -0.920349,
-        0.391098
+        -0.92035,
+        0.3911
       ],
-      "halfLength": 11.41,
-      "halfWidth": 8.73,
-      "height": 42.521,
+      "halfLength": 0.61009,
+      "halfWidth": 0.12635,
+      "height": 42.49193,
       "gradient": [
-        -0.00254,
-        0
+        -0.03657,
+        -0.00956
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.27016,
+      "maxLift": 0.4322
+    },
+    {
+      "centre": [
+        96867.96251,
+        450045.42845
+      ],
+      "axis": [
+        0.92035,
+        -0.3911
+      ],
+      "halfLength": 6.22368,
+      "halfWidth": 6.49545,
+      "height": 42.46067,
+      "gradient": [
+        -0.0091,
+        -0.00233
+      ],
+      "minLift": -0.12244,
+      "maxLift": 0.6369
     }
   ],
   "generated": {
@@ -127,7 +146,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map bleiswijk-brug-cefd5dbe --plaats bleiswijk --punt 96855,450051 --startdek L0004.cefd5dbe64a64fcfa5f137f24ec1ed86 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -141,16 +160,69 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.68,
+            "dwars": 1.83,
+            "dip": 0.116,
+            "sprong": 0.029,
+            "dwarsverschil": 0.03,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.71,
+            "dwars": -1.97,
+            "dip": 0.12,
+            "sprong": 0.029,
+            "dwarsverschil": 0.03,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.6,
+            "dwars": 1.93,
+            "dip": 0.124,
+            "sprong": 0.041,
+            "dwarsverschil": 0.046,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.6,
+            "dwars": -1.89,
+            "dip": 0.108,
+            "sprong": 0.041,
+            "dwarsverschil": 0.046,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 22.8,
       "doorstekend": [],
       "opritHoogtes": [
-        42.55,
-        42.492
+        42.53,
+        42.455
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

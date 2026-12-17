@@ -32,41 +32,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        152762.16,
-        491808.23
+        152706.19041,
+        491807.57899
       ],
       "axis": [
-        0.999192,
-        0.040189
+        -0.99919,
+        -0.04019
       ],
-      "halfLength": 12,
-      "halfWidth": 8.73,
-      "height": 40.893,
+      "halfLength": 10.65437,
+      "halfWidth": 6.51209,
+      "height": 40.62292,
       "gradient": [
-        -0.00015,
-        0
+        -0.0234,
+        -0.00002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.17211,
+      "maxLift": 0.45842
     },
     {
       "centre": [
-        152702.63,
-        491805.83
+        152775.07808,
+        491810.12815
       ],
       "axis": [
-        -0.999192,
-        -0.040189
+        0.99919,
+        0.04019
       ],
-      "halfLength": 12,
-      "halfWidth": 8.73,
-      "height": 40.895,
+      "halfLength": 27.13727,
+      "halfWidth": 6.64117,
+      "height": 39.97315,
       "gradient": [
-        0,
-        0
+        -0.03302,
+        -0.00004
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.24105,
+      "maxLift": 1.69797
+    },
+    {
+      "centre": [
+        152747.91939,
+        491808.84987
+      ],
+      "axis": [
+        0.99919,
+        0.04019
+      ],
+      "halfLength": 0.1252,
+      "halfWidth": 4.17639,
+      "height": 40.8709,
+      "gradient": [
+        -0.03302,
+        -0.00004
+      ],
+      "minLift": 1.58399,
+      "maxLift": 1.73928
     }
   ],
   "generated": {
@@ -126,7 +145,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map lelystad-brug-a517aead --plaats lelystad --punt 152732,491807 --startdek L0004.a517aead36414f1b8e5bf5a97699c085 --type ligger --naam Flevolijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -140,6 +159,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -15.61,
+            "dwars": -3.23,
+            "dip": 0.179,
+            "sprong": 0.033,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -15.61,
+            "dwars": 0.77,
+            "dip": 0.286,
+            "sprong": 0.033,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.61,
+            "dwars": -3.18,
+            "dip": 0.099,
+            "sprong": 0.031,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.61,
+            "dwars": 0.83,
+            "dip": 0.212,
+            "sprong": 0.031,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -150,6 +222,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -34,6 +34,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        223699.75796,
+        502712.90465
+      ],
+      "axis": [
+        0.99019,
+        0.13971
+      ],
+      "halfLength": 10.3387,
+      "halfWidth": 4.11281,
+      "height": 48.93162,
+      "gradient": [
+        -0.01607,
+        0
+      ],
+      "minLift": -0.33081,
+      "maxLift": 0.76476
+    },
+    {
+      "centre": [
         223632.42,
         502704.03
       ],
@@ -46,25 +65,6 @@
       "height": 49.122,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        223702.62,
-        502713.94
-      ],
-      "axis": [
-        0.990193,
-        0.139706
-      ],
-      "halfLength": 12,
-      "halfWidth": 4.31,
-      "height": 49.113,
-      "gradient": [
-        -0.00072,
         0
       ],
       "minLift": 0.05,
@@ -133,7 +133,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map ommen-brug-6e5b2ed9 --plaats ommen --punt 223668,502709",
+    "opdracht": "node scripts/bridges/genereer.mjs --map ommen-brug-6e5b2ed9 --plaats ommen --punt 223668,502709 --startdek L0004.6e5b2ed90965407091f598f817d93392 --type ligger --naam ommen-brug-6e5b2ed9",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -150,6 +150,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -22,
+            "dwars": -0.68,
+            "dip": 0.035,
+            "sprong": 0.072,
+            "dwarsverschil": 0.231,
+            "ontbrekend": 3
+          },
+          {
+            "kant": 1,
+            "start": 22,
+            "dwars": -0.6,
+            "dip": 0.138,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -158,8 +189,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

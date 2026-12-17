@@ -36,6 +36,120 @@
   "terrainCorrections": [
     {
       "centre": [
+        110819.62931,
+        427217.85195
+      ],
+      "axis": [
+        0.75857,
+        0.65159
+      ],
+      "halfLength": 12.05784,
+      "halfWidth": 4.32374,
+      "height": 51.95573,
+      "gradient": [
+        -0.03728,
+        0
+      ],
+      "minLift": -0.00929,
+      "maxLift": 0.84585
+    },
+    {
+      "centre": [
+        110794.06235,
+        427197.46672
+      ],
+      "axis": [
+        -0.75857,
+        -0.65159
+      ],
+      "halfLength": 11.50422,
+      "halfWidth": 3.82602,
+      "height": 51.94597,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.22987,
+      "maxLift": 1.3675
+    },
+    {
+      "centre": [
+        110799.59687,
+        427196.36895
+      ],
+      "axis": [
+        -0.75857,
+        -0.65159
+      ],
+      "halfLength": 8.01182,
+      "halfWidth": 0.18347,
+      "height": 52.08529,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.08023,
+      "maxLift": 0.865
+    },
+    {
+      "centre": [
+        110795.57997,
+        427197.72027
+      ],
+      "axis": [
+        -0.75857,
+        -0.65159
+      ],
+      "halfLength": 0.29417,
+      "halfWidth": 3.67459,
+      "height": 51.99863,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.66824,
+      "maxLift": -0.39546
+    },
+    {
+      "centre": [
+        110793.09685,
+        427191.8147
+      ],
+      "axis": [
+        -0.75857,
+        -0.65159
+      ],
+      "halfLength": 0.12194,
+      "halfWidth": 0.12239,
+      "height": 51.76936,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.42317,
+      "maxLift": -0.29262
+    },
+    {
+      "centre": [
+        110793.46509,
+        427202.22334
+      ],
+      "axis": [
+        -0.75857,
+        -0.65159
+      ],
+      "halfLength": 0.12256,
+      "halfWidth": 0.12206,
+      "height": 52.05182,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.27239,
+      "maxLift": -0.14112
+    },
+    {
+      "centre": [
         110804.86,
         427209.51
       ],
@@ -44,7 +158,7 @@
         0.651588
       ],
       "halfLength": 2.41,
-      "halfWidth": 13.14,
+      "halfWidth": 12.39,
       "height": 51.125,
       "gradient": [
         0,
@@ -52,44 +166,6 @@
       ],
       "minLift": -1.91,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        110793.63,
-        427199.87
-      ],
-      "axis": [
-        -0.758573,
-        -0.651588
-      ],
-      "halfLength": 7.44,
-      "halfWidth": 14.64,
-      "height": 52.425,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        110816.22,
-        427219.27
-      ],
-      "axis": [
-        0.758573,
-        0.651588
-      ],
-      "halfLength": 7.44,
-      "halfWidth": 14.64,
-      "height": 52.369,
-      "gradient": [
-        -0.00758,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -163,7 +239,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,420000,120000,440000 --run nl-5_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map sliedrecht-brug-5e092ed2 --plaats sliedrecht --punt 110805,427210 --startdek L0004.5e092ed218334324bc422a9e9bc4579f --type ligger --naam \"Westelijke Betuwelijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -177,6 +253,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.68,
+            "dwars": -2.94,
+            "dip": 0.389,
+            "sprong": 0.035,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.72,
+            "dwars": -2.98,
+            "dip": 0.179,
+            "sprong": 0.034,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 5
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 14.9,
       "doorstekend": [
         {
@@ -204,6 +315,6 @@
     "waarschuwingen": [
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

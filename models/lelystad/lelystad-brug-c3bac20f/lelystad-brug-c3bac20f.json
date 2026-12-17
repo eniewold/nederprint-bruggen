@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        160744.96,
-        500408.4
-      ],
-      "axis": [
-        -0.30236,
-        -0.953194
-      ],
-      "halfLength": 7.18,
-      "halfWidth": 8.65,
-      "height": 44.067,
-      "gradient": [
-        -0.00002,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        160753.64,
-        500435.76
+        160753.81424,
+        500436.41415
       ],
       "axis": [
         0.30236,
-        0.953194
+        0.95319
       ],
-      "halfLength": 7.18,
-      "halfWidth": 8.65,
-      "height": 44.067,
+      "halfLength": 7.95488,
+      "halfWidth": 6.13563,
+      "height": 43.96948,
       "gradient": [
-        0,
-        0
+        -0.00922,
+        -0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.12337,
+      "maxLift": 2.53826
+    },
+    {
+      "centre": [
+        160746.25495,
+        500412.13672
+      ],
+      "axis": [
+        -0.30236,
+        -0.95319
+      ],
+      "halfLength": 3.54634,
+      "halfWidth": 5.82068,
+      "height": 44.00311,
+      "gradient": [
+        -0.01173,
+        -0.00015
+      ],
+      "minLift": 0.00801,
+      "maxLift": 2.30447
     }
   ],
   "generated": {
@@ -91,7 +91,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,500000,180000,520000 --run nl-8_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map lelystad-brug-c3bac20f --plaats lelystad --punt 160749,500422 --startdek L0004.c3bac20f69a541c4b65714deea6606dc --type ligger --naam lelystad-brug-c3bac20f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -105,6 +105,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -7.11,
+            "dwars": 1.94,
+            "dip": 0.092,
+            "sprong": 0.028,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -7.06,
+            "dwars": -2.07,
+            "dip": 0.115,
+            "sprong": 0.028,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.17,
+            "dwars": 1.94,
+            "dip": 0.082,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.17,
+            "dwars": -2.08,
+            "dip": 0.101,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 14.4,
       "doorstekend": [],
       "opritHoogtes": [
@@ -115,6 +168,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

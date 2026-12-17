@@ -32,22 +32,136 @@
   "terrainCorrections": [
     {
       "centre": [
-        175312.6,
-        387306.88
+        175299.81875,
+        387310.88622
       ],
       "axis": [
-        0.966541,
-        -0.256511
+        0.96654,
+        -0.25651
       ],
-      "halfLength": 12,
-      "halfWidth": 7.55,
-      "height": 62.901,
+      "halfLength": 0.59322,
+      "halfWidth": 3.43262,
+      "height": 62.86925,
       "gradient": [
-        0,
-        0
+        -0.03434,
+        0.00279
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 2.93264,
+      "maxLift": 4.6316
+    },
+    {
+      "centre": [
+        175300.36943,
+        387305.98563
+      ],
+      "axis": [
+        0.96654,
+        -0.25651
+      ],
+      "halfLength": 2.36742,
+      "halfWidth": 0.23771,
+      "height": 62.79498,
+      "gradient": [
+        -0.03434,
+        0.00279
+      ],
+      "minLift": 2.36876,
+      "maxLift": 2.71291
+    },
+    {
+      "centre": [
+        175298.23055,
+        387306.67866
+      ],
+      "axis": [
+        0.96654,
+        -0.25651
+      ],
+      "halfLength": 0.12476,
+      "halfWidth": 0.12125,
+      "height": 62.87243,
+      "gradient": [
+        -0.03434,
+        0.00279
+      ],
+      "minLift": 4.60763,
+      "maxLift": 4.72799
+    },
+    {
+      "centre": [
+        175302.97736,
+        387313.81761
+      ],
+      "axis": [
+        0.96654,
+        -0.25651
+      ],
+      "halfLength": 1.87196,
+      "halfWidth": 0.22895,
+      "height": 62.80039,
+      "gradient": [
+        -0.03434,
+        0.00279
+      ],
+      "minLift": 3.1295,
+      "maxLift": 3.45869
+    },
+    {
+      "centre": [
+        175312.93293,
+        387299.40405
+      ],
+      "axis": [
+        0.96654,
+        -0.25651
+      ],
+      "halfLength": 11.68399,
+      "halfWidth": 1.74616,
+      "height": 62.3112,
+      "gradient": [
+        -0.03434,
+        0.00279
+      ],
+      "minLift": 0.04723,
+      "maxLift": 1.98202
+    },
+    {
+      "centre": [
+        175309.56617,
+        387298.16221
+      ],
+      "axis": [
+        0.96654,
+        -0.25651
+      ],
+      "halfLength": 0.12476,
+      "halfWidth": 0.12125,
+      "height": 62.40626,
+      "gradient": [
+        -0.03434,
+        0.00279
+      ],
+      "minLift": -0.2388,
+      "maxLift": -0.11843
+    },
+    {
+      "centre": [
+        175308.28922,
+        387314.5276
+      ],
+      "axis": [
+        0.96654,
+        -0.25651
+      ],
+      "halfLength": 3.28221,
+      "halfWidth": 0.8039,
+      "height": 62.63603,
+      "gradient": [
+        -0.03434,
+        0.00279
+      ],
+      "minLift": 2.27955,
+      "maxLift": 3.03697
     },
     {
       "centre": [
@@ -127,7 +241,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map helmond-brug-8a7de93f --plaats helmond --punt 175282,387315",
+    "opdracht": "node scripts/bridges/genereer.mjs --map helmond-brug-8a7de93f --plaats helmond --punt 175282,387315 --startdek L0004.8a7de93f9cbf4047950867518c74edb8 --type ligger --naam \"Henri Dunant\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -141,6 +255,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -17.74,
+            "dwars": 1.9,
+            "dip": 0.31,
+            "sprong": 0.037,
+            "dwarsverschil": 0.007,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -18.07,
+            "dwars": -2.19,
+            "dip": 0.297,
+            "sprong": 0.047,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.45,
+            "dwars": 1.9,
+            "dip": 4.415,
+            "sprong": 4.45,
+            "dwarsverschil": 1.407,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.78,
+            "dwars": -2.2,
+            "dip": 3.326,
+            "sprong": 3.546,
+            "dwarsverschil": 3.751,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 7
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -149,8 +312,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -32,41 +32,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        191637.21,
-        444198.6
-      ],
-      "axis": [
-        -0.93011,
-        0.36728
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.3,
-      "height": 65.243,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        191685.8,
-        444179.41
+        191682.53325,
+        444180.50402
       ],
       "axis": [
         0.93011,
         -0.36728
       ],
-      "halfLength": 12,
-      "halfWidth": 8.3,
-      "height": 65.157,
+      "halfLength": 13.4941,
+      "halfWidth": 6.64456,
+      "height": 64.87411,
       "gradient": [
-        -0.00714,
-        0
+        -0.01556,
+        0.01083
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.16678,
+      "maxLift": 1.7477
+    },
+    {
+      "centre": [
+        191644.18493,
+        444196.54509
+      ],
+      "axis": [
+        -0.93011,
+        0.36728
+      ],
+      "halfLength": 10.25761,
+      "halfWidth": 6.0598,
+      "height": 65.28372,
+      "gradient": [
+        0.01098,
+        -0.00794
+      ],
+      "minLift": -0.2331,
+      "maxLift": 0.73068
+    },
+    {
+      "centre": [
+        191634.20836,
+        444194.02675
+      ],
+      "axis": [
+        -0.93011,
+        0.36728
+      ],
+      "halfLength": 6.20504,
+      "halfWidth": 0.7967,
+      "height": 65.32779,
+      "gradient": [
+        0.01098,
+        -0.00794
+      ],
+      "minLift": -0.36268,
+      "maxLift": -0.16632
     }
   ],
   "generated": {
@@ -121,7 +140,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,440000,200000,460000 --run nl-9_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map arnhem-brug-fc600d90 --plaats arnhem --punt 191662,444189 --startdek L0004.fc600d9042e5426593b84039c7e15b73 --type ligger --naam arnhem-brug-fc600d90",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -135,6 +154,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.03,
+            "dwars": 2.07,
+            "dip": 0.026,
+            "sprong": 0.189,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.61,
+            "dwars": -2.89,
+            "dip": 0.001,
+            "sprong": 0.167,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.49,
+            "dwars": 2.18,
+            "dip": 0.116,
+            "sprong": 0.183,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.06,
+            "dwars": -2.75,
+            "dip": 0.133,
+            "sprong": 0.162,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -145,6 +217,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

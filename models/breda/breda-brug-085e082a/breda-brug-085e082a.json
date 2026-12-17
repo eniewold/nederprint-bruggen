@@ -35,6 +35,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        111367.41099,
+        400559.17409
+      ],
+      "axis": [
+        0.9939,
+        -0.11031
+      ],
+      "halfLength": 15.66196,
+      "halfWidth": 13.43647,
+      "height": 47.59951,
+      "gradient": [
+        -0.00275,
+        -0.0023
+      ],
+      "minLift": -0.08651,
+      "maxLift": 0.17325
+    },
+    {
+      "centre": [
         111336.84,
         400561.68
       ],
@@ -42,11 +61,11 @@
         0.993897,
         -0.110314
       ],
-      "halfLength": 31.2,
-      "halfWidth": 13.94,
-      "height": 46.355,
+      "halfLength": 14.79,
+      "halfWidth": 13.19,
+      "height": 46.275462369675296,
       "gradient": [
-        0,
+        0.0025188373346287894,
         0
       ],
       "minLift": -1.85,
@@ -63,28 +82,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 15.44,
-      "height": 47.563,
+      "height": 47.43388406749256,
       "gradient": [
-        -0.0077,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        111385.74,
-        400556.25
-      ],
-      "axis": [
-        0.993897,
-        -0.110314
-      ],
-      "halfLength": 12,
-      "halfWidth": 15.44,
-      "height": 47.655,
-      "gradient": [
-        0,
+        -0.003099662402955635,
         0
       ],
       "minLift": 0.05,
@@ -129,7 +129,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map breda-brug-085e082a --plaats breda --punt 111337,400562 --startdek L0004.085e082a9b1b46b88b53ef691bef188d --type ligger --naam breda-brug-085e082a",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -143,13 +143,98 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -24.99,
+            "dwars": -1.35,
+            "dip": 0.268,
+            "sprong": 0.092,
+            "dwarsverschil": 0.358,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -30.24,
+            "dwars": 4.77,
+            "dip": 0,
+            "sprong": 0.958,
+            "dwarsverschil": 0.787,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -21.37,
+            "dwars": -5.57,
+            "dip": 0.896,
+            "sprong": 0.678,
+            "dwarsverschil": 0.855,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -34.02,
+            "dwars": 9.17,
+            "dip": 0,
+            "sprong": 1.583,
+            "dwarsverschil": 1.41,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 27.37,
+            "dwars": -1.22,
+            "dip": 0.043,
+            "sprong": 0.027,
+            "dwarsverschil": 0.03,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 22.43,
+            "dwars": 4.7,
+            "dip": 0.053,
+            "sprong": 0.018,
+            "dwarsverschil": 0.022,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 30.68,
+            "dwars": -5.18,
+            "dip": 0.049,
+            "sprong": 0.033,
+            "dwarsverschil": 0.036,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.09,
+            "dwars": 8.71,
+            "dip": 0.065,
+            "sprong": 0.011,
+            "dwarsverschil": 0.015,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.9dfcbefccd2440e3ac9a2d57dc2ff7ad",
           "klasse": "Forest",
-          "oppervlak": 3485.5,
-          "onderDek": 0.02,
+          "oppervlak": 1160.2,
+          "onderDek": 0.03,
           "bovenDekOnderkant": 0.85,
           "actie": "verlagen"
         },
@@ -169,8 +254,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -36,6 +36,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        93209.6421,
+        471641.72425
+      ],
+      "axis": [
+        -0.08647,
+        0.99625
+      ],
+      "halfLength": 10.30838,
+      "halfWidth": 6.18053,
+      "height": 44.01916,
+      "gradient": [
+        0.00342,
+        -0.00005
+      ],
+      "minLift": -0.17394,
+      "maxLift": 0.10825
+    },
+    {
+      "centre": [
+        93211.30988,
+        471613.93274
+      ],
+      "axis": [
+        0.08647,
+        -0.99625
+      ],
+      "halfLength": 11.88239,
+      "halfWidth": 5.98192,
+      "height": 44.06889,
+      "gradient": [
+        0.00698,
+        -0.0001
+      ],
+      "minLift": -0.32505,
+      "maxLift": 0.23357
+    },
+    {
+      "centre": [
+        93210.2772,
+        471626.11063
+      ],
+      "axis": [
+        0.08647,
+        -0.99625
+      ],
+      "halfLength": 0.18155,
+      "halfWidth": 4.17105,
+      "height": 43.98358,
+      "gradient": [
+        0.00698,
+        -0.0001
+      ],
+      "minLift": -0.31521,
+      "maxLift": 0.06192
+    },
+    {
+      "centre": [
         93211.28,
         471629.01
       ],
@@ -44,7 +101,7 @@
         0.996255
       ],
       "halfLength": 1.69,
-      "halfWidth": 8.92,
+      "halfWidth": 5.92,
       "height": 42.709,
       "gradient": [
         0,
@@ -52,44 +109,6 @@
       ],
       "minLift": -2.05,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        93211.88,
-        471622.08
-      ],
-      "axis": [
-        0.086467,
-        -0.996255
-      ],
-      "halfLength": 3.47,
-      "halfWidth": 10.42,
-      "height": 44.006,
-      "gradient": [
-        -0.00087,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        93210.68,
-        471635.91
-      ],
-      "axis": [
-        -0.086467,
-        0.996255
-      ],
-      "halfLength": 3.47,
-      "halfWidth": 10.42,
-      "height": 44.009,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -168,7 +187,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,460000,100000,480000 --run nl-4_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map voorhout-van-leeuwenbrug-2 --plaats voorhout --punt 93211,471629 --startdek L0004.2d7f001b9935451994020679340082ed --type ligger --naam \"Van Leeuwenbrug\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -185,6 +204,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.89,
+            "dwars": -1.17,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.83,
+            "dwars": 2.78,
+            "dip": 0.006,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.48,
+            "dwars": -1.17,
+            "dip": 0,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.54,
+            "dwars": 2.78,
+            "dip": 0.02,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6.9,
       "doorstekend": [
         {
@@ -204,6 +276,6 @@
     "waarschuwingen": [
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

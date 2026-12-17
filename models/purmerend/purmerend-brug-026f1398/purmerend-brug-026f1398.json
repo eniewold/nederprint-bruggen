@@ -30,22 +30,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        123866.55,
-        500804.94
+        123877.36523,
+        500806.10603
       ],
       "axis": [
-        -0.816695,
-        -0.577069
+        -0.8167,
+        -0.57707
       ],
-      "halfLength": 12,
-      "halfWidth": 9.12,
-      "height": 42.553,
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 42.52987,
       "gradient": [
-        0,
-        0
+        0.00069,
+        -0.00024
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.25709,
+      "maxLift": -0.13709
     },
     {
       "centre": [
@@ -85,7 +85,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,500000,140000,520000 --run nl-6_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map purmerend-brug-026f1398 --plaats purmerend --punt 123887,500819 --startdek L0004.026f139867694c9197db89bdd2c06450 --type ligger --naam purmerend-brug-026f1398",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -99,6 +99,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.15,
+            "dwars": -2.12,
+            "dip": 0,
+            "sprong": 0.343,
+            "dwarsverschil": 0.32,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.69,
+            "dwars": 2.1,
+            "dip": 0,
+            "sprong": 0.343,
+            "dwarsverschil": 0.338,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.84,
+            "dwars": -2.13,
+            "dip": 0.067,
+            "sprong": 0.402,
+            "dwarsverschil": 0.423,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.22,
+            "dwars": 2.08,
+            "dip": 0,
+            "sprong": 0.371,
+            "dwarsverschil": 0.392,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -108,8 +157,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

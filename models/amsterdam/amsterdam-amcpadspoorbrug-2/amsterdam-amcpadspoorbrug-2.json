@@ -33,6 +33,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        126532.71241,
+        477729.65736
+      ],
+      "axis": [
+        -0.48357,
+        0.87531
+      ],
+      "halfLength": 10.92915,
+      "halfWidth": 6.60748,
+      "height": 47.80159,
+      "gradient": [
+        -0.01332,
+        0.00701
+      ],
+      "minLift": -0.22454,
+      "maxLift": 0.38165
+    },
+    {
+      "centre": [
         126553.28,
         477691.37
       ],
@@ -40,8 +59,8 @@
         0.483567,
         -0.875307
       ],
-      "halfLength": 35.1,
-      "halfWidth": 7.29,
+      "halfLength": 32.87,
+      "halfWidth": 5.79,
       "height": 46.63,
       "gradient": [
         0,
@@ -49,25 +68,6 @@
       ],
       "minLift": -1.59,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        126527.6,
-        477737.85
-      ],
-      "axis": [
-        -0.483567,
-        0.875307
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.79,
-      "height": 47.893,
-      "gradient": [
-        -0.00309,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -153,7 +153,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,460000,140000,480000 --run nl-6_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-amcpadspoorbrug-2 --plaats amsterdam --punt 126553,477691 --startdek L0004.30f1552a23c94463a9b6540be55366a4 --type ligger --naam AMCPadspoorbrug",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -170,12 +170,61 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -34.48,
+            "dwars": 2.87,
+            "dip": 0.06,
+            "sprong": 0.028,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -36.76,
+            "dwars": -1.46,
+            "dip": 0.063,
+            "sprong": 0.028,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 39.21,
+            "dwars": 2.89,
+            "dip": 0.201,
+            "sprong": 0.246,
+            "dwarsverschil": 0.219,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 36.92,
+            "dwars": -1.47,
+            "dip": 0.106,
+            "sprong": 0.212,
+            "dwarsverschil": 0.185,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.93d4878c37444843a0953f38faf7419c",
           "klasse": "Forest",
-          "oppervlak": 4142.4,
+          "oppervlak": 346.9,
           "onderDek": 0,
           "bovenDekOnderkant": 0.59,
           "actie": "verlagen"
@@ -190,6 +239,6 @@
       "geen FIS-brug binnen 35 m",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

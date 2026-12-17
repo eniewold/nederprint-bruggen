@@ -30,6 +30,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        246227.37521,
+        443021.25488
+      ],
+      "axis": [
+        0.65323,
+        -0.75716
+      ],
+      "halfLength": 6.59688,
+      "halfWidth": 0.65414,
+      "height": 80.22116,
+      "gradient": [
+        0.01112,
+        0
+      ],
+      "minLift": -0.3016,
+      "maxLift": -0.03198
+    },
+    {
+      "centre": [
+        246223.66057,
+        443029.37575
+      ],
+      "axis": [
+        0.65323,
+        -0.75716
+      ],
+      "halfLength": 0.14159,
+      "halfWidth": 2.09529,
+      "height": 80.12582,
+      "gradient": [
+        0.01112,
+        0
+      ],
+      "minLift": -0.30852,
+      "maxLift": -0.10951
+    },
+    {
+      "centre": [
+        246209.80659,
+        443041.128
+      ],
+      "axis": [
+        -0.65323,
+        0.75716
+      ],
+      "halfLength": 9.31497,
+      "halfWidth": 0.97558,
+      "height": 80.36115,
+      "gradient": [
+        0.02068,
+        0
+      ],
+      "minLift": -0.31967,
+      "maxLift": 0.18418
+    },
+    {
+      "centre": [
+        246219.31106,
+        443034.43007
+      ],
+      "axis": [
+        -0.65323,
+        0.75716
+      ],
+      "halfLength": 0.1769,
+      "halfWidth": 2.09138,
+      "height": 80.12784,
+      "gradient": [
+        0.02068,
+        0
+      ],
+      "minLift": -0.48437,
+      "maxLift": -0.3355
+    },
+    {
+      "centre": [
         246222.16,
         443032.44
       ],
@@ -38,7 +114,7 @@
         -0.757157
       ],
       "halfLength": 1.71,
-      "halfWidth": 5.48,
+      "halfWidth": 4.73,
       "height": 78.852,
       "gradient": [
         0,
@@ -46,44 +122,6 @@
       ],
       "minLift": -2.54,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        246217.69,
-        443037.63
-      ],
-      "axis": [
-        -0.653233,
-        0.757157
-      ],
-      "halfLength": 3.42,
-      "halfWidth": 6.98,
-      "height": 80.152,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        246226.63,
-        443027.26
-      ],
-      "axis": [
-        0.653233,
-        -0.757157
-      ],
-      "halfLength": 3.42,
-      "halfWidth": 6.98,
-      "height": 80.144,
-      "gradient": [
-        -0.00208,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -104,7 +142,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 240000,440000,260000,460000 --run nl-12_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map winterswijk-brug-aba87dcf --plaats winterswijk --punt 246222,443032 --startdek L0004.aba87dcff9ce492fabfb5ff15de2c616 --type ligger --naam winterswijk-brug-aba87dcf",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,6 +156,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.3,
+            "dwars": -0.7,
+            "dip": 0,
+            "sprong": 0.02,
+            "dwarsverschil": 0.057,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.37,
+            "dwars": -0.7,
+            "dip": 0,
+            "sprong": 0.022,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 6.8,
       "doorstekend": [
         {
@@ -146,6 +219,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

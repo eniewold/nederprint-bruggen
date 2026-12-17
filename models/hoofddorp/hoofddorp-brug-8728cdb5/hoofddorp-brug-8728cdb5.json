@@ -31,41 +31,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        107675.83,
-        478288.65
+        107202.43765,
+        477886.73948
       ],
       "axis": [
-        0.793752,
-        0.608241
+        -0.79375,
+        -0.60824
       ],
-      "halfLength": 12,
-      "halfWidth": 35.69,
-      "height": 45.056,
-      "gradient": [
-        -0.09371,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        107191.22,
-        477917.3
-      ],
-      "axis": [
-        -0.793752,
-        -0.608241
-      ],
-      "halfLength": 12,
-      "halfWidth": 35.69,
-      "height": 46.18,
+      "halfLength": 22.60729,
+      "halfWidth": 6.22998,
+      "height": 46.17374,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 6.2006,
+      "maxLift": 6.52204
+    },
+    {
+      "centre": [
+        107686.91016,
+        478266.83251
+      ],
+      "axis": [
+        0.79375,
+        0.60824
+      ],
+      "halfLength": 10.67187,
+      "halfWidth": 1.55241,
+      "height": 43.45635,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.31509,
+      "maxLift": 0.476
+    },
+    {
+      "centre": [
+        107672.87772,
+        478261.23717
+      ],
+      "axis": [
+        0.79375,
+        0.60824
+      ],
+      "halfLength": 1.4496,
+      "halfWidth": 1.04031,
+      "height": 44.03802,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 0.50472,
+      "maxLift": 0.77693
     }
   ],
   "generated": {
@@ -85,35 +104,35 @@
         }
       ],
       "osm": {
-        "id": "way/468858805",
+        "id": "way/468858028",
         "tags": {
           "bridge": "yes",
           "description": "Amsterdam Riekerpolder - Warmond",
           "electrified": "contact_line",
           "frequency": "0",
           "gauge": "1435",
+          "highspeed": "yes",
           "layer": "1",
+          "loading_gauge": "TSI_GC",
           "maxspeed": "130",
-          "name": "Schiphollijn",
-          "operator": "ProRail",
+          "name": "HSL-Zuid",
+          "operator": "Infraspeed",
           "passenger_lines": "6",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:atb-eg": "yes",
           "railway:atb-ng": "yes",
-          "railway:etcs": "no",
+          "railway:etcs": "1",
           "railway:maximum_current": "4000",
-          "railway:track_class": "C2",
+          "railway:track_class": "D2",
           "railway:traffic_mode": "passenger",
           "ref": "133",
-          "ref:ProRailID": "2879950.0",
-          "ref:ProRailSpoortak": "133_1127BV_19.5",
+          "ref:ProRailID": "2893687.0",
+          "ref:ProRailSpoortak": "133_1135AL_19.4",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
-          "voltage": "1500",
-          "wikidata": "Q2236232",
-          "wikipedia": "nl:Spoorlijn Weesp - Leiden"
+          "voltage": "1500"
         }
       },
       "fis": null,
@@ -122,7 +141,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,460000,120000,480000 --run nl-5_8-startdek --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map hoofddorp-brug-8728cdb5 --plaats hoofddorp --punt 107433,478103 --startdek L0004.8728cdb5ec3342dd8f8bab1aee456883 --type ligger --naam Schiphollijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -136,6 +155,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -287.82,
+            "dwars": 20.79,
+            "dip": 0.375,
+            "sprong": 0.09,
+            "dwarsverschil": 0.138,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 292.14,
+            "dwars": 30.24,
+            "dip": 0,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -147,6 +201,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        106372.01833,
+        477050.72094
+      ],
+      "axis": [
+        0.66826,
+        0.74393
+      ],
+      "halfLength": 1.27525,
+      "halfWidth": 4.42042,
+      "height": 43.64266,
+      "gradient": [
+        -0.04,
+        0.00053
+      ],
+      "minLift": 0.15154,
+      "maxLift": 2.39209
+    },
+    {
+      "centre": [
+        106373.3998,
+        477052.28011
+      ],
+      "axis": [
+        0.66826,
+        0.74393
+      ],
+      "halfLength": 1.08648,
+      "halfWidth": 4.40622,
+      "height": 43.68712,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -0.19657,
+      "maxLift": 0.36316
+    },
+    {
+      "centre": [
         106338.39,
         477013.13
       ],
@@ -42,25 +80,6 @@
       "height": 43.712,
       "gradient": [
         -0.00003,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        106379.42,
-        477058.8
-      ],
-      "axis": [
-        0.668255,
-        0.743932
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.68,
-      "height": 43.712,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -117,7 +136,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,460000,120000,480000 --run nl-5_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map nieuw-vennep-brug-62800660 --plaats nieuw-vennep --punt 106359,477036 --startdek L0004.6280066058e744dbba2ea754cd21c202 --type ligger --naam Schiphollijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -134,6 +153,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -18.65,
+            "dwars": 1.98,
+            "dip": 4.466,
+            "sprong": 4.256,
+            "dwarsverschil": 0.015,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -18.6,
+            "dwars": -2.03,
+            "dip": 4.448,
+            "sprong": 4.185,
+            "dwarsverschil": 0.013,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 18.66,
+            "dwars": 2.01,
+            "dip": 0.148,
+            "sprong": 0.037,
+            "dwarsverschil": 0.115,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 18.61,
+            "dwars": -1.99,
+            "dip": 0.047,
+            "sprong": 0.091,
+            "dwarsverschil": 0.087,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -143,8 +211,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

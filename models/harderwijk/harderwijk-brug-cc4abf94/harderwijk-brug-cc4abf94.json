@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        170388.46214,
+        481750.28907
+      ],
+      "axis": [
+        0.17746,
+        -0.98413
+      ],
+      "halfLength": 10.03403,
+      "halfWidth": 6.20055,
+      "height": 48.67748,
+      "gradient": [
+        -0.00726,
+        -0.00063
+      ],
+      "minLift": -0.13656,
+      "maxLift": 0.18461
+    },
+    {
+      "centre": [
+        170380.95162,
+        481790.12627
+      ],
+      "axis": [
+        -0.17746,
+        0.98413
+      ],
+      "halfLength": 8.01613,
+      "halfWidth": 6.62914,
+      "height": 48.70494,
+      "gradient": [
+        -0.00336,
+        -0.00034
+      ],
+      "minLift": -0.1516,
+      "maxLift": 0.13745
+    },
+    {
+      "centre": [
         170385.05,
         481768.76
       ],
@@ -40,7 +78,7 @@
         -0.984129
       ],
       "halfLength": 8.63,
-      "halfWidth": 6.91,
+      "halfWidth": 6.16,
       "height": 47.472,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.57,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        170380.33,
-        481794.97
-      ],
-      "axis": [
-        -0.177456,
-        0.984129
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.41,
-      "height": 48.729,
-      "gradient": [
-        -0.00361,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        170389.78,
-        481742.56
-      ],
-      "axis": [
-        0.177456,
-        -0.984129
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.41,
-      "height": 48.772,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -114,7 +114,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,480000,180000,500000 --run nl-8_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map harderwijk-brug-cc4abf94 --plaats harderwijk --punt 170385,481769 --startdek L0004.cc4abf9446c946bda2904fb68e3357d3 --type ligger --naam harderwijk-brug-cc4abf94",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +128,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.08,
+            "dwars": -2.35,
+            "dip": 0,
+            "sprong": 0.033,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.49,
+            "dwars": 1.67,
+            "dip": 0,
+            "sprong": 0.036,
+            "dwarsverschil": 0.019,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.45,
+            "dwars": -2.34,
+            "dip": 0.093,
+            "sprong": 0.028,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.1,
+            "dwars": 1.67,
+            "dip": 0.093,
+            "sprong": 0.028,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -148,6 +201,6 @@
       "geen FIS-brug binnen 35 m",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

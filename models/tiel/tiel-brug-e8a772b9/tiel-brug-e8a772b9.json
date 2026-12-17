@@ -30,6 +30,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        155905.89363,
+        434482.56186
+      ],
+      "axis": [
+        0.9422,
+        0.33504
+      ],
+      "halfLength": 12.37814,
+      "halfWidth": 5.70436,
+      "height": 49.4059,
+      "gradient": [
+        -0.02117,
+        0.01346
+      ],
+      "minLift": -0.17586,
+      "maxLift": 0.9991
+    },
+    {
+      "centre": [
+        155898.50094,
+        434483.01125
+      ],
+      "axis": [
+        0.9422,
+        0.33504
+      ],
+      "halfLength": 0.12902,
+      "halfWidth": 0.1523,
+      "height": 49.58917,
+      "gradient": [
+        -0.02117,
+        0.01346
+      ],
+      "minLift": 1.63434,
+      "maxLift": 1.81654
+    },
+    {
+      "centre": [
+        155847.68977,
+        434460.33693
+      ],
+      "axis": [
+        -0.9422,
+        -0.33504
+      ],
+      "halfLength": 13.5809,
+      "halfWidth": 4.49192,
+      "height": 49.49559,
+      "gradient": [
+        -0.00887,
+        0.00608
+      ],
+      "minLift": -0.12805,
+      "maxLift": 0.21967
+    },
+    {
+      "centre": [
         155877.32,
         434471
       ],
@@ -37,8 +94,8 @@
         0.942202,
         0.335045
       ],
-      "halfLength": 19.31,
-      "halfWidth": 6.91,
+      "halfLength": 16.58,
+      "halfWidth": 6.16,
       "height": 48.314,
       "gradient": [
         0,
@@ -46,44 +103,6 @@
       ],
       "minLift": -1.48,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        155842.17,
-        434458.5
-      ],
-      "axis": [
-        -0.942202,
-        -0.335045
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.41,
-      "height": 49.614,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        155912.47,
-        434483.5
-      ],
-      "axis": [
-        0.942202,
-        0.335045
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.41,
-      "height": 49.599,
-      "gradient": [
-        -0.00127,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -134,7 +153,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,420000,160000,440000 --run nl-7_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map tiel-brug-e8a772b9 --plaats tiel --punt 155877,434471 --startdek L0004.e8a772b9e8e64113aec1dc41abc01263 --type ligger --naam Betuweroute",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -151,6 +170,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -22.38,
+            "dwars": -2.17,
+            "dip": 0.076,
+            "sprong": 0.029,
+            "dwarsverschil": 0.039,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -19.48,
+            "dwars": 2.05,
+            "dip": 0.101,
+            "sprong": 0.029,
+            "dwarsverschil": 0.039,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.95,
+            "dwars": -2.15,
+            "dip": 0.181,
+            "sprong": 0.035,
+            "dwarsverschil": 0.057,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 22.61,
+            "dwars": 2.03,
+            "dip": 0.17,
+            "sprong": 0.035,
+            "dwarsverschil": 0.057,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -172,6 +244,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -31,6 +31,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        79439.94989,
+        390743.52489
+      ],
+      "axis": [
+        0.57805,
+        0.816
+      ],
+      "halfLength": 6.51067,
+      "halfWidth": 6.50676,
+      "height": 48.96031,
+      "gradient": [
+        -0.01303,
+        -0.00079
+      ],
+      "minLift": -0.0567,
+      "maxLift": 2.71998
+    },
+    {
+      "centre": [
+        79428.529,
+        390725.91559
+      ],
+      "axis": [
+        -0.57805,
+        -0.816
+      ],
+      "halfLength": 10.43372,
+      "halfWidth": 6.0104,
+      "height": 49.03701,
+      "gradient": [
+        -0.00038,
+        -0.00001
+      ],
+      "minLift": -0.18143,
+      "maxLift": 1.57344
+    },
+    {
+      "centre": [
+        79434.23675,
+        390734.37642
+      ],
+      "axis": [
+        -0.57805,
+        -0.816
+      ],
+      "halfLength": 0.22793,
+      "halfWidth": 3.83425,
+      "height": 49.0409,
+      "gradient": [
+        -0.00038,
+        -0.00001
+      ],
+      "minLift": 2.5768,
+      "maxLift": 2.72411
+    },
+    {
+      "centre": [
+        79426.50289,
+        390734.68663
+      ],
+      "axis": [
+        -0.57805,
+        -0.816
+      ],
+      "halfLength": 0.1515,
+      "halfWidth": 0.74476,
+      "height": 49.03936,
+      "gradient": [
+        -0.00038,
+        -0.00001
+      ],
+      "minLift": -0.1751,
+      "maxLift": -0.01179
+    },
+    {
+      "centre": [
         79433.68,
         390736.39
       ],
@@ -38,8 +114,8 @@
         0.578052,
         0.816
       ],
-      "halfLength": 2.77,
-      "halfWidth": 7.86,
+      "halfLength": 1.19,
+      "halfWidth": 3.86,
       "height": 47.766,
       "gradient": [
         0,
@@ -47,44 +123,6 @@
       ],
       "minLift": -2.31,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        79427.27,
-        390727.34
-      ],
-      "axis": [
-        -0.578052,
-        -0.816
-      ],
-      "halfLength": 5.54,
-      "halfWidth": 9.36,
-      "height": 49.066,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        79440.08,
-        390745.41
-      ],
-      "axis": [
-        0.578052,
-        0.816
-      ],
-      "halfLength": 5.54,
-      "halfWidth": 9.36,
-      "height": 49.058,
-      "gradient": [
-        -0.0015,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -142,7 +180,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 60000,380000,80000,400000 --run nl-3_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map bergen-op-zoom-brug-9fc98a2c --plaats bergen-op-zoom --punt 79434,390736 --startdek G0748.9fc98a2cd3ab4290b206c1669a3606c9 --type ligger --naam \"Zeeuwse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -159,6 +197,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -1.26,
+            "dwars": -3.41,
+            "dip": 0,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -1.37,
+            "dwars": 0.5,
+            "dip": 0.035,
+            "sprong": 0.025,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.4,
+            "dwars": -3.37,
+            "dip": 0.043,
+            "sprong": 0.029,
+            "dwarsverschil": 0.009,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.16,
+            "dwars": 0.55,
+            "dip": 0.103,
+            "sprong": 0.029,
+            "dwarsverschil": 0.018,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 11.1,
       "doorstekend": [
         {
@@ -179,6 +270,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

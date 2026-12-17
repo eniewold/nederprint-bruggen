@@ -30,6 +30,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        155588.72366,
+        431909.89165
+      ],
+      "axis": [
+        0.76949,
+        0.63866
+      ],
+      "halfLength": 7.90527,
+      "halfWidth": 3.89358,
+      "height": 49.63398,
+      "gradient": [
+        -0.00262,
+        0
+      ],
+      "minLift": -0.20529,
+      "maxLift": 0.26032
+    },
+    {
+      "centre": [
+        155578.55075,
+        431906.12102
+      ],
+      "axis": [
+        0.76949,
+        0.63866
+      ],
+      "halfLength": 0.12003,
+      "halfWidth": 0.12007,
+      "height": 49.66078,
+      "gradient": [
+        -0.00262,
+        0
+      ],
+      "minLift": 0.11412,
+      "maxLift": 0.26446
+    },
+    {
+      "centre": [
+        155525.64976,
+        431856.96839
+      ],
+      "axis": [
+        -0.76949,
+        -0.63866
+      ],
+      "halfLength": 8.84807,
+      "halfWidth": 4.44228,
+      "height": 49.64246,
+      "gradient": [
+        -0.00231,
+        0
+      ],
+      "minLift": -0.15721,
+      "maxLift": 0.13123
+    },
+    {
+      "centre": [
         155561.8,
         431884.68
       ],
@@ -37,53 +94,15 @@
         0.769486,
         0.638663
       ],
-      "halfLength": 36.38,
-      "halfWidth": 6.52,
+      "halfLength": 20.25,
+      "halfWidth": 5.77,
       "height": 48.384,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.45,
+      "minLift": -2.41,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        155519.96,
-        431849.95
-      ],
-      "axis": [
-        -0.769486,
-        -0.638663
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.02,
-      "height": 49.674,
-      "gradient": [
-        -0.00082,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        155603.65,
-        431919.41
-      ],
-      "axis": [
-        0.769486,
-        0.638663
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.02,
-      "height": 49.684,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -132,7 +151,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,420000,160000,440000 --run nl-7_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map tiel-brug-2872bc74 --plaats tiel --punt 155562,431885 --startdek L0004.2872bc74c08144788c80fb1bb7c29386 --type ligger --naam \"Oostelijke Betuwelijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -149,21 +168,56 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -38.52,
+            "dwars": 2.02,
+            "dip": 0.026,
+            "sprong": 0.028,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 27.41,
+            "dwars": 2.01,
+            "dip": 0.045,
+            "sprong": 0.273,
+            "dwarsverschil": 0.328,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "W0621.f00adb3f4b2f419b94472949f08340ea",
           "klasse": "Terrain",
-          "oppervlak": 3610.3,
-          "onderDek": 0.1,
-          "bovenDekOnderkant": 1.45,
+          "oppervlak": 1240.7,
+          "onderDek": 0.15,
+          "bovenDekOnderkant": 1.41,
           "actie": "verlagen"
         },
         {
           "gmlId": "W0621.ad3f086abe3b4ae4be5ddcaf1ddf66a3",
           "klasse": "Terrain",
-          "oppervlak": 1481.7,
-          "onderDek": 0.09,
+          "oppervlak": 1090.2,
+          "onderDek": 0.12,
           "bovenDekOnderkant": 1.07,
           "actie": "verlagen"
         }
@@ -176,8 +230,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

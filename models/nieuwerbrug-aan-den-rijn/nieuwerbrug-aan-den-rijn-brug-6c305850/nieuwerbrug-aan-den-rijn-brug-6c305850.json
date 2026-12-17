@@ -31,6 +31,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        115493.31418,
+        454157.52369
+      ],
+      "axis": [
+        -0.99377,
+        0.11147
+      ],
+      "halfLength": 10.23911,
+      "halfWidth": 4.30544,
+      "height": 43.51333,
+      "gradient": [
+        -0.01882,
+        0
+      ],
+      "minLift": -0.1672,
+      "maxLift": 0.34439
+    },
+    {
+      "centre": [
         115505.38,
         454156.52
       ],
@@ -39,7 +58,7 @@
         -0.11147
       ],
       "halfLength": 2.02,
-      "halfWidth": 8.87,
+      "halfWidth": 5.37,
       "height": 42.424,
       "gradient": [
         0,
@@ -47,25 +66,6 @@
       ],
       "minLift": -1.84,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        115497.35,
-        454157.42
-      ],
-      "axis": [
-        -0.993768,
-        0.11147
-      ],
-      "halfLength": 4.04,
-      "halfWidth": 10.37,
-      "height": 43.724,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -109,7 +109,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,440000,120000,460000 --run nl-5_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map nieuwerbrug-aan-den-rijn-brug-6c305850 --plaats nieuwerbrug-aan-den-rijn --punt 115505,454157 --startdek L0004.6c3058509b494042b80f1386917eaced --type ligger --naam nieuwerbrug-aan-den-rijn-brug-6c305850",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -126,6 +126,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.23,
+            "dwars": -0.08,
+            "dip": 0.202,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.3,
+            "dwars": -0.08,
+            "dip": 0.084,
+            "sprong": 0.2,
+            "dwarsverschil": 0.015,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 8.1,
       "doorstekend": [
         {
@@ -162,6 +193,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -13,7 +13,7 @@
     -0.695667
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 52.045,
+  "groundHeight": 52.043,
   "groundSamplePoints": [
     [
       -12.01,
@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        133497.82797,
+        458280.78194
+      ],
+      "axis": [
+        0.71836,
+        -0.69567
+      ],
+      "halfLength": 9.90092,
+      "halfWidth": 6.89812,
+      "height": 52.15699,
+      "gradient": [
+        0.00186,
+        0.00001
+      ],
+      "minLift": -0.56435,
+      "maxLift": 1.23277
+    },
+    {
+      "centre": [
         133482.05,
         458295.71
       ],
@@ -38,8 +57,8 @@
         -0.695667
       ],
       "halfLength": 6.01,
-      "halfWidth": 6.83,
-      "height": 50.87,
+      "halfWidth": 6.08,
+      "height": 50.864,
       "gradient": [
         0,
         0
@@ -58,28 +77,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 8.33,
-      "height": 52.107,
+      "height": 52.104,
       "gradient": [
-        -0.0052,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        133499.3,
-        458279
-      ],
-      "axis": [
-        0.718365,
-        -0.695667
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.33,
-      "height": 52.17,
-      "gradient": [
-        0,
+        -0.00503,
         0
       ],
       "minLift": 0.05,
@@ -139,7 +139,7 @@
       "naam": "utrecht-brug-c2abe345",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-c2abe345 --plaats utrecht --punt 133482,458296 --startdek L0004.c2abe3454aec4b56855b8d06fda30aac --type ligger --naam utrecht-brug-c2abe345",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -153,6 +153,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.05,
+            "dwars": -2.07,
+            "dip": 0.134,
+            "sprong": 0.235,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.05,
+            "dwars": 2.22,
+            "dip": 0.077,
+            "sprong": 0.18,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12,
+            "dwars": -2.08,
+            "dip": 0.051,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 11.98,
+            "dwars": 2.21,
+            "dip": 0.059,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -165,8 +214,8 @@
         }
       ],
       "opritHoogtes": [
-        52.045,
-        52.17
+        52.043,
+        52.164
       ]
     },
     "waarschuwingen": [
@@ -174,6 +223,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

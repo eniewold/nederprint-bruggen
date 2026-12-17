@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        128685.59312,
+        506245.3553
+      ],
+      "axis": [
+        0.04159,
+        0.99913
+      ],
+      "halfLength": 10.78681,
+      "halfWidth": 6.72676,
+      "height": 41.90433,
+      "gradient": [
+        -0.0211,
+        0.00059
+      ],
+      "minLift": -0.13814,
+      "maxLift": 0.81313
+    },
+    {
+      "centre": [
+        128683.93856,
+        506225.32753
+      ],
+      "axis": [
+        -0.04159,
+        -0.99913
+      ],
+      "halfLength": 3.09674,
+      "halfWidth": 5.70022,
+      "height": 42.08558,
+      "gradient": [
+        -0.01481,
+        0.00038
+      ],
+      "minLift": 0.02998,
+      "maxLift": 1.04883
+    },
+    {
+      "centre": [
         128684.54,
         506231.47
       ],
@@ -40,7 +78,7 @@
         0.999135
       ],
       "halfLength": 1.74,
-      "halfWidth": 5.92,
+      "halfWidth": 5.17,
       "height": 40.853,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.32,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        128684.25,
-        506224.5
-      ],
-      "axis": [
-        -0.041589,
-        -0.999135
-      ],
-      "halfLength": 3.49,
-      "halfWidth": 7.42,
-      "height": 42.153,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        128684.83,
-        506238.47
-      ],
-      "axis": [
-        0.041589,
-        0.999135
-      ],
-      "halfLength": 3.49,
-      "halfWidth": 7.42,
-      "height": 42.151,
-      "gradient": [
-        -0.0004,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -140,7 +140,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,500000,140000,520000 --run nl-6_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map hobrede-brug-e1bc104f --plaats hobrede --punt 128685,506231 --startdek L0004.e1bc104fb18b4ae1aa5270b839622d34 --type ligger --naam hobrede-brug-e1bc104f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -157,6 +157,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -3.28,
+            "dwars": 2.1,
+            "dip": 0.119,
+            "sprong": 0.029,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.38,
+            "dwars": -1.93,
+            "dip": 0.11,
+            "sprong": 0.029,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.4,
+            "dwars": 1.9,
+            "dip": 0.181,
+            "sprong": 0.031,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.28,
+            "dwars": -2.11,
+            "dip": 0.186,
+            "sprong": 0.031,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 7,
       "doorstekend": [
         {
@@ -176,6 +229,6 @@
     "waarschuwingen": [
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

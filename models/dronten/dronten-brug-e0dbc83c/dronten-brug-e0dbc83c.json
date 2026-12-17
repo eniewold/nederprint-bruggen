@@ -30,6 +30,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        176572.44196,
+        505483.75216
+      ],
+      "axis": [
+        -0.95469,
+        0.29759
+      ],
+      "halfLength": 2.19746,
+      "halfWidth": 6.95199,
+      "height": 44.94836,
+      "gradient": [
+        -0.02053,
+        0.00022
+      ],
+      "minLift": 0.03558,
+      "maxLift": 2.73918
+    },
+    {
+      "centre": [
+        176574.24205,
+        505482.88832
+      ],
+      "axis": [
+        -0.95469,
+        0.29759
+      ],
+      "halfLength": 0.18148,
+      "halfWidth": 6.66295,
+      "height": 44.98898,
+      "gradient": [
+        -0.02053,
+        0.00022
+      ],
+      "minLift": 3.51206,
+      "maxLift": 3.70955
+    },
+    {
+      "centre": [
+        176558.60261,
+        505495.86962
+      ],
+      "axis": [
+        -0.95469,
+        0.29759
+      ],
+      "halfLength": 0.1282,
+      "halfWidth": 0.13146,
+      "height": 44.6015,
+      "gradient": [
+        -0.02053,
+        0.00022
+      ],
+      "minLift": -0.25672,
+      "maxLift": -0.11752
+    },
+    {
+      "centre": [
         176602.61,
         505474.5
       ],
@@ -42,25 +99,6 @@
       "height": 45.018,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        176565.15,
-        505486.18
-      ],
-      "axis": [
-        -0.954693,
-        0.297593
-      ],
-      "halfLength": 9.81,
-      "halfWidth": 8.28,
-      "height": 45.017,
-      "gradient": [
-        -0.00016,
         0
       ],
       "minLift": 0.05,
@@ -79,7 +117,7 @@
         }
       ],
       "osm": {
-        "id": "way/136890937",
+        "id": "way/136899349",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -102,8 +140,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "161",
-          "ref:ProRailID": "2885219.0",
-          "ref:ProRailSpoortak": "161_2221V_9.4",
+          "ref:ProRailID": "2885221.0",
+          "ref:ProRailSpoortak": "161_2223V_9.4",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -116,7 +154,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,500000,180000,520000 --run nl-8_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map dronten-brug-e0dbc83c --plaats dronten --punt 176584,505480 --startdek L0004.e0dbc83cb39c48369598520aa82836ad --type ligger --naam Hanzelijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -130,6 +168,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.71,
+            "dwars": 2.19,
+            "dip": 0.445,
+            "sprong": 0.337,
+            "dwarsverschil": 0.336,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.76,
+            "dwars": -2.06,
+            "dip": 0.221,
+            "sprong": 0.053,
+            "dwarsverschil": 0.13,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.76,
+            "dwars": 2.16,
+            "dip": 0.182,
+            "sprong": 0.03,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.72,
+            "dwars": -2.09,
+            "dip": 0.191,
+            "sprong": 0.03,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 19.6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -138,8 +225,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

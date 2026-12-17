@@ -30,41 +30,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        147698.38,
-        489718.59
-      ],
-      "axis": [
-        0.7673,
-        0.641289
-      ],
-      "halfLength": 10,
-      "halfWidth": 10.11,
-      "height": 43.485,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        147667.69,
-        489692.94
+        147668.55787,
+        489693.65604
       ],
       "axis": [
         -0.7673,
-        -0.641289
+        -0.64129
       ],
-      "halfLength": 10,
-      "halfWidth": 10.11,
-      "height": 43.485,
+      "halfLength": 9.07796,
+      "halfWidth": 3.91725,
+      "height": 43.51223,
       "gradient": [
-        -0.00001,
-        0
+        0.00581,
+        0.00006
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.1601,
+      "maxLift": 0.57603
+    },
+    {
+      "centre": [
+        147698.85431,
+        489718.2754
+      ],
+      "axis": [
+        0.7673,
+        0.64129
+      ],
+      "halfLength": 10.40681,
+      "halfWidth": 6.25346,
+      "height": 43.40505,
+      "gradient": [
+        -0.00539,
+        0.00003
+      ],
+      "minLift": -0.08604,
+      "maxLift": 0.16493
+    },
+    {
+      "centre": [
+        147701.56879,
+        489712.22956
+      ],
+      "axis": [
+        0.7673,
+        0.64129
+      ],
+      "halfLength": 2.16717,
+      "halfWidth": 0.14749,
+      "height": 43.41451,
+      "gradient": [
+        -0.00539,
+        0.00003
+      ],
+      "minLift": 0.02867,
+      "maxLift": 0.18259
     }
   ],
   "generated": {
@@ -116,7 +135,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-a6c66bb9 --plaats almere --punt 147683,489706 --startdek L0004.a6c66bb997e64f1a992e4d867d6e6af6 --type ligger --naam Flevolijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -130,6 +149,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.96,
+            "dwars": -2.05,
+            "dip": 0.068,
+            "sprong": 0.026,
+            "dwarsverschil": 0.004,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.94,
+            "dwars": 1.99,
+            "dip": 0.04,
+            "sprong": 0.026,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.93,
+            "dwars": -2.05,
+            "dip": 0.014,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.88,
+            "dwars": 1.98,
+            "dip": 0.005,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 20,
       "doorstekend": [],
       "opritHoogtes": [
@@ -140,6 +212,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

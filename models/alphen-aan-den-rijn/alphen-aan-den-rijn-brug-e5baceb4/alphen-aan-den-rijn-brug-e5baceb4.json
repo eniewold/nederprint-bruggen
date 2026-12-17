@@ -30,6 +30,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        105565.51965,
+        458321.54287
+      ],
+      "axis": [
+        -0.52599,
+        -0.85049
+      ],
+      "halfLength": 2.52011,
+      "halfWidth": 4.30221,
+      "height": 43.2769,
+      "gradient": [
+        -0.01637,
+        0
+      ],
+      "minLift": -0.02602,
+      "maxLift": 0.33786
+    },
+    {
+      "centre": [
+        105565.42542,
+        458324.41951
+      ],
+      "axis": [
+        -0.52599,
+        -0.85049
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 43.31615,
+      "gradient": [
+        -0.01637,
+        0
+      ],
+      "minLift": 0.80692,
+      "maxLift": 0.92692
+    },
+    {
+      "centre": [
+        105591.08349,
+        458362.10081
+      ],
+      "axis": [
+        0.52599,
+        0.85049
+      ],
+      "halfLength": 9.75283,
+      "halfWidth": 3.72184,
+      "height": 43.30327,
+      "gradient": [
+        -0.00127,
+        0
+      ],
+      "minLift": -0.26661,
+      "maxLift": 0.86712
+    },
+    {
+      "centre": [
+        105591.80615,
+        458356.14526
+      ],
+      "axis": [
+        0.52599,
+        0.85049
+      ],
+      "halfLength": 0.12269,
+      "halfWidth": 0.12761,
+      "height": 43.30923,
+      "gradient": [
+        -0.00127,
+        0
+      ],
+      "minLift": -0.23086,
+      "maxLift": -0.10204
+    },
+    {
+      "centre": [
         105576.46,
         458338.69
       ],
@@ -38,7 +114,7 @@
         -0.85049
       ],
       "halfLength": 12.01,
-      "halfWidth": 4.81,
+      "halfWidth": 3.56,
       "height": 42.041,
       "gradient": [
         0,
@@ -46,44 +122,6 @@
       ],
       "minLift": -1.06,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        105592.24,
-        458364.22
-      ],
-      "axis": [
-        0.52599,
-        0.85049
-      ],
-      "halfLength": 12,
-      "halfWidth": 6.31,
-      "height": 43.341,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        105560.67,
-        458313.17
-      ],
-      "axis": [
-        -0.52599,
-        -0.85049
-      ],
-      "halfLength": 12,
-      "halfWidth": 6.31,
-      "height": 43.334,
-      "gradient": [
-        -0.00051,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -129,7 +167,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,440000,120000,460000 --run nl-5_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map alphen-aan-den-rijn-brug-e5baceb4 --plaats alphen-aan-den-rijn --punt 105576,458339 --startdek L0004.e5baceb4dfd44b9eac099b20536dbc3c --type ligger --naam alphen-aan-den-rijn-brug-e5baceb4",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -143,12 +181,47 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -17.98,
+            "dwars": -0.19,
+            "dip": 0.036,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.98,
+            "dwars": -0.12,
+            "dip": 0.147,
+            "sprong": 0.029,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "G0484.3794f41c06a16ea8e05370f9200ac4e9",
           "klasse": "Forest",
-          "oppervlak": 6216.4,
+          "oppervlak": 2946.2,
           "onderDek": 0,
           "bovenDekOnderkant": 0.06,
           "actie": "verlagen"
@@ -164,6 +237,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

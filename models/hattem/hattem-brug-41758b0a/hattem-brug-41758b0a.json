@@ -31,6 +31,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        198616.1624,
+        500299.8697
+      ],
+      "axis": [
+        0.92934,
+        -0.36923
+      ],
+      "halfLength": 7.0841,
+      "halfWidth": 6.72864,
+      "height": 51.32819,
+      "gradient": [
+        -0.01788,
+        0.01053
+      ],
+      "minLift": -0.04572,
+      "maxLift": 0.29825
+    },
+    {
+      "centre": [
+        198456.07876,
+        500362.96181
+      ],
+      "axis": [
+        -0.92934,
+        0.36923
+      ],
+      "halfLength": 17.49291,
+      "halfWidth": 6.17135,
+      "height": 51.00985,
+      "gradient": [
+        -0.01882,
+        0.02824
+      ],
+      "minLift": -0.03183,
+      "maxLift": 0.65526
+    },
+    {
+      "centre": [
         198538.24,
         500330.1
       ],
@@ -38,53 +76,15 @@
         0.929338,
         -0.36923
       ],
-      "halfLength": 77.76,
-      "halfWidth": 7.52,
-      "height": 50.104,
+      "halfLength": 71.1,
+      "halfWidth": 5.77,
+      "height": 50.05121995111357,
       "gradient": [
-        0,
+        0.0013783621176530622,
         0
       ],
       "minLift": -1.75,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        198449.25,
-        500365.46
-      ],
-      "axis": [
-        -0.929338,
-        0.36923
-      ],
-      "halfLength": 12,
-      "halfWidth": 9.02,
-      "height": 51.29,
-      "gradient": [
-        -0.00951,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        198627.23,
-        500294.75
-      ],
-      "axis": [
-        0.929338,
-        -0.36923
-      ],
-      "halfLength": 12,
-      "halfWidth": 9.02,
-      "height": 51.404,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -144,7 +144,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,500000,200000,520000 --run nl-9_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map hattem-brug-41758b0a --plaats hattem --punt 198538,500330 --startdek L0004.41758b0a5e0d488980067d1a4fb86869 --type ligger --naam Hanzelijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -158,6 +158,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -80.78,
+            "dwars": -1.65,
+            "dip": 0.065,
+            "sprong": 0.01,
+            "dwarsverschil": 0.068,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -74.63,
+            "dwars": 2.44,
+            "dip": 0.162,
+            "sprong": 0.032,
+            "dwarsverschil": 0.075,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 78.89,
+            "dwars": -1.54,
+            "dip": 0.138,
+            "sprong": 0.039,
+            "dwarsverschil": 0.05,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 81.43,
+            "dwars": 2.78,
+            "dip": 0.145,
+            "sprong": 0.03,
+            "dwarsverschil": 0.05,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -176,8 +229,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -9,7 +9,7 @@
     427056.92
   ],
   "xAxis": [
-    0.591234,
+    0.591233,
     0.8065
   ],
   "groundOffsetMetres": 0,
@@ -30,41 +30,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        110644.56,
-        427027.14
+        110683.48481,
+        427081.4183
       ],
       "axis": [
-        -0.591234,
-        -0.8065
+        0.59123,
+        0.8065
       ],
-      "halfLength": 12,
-      "halfWidth": 4.74,
-      "height": 53.178,
+      "halfLength": 5.1454,
+      "halfWidth": 5.95415,
+      "height": 52.72824,
       "gradient": [
-        0,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.02218,
+      "maxLift": 2.81023
     },
     {
       "centre": [
-        110688.23,
-        427086.71
+        110646.39125,
+        427026.72988
       ],
       "axis": [
-        0.591234,
-        0.8065
+        -0.59123,
+        -0.8065
       ],
-      "halfLength": 12,
-      "halfWidth": 4.74,
-      "height": 53.066,
+      "halfLength": 11.63416,
+      "halfWidth": 4.58549,
+      "height": 52.81997,
       "gradient": [
-        -0.00935,
+        -0.02933,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.49806,
+      "maxLift": 2.88254
+    },
+    {
+      "centre": [
+        110639.66827,
+        427024.22801
+      ],
+      "axis": [
+        -0.59123,
+        -0.8065
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 52.64419,
+      "gradient": [
+        -0.02933,
+        0
+      ],
+      "minLift": -1.06592,
+      "maxLift": -0.94592
+    },
+    {
+      "centre": [
+        110650.59547,
+        427037.69123
+      ],
+      "axis": [
+        -0.59123,
+        -0.8065
+      ],
+      "halfLength": 0.12588,
+      "halfWidth": 0.20245,
+      "height": 53.15219,
+      "gradient": [
+        -0.02933,
+        0
+      ],
+      "minLift": 2.96151,
+      "maxLift": 3.09964
     }
   ],
   "generated": {
@@ -115,7 +153,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,420000,120000,440000 --run nl-5_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map sliedrecht-brug-87f6f038 --plaats sliedrecht --punt 110666,427057 --startdek L0004.87f6f038c7754c94a32a4ca03a2e18ef --type ligger --naam \"Westelijke Betuwelijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -129,6 +167,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -24.81,
+            "dwars": -0.63,
+            "dip": 0.306,
+            "sprong": 0.031,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 24.87,
+            "dwars": -0.75,
+            "dip": 0.289,
+            "sprong": 0.036,
+            "dwarsverschil": 0.046,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -140,6 +213,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

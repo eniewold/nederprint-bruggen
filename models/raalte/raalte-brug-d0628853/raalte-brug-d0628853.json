@@ -30,6 +30,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        215539.56366,
+        489771.06278
+      ],
+      "axis": [
+        0.70564,
+        -0.70857
+      ],
+      "halfLength": 5.95877,
+      "halfWidth": 7.20135,
+      "height": 49.73782,
+      "gradient": [
+        0.00679,
+        -0.00054
+      ],
+      "minLift": -0.19033,
+      "maxLift": 0.03203
+    },
+    {
+      "centre": [
+        215525.49783,
+        489775.34194
+      ],
+      "axis": [
+        0.70564,
+        -0.70857
+      ],
+      "halfLength": 0.12546,
+      "halfWidth": 0.12902,
+      "height": 49.65364,
+      "gradient": [
+        0.00679,
+        -0.00054
+      ],
+      "minLift": -0.25668,
+      "maxLift": -0.13291
+    },
+    {
+      "centre": [
+        215520.98771,
+        489789.80314
+      ],
+      "axis": [
+        -0.70564,
+        0.70857
+      ],
+      "halfLength": 12.01935,
+      "halfWidth": 7.13785,
+      "height": 49.74263,
+      "gradient": [
+        0.00548,
+        -0.00041
+      ],
+      "minLift": -0.22834,
+      "maxLift": 0.0714
+    },
+    {
+      "centre": [
         215530.6,
         489778.92
       ],
@@ -38,33 +95,14 @@
         -0.708567
       ],
       "halfLength": 2.35,
-      "halfWidth": 7.02,
+      "halfWidth": 6.27,
       "height": 48.411,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.16,
+      "minLift": -2.14,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        215523.96,
-        489785.58
-      ],
-      "axis": [
-        -0.705644,
-        0.708567
-      ],
-      "halfLength": 4.7,
-      "halfWidth": 8.52,
-      "height": 49.711,
-      "gradient": [
-        -0.00002,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -106,7 +144,7 @@
           "frequency": "0",
           "gauge": "1435",
           "layer": "1",
-          "maxspeed": "60",
+          "maxspeed": "80",
           "note": "Start Electrical test trains 16-8-2017",
           "operator": "ProRail",
           "passenger_lines": "2",
@@ -132,7 +170,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --map raalte-brug-d0628853 --plaats raalte --punt 215531,489779",
+    "opdracht": "node scripts/bridges/genereer.mjs --map raalte-brug-d0628853 --plaats raalte --punt 215531,489779 --startdek L0004.d06288535b8e4e25a19767884dc6d419 --type ligger --naam raalte-brug-d0628853",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -146,21 +184,75 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.38,
+            "dwars": -2.24,
+            "dip": 0.016,
+            "sprong": 0.024,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.04,
+            "dwars": 2.25,
+            "dip": 0.016,
+            "sprong": 0.024,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4,
+            "dwars": -2.27,
+            "dip": 0.014,
+            "sprong": 0.024,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.36,
+            "dwars": 2.23,
+            "dip": 0.014,
+            "sprong": 0.024,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2,
+            "herstel": true
+          }
+        ]
+      },
       "oprithelling": 9.4,
       "doorstekend": [
         {
-          "gmlId": "L0004.bcf5dfe023414f81ab2b06c9e7e40f12",
-          "klasse": "Road",
-          "oppervlak": 113179.3,
-          "onderDek": 0.01,
-          "bovenDekOnderkant": 1.16,
+          "gmlId": "L0004.8c9b4430105f40faaceb09b52cd2400f",
+          "klasse": "Forest",
+          "oppervlak": 2532.5,
+          "onderDek": 0,
+          "bovenDekOnderkant": 1.14,
           "actie": "verlagen"
         },
         {
-          "gmlId": "L0004.8c9b4430105f40faaceb09b52cd2400f",
-          "klasse": "Forest",
-          "oppervlak": 12373.1,
-          "onderDek": 0,
+          "gmlId": "L0004.bcf5dfe023414f81ab2b06c9e7e40f12",
+          "klasse": "Road",
+          "oppervlak": 11743.4,
+          "onderDek": 0.03,
           "bovenDekOnderkant": 1.14,
           "actie": "verlagen"
         }
@@ -174,6 +266,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

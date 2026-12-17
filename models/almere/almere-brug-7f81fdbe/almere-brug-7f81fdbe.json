@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        141592.22314,
+        486648.84609
+      ],
+      "axis": [
+        -0.79687,
+        -0.60416
+      ],
+      "halfLength": 0.12623,
+      "halfWidth": 3.7835,
+      "height": 43.25439,
+      "gradient": [
+        0.01314,
+        0.00002
+      ],
+      "minLift": -0.33289,
+      "maxLift": -0.17529
+    },
+    {
+      "centre": [
         141614.26,
         486665.52
       ],
@@ -98,7 +117,7 @@
         }
       ],
       "osm": {
-        "id": "way/6303131",
+        "id": "way/89877910",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -111,6 +130,7 @@
           "maxspeed": "140",
           "name": "Flevolijn",
           "operator": "ProRail",
+          "passenger_lines": "2",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:atb-eg": "yes",
@@ -120,8 +140,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "135",
-          "ref:ProRailID": "2889164.0",
-          "ref:ProRailSpoortak": "135_205BV_11.8",
+          "ref:ProRailID": "2889159.0",
+          "ref:ProRailSpoortak": "135_205AL_11.7",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -134,7 +154,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-7f81fdbe --plaats almere --punt 141614,486666 --startdek L0004.7f81fdbe401c408f941c688d5710ec7f --type ligger --naam Flevolijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -148,6 +168,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -27.58,
+            "dwars": -2.05,
+            "dip": 0.033,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -27.59,
+            "dwars": 1.95,
+            "dip": 0.009,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 27.59,
+            "dwars": -2.02,
+            "dip": 0,
+            "sprong": 0.125,
+            "dwarsverschil": 0.143,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 27.58,
+            "dwars": 1.97,
+            "dip": 0,
+            "sprong": 0.153,
+            "dwarsverschil": 0.012,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -169,6 +238,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

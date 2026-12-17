@@ -40,6 +40,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        145353.48321,
+        487671.81715
+      ],
+      "axis": [
+        0.9828,
+        0.18467
+      ],
+      "halfLength": 0.13051,
+      "halfWidth": 3.77206,
+      "height": 43.55268,
+      "gradient": [
+        0.00821,
+        -0.00001
+      ],
+      "minLift": -0.14602,
+      "maxLift": 0.03545
+    },
+    {
+      "centre": [
         145264,
         487654.82
       ],
@@ -152,8 +171,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "135",
-          "ref:ProRailID": "2889180.0",
-          "ref:ProRailSpoortak": "135_237V_15.4",
+          "ref:ProRailID": "2889183.0",
+          "ref:ProRailSpoortak": "135_241V_15.4",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -167,7 +186,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-15-augustusbrug-2 --plaats almere --punt 145315,487664 --startdek L0004.37cae60c0ec7451390902593fc14c6d2 --type ligger --naam \"15 Augustusbrug\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -184,6 +203,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -39.53,
+            "dwars": 2.17,
+            "dip": 0,
+            "sprong": 0.755,
+            "dwarsverschil": 0.197,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -39.55,
+            "dwars": -1.82,
+            "dip": 0,
+            "sprong": 0.45,
+            "dwarsverschil": 0.169,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 39.55,
+            "dwars": 2.14,
+            "dip": 0.009,
+            "sprong": 0.244,
+            "dwarsverschil": 0.097,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 39.54,
+            "dwars": -1.85,
+            "dip": 0,
+            "sprong": 0.166,
+            "dwarsverschil": 0.143,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -192,8 +260,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

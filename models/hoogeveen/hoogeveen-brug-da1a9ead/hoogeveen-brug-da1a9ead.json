@@ -31,6 +31,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        227800.70019,
+        527464.56267
+      ],
+      "axis": [
+        0.91071,
+        0.41304
+      ],
+      "halfLength": 10.19987,
+      "halfWidth": 6.82722,
+      "height": 54.17477,
+      "gradient": [
+        -0.01269,
+        0.00695
+      ],
+      "minLift": -0.24126,
+      "maxLift": 0.23669
+    },
+    {
+      "centre": [
+        227800.4213,
+        527472.489
+      ],
+      "axis": [
+        0.91071,
+        0.41304
+      ],
+      "halfLength": 6.16988,
+      "halfWidth": 0.48249,
+      "height": 54.18742,
+      "gradient": [
+        -0.01269,
+        0.00695
+      ],
+      "minLift": -0.03631,
+      "maxLift": 0.19014
+    },
+    {
+      "centre": [
         227788.2,
         527459.49
       ],
@@ -38,8 +76,8 @@
         0.910711,
         0.413044
       ],
-      "halfLength": 5.29,
-      "halfWidth": 9.72,
+      "halfLength": 3.04,
+      "halfWidth": 5.22,
       "height": 52.999,
       "gradient": [
         0,
@@ -62,25 +100,6 @@
       "height": 54.299,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        227807.44,
-        527468.22
-      ],
-      "axis": [
-        0.910711,
-        0.413044
-      ],
-      "halfLength": 10.58,
-      "halfWidth": 11.22,
-      "height": 54.298,
-      "gradient": [
-        -0.0001,
         0
       ],
       "minLift": 0.05,
@@ -133,7 +152,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,520000,240000,540000 --run nl-11_11 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map hoogeveen-brug-da1a9ead --plaats hoogeveen --punt 227788,527459 --startdek L0004.da1a9ead2fdb426fb09026db39e5e1cf --type ligger --naam hoogeveen-brug-da1a9ead",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -147,6 +166,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.81,
+            "dwars": 2.19,
+            "dip": 0.524,
+            "sprong": 0.657,
+            "dwarsverschil": 0.693,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -7.5,
+            "dwars": -2.67,
+            "dip": 0.28,
+            "sprong": 0.452,
+            "dwarsverschil": 0.487,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.24,
+            "dwars": 2.3,
+            "dip": 0.131,
+            "sprong": 0.028,
+            "dwarsverschil": 0.036,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.53,
+            "dwars": -2.64,
+            "dip": 0.095,
+            "sprong": 0.028,
+            "dwarsverschil": 0.036,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 21.2,
       "doorstekend": [
         {
@@ -190,8 +258,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "4 PDOK-vorm(en) door het dek: 1 verborgen, 3 verlaagd"
+      "4 PDOK-vorm(en) door het dek: 1 verborgen, 3 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

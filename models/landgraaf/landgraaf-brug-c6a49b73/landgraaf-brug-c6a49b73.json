@@ -32,22 +32,155 @@
   "terrainCorrections": [
     {
       "centre": [
-        198740.56,
-        322929.02
+        198759.04686,
+        322939.23395
       ],
       "axis": [
-        -0.880955,
+        0.88096,
+        0.4732
+      ],
+      "halfLength": 0.17403,
+      "halfWidth": 3.969,
+      "height": 183.19586,
+      "gradient": [
+        -0.01003,
+        0.00014
+      ],
+      "minLift": 0.12891,
+      "maxLift": 0.70067
+    },
+    {
+      "centre": [
+        198750.34968,
+        322933.14569
+      ],
+      "axis": [
+        -0.88096,
         -0.4732
       ],
-      "halfLength": 8.24,
-      "halfWidth": 8.2,
-      "height": 183.133,
+      "halfLength": 2.49265,
+      "halfWidth": 3.83242,
+      "height": 183.00454,
       "gradient": [
-        -0.01349,
-        0
+        -0.02986,
+        -0.00023
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.75856,
+      "maxLift": 2.8928
+    },
+    {
+      "centre": [
+        198733.18455,
+        322918.73964
+      ],
+      "axis": [
+        -0.88096,
+        -0.4732
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 182.34847,
+      "gradient": [
+        -0.02986,
+        -0.00023
+      ],
+      "minLift": 0.0282,
+      "maxLift": 0.1482
+    },
+    {
+      "centre": [
+        198749.79222,
+        322927.16779
+      ],
+      "axis": [
+        -0.88096,
+        -0.4732
+      ],
+      "halfLength": 1.0217,
+      "halfWidth": 0.17013,
+      "height": 182.90429,
+      "gradient": [
+        -0.02986,
+        -0.00023
+      ],
+      "minLift": 0.52083,
+      "maxLift": 0.69785
+    },
+    {
+      "centre": [
+        198715.69337,
+        322909.80597
+      ],
+      "axis": [
+        -0.88096,
+        -0.4732
+      ],
+      "halfLength": 11.17509,
+      "halfWidth": 0.35459,
+      "height": 181.76225,
+      "gradient": [
+        -0.02986,
+        -0.00023
+      ],
+      "minLift": -0.80398,
+      "maxLift": -0.0813
+    },
+    {
+      "centre": [
+        198747.83128,
+        322937.66517
+      ],
+      "axis": [
+        -0.88096,
+        -0.4732
+      ],
+      "halfLength": 2.35356,
+      "halfWidth": 0.14615,
+      "height": 183.00332,
+      "gradient": [
+        -0.02986,
+        -0.00023
+      ],
+      "minLift": 2.2136,
+      "maxLift": 2.49613
+    },
+    {
+      "centre": [
+        198734.31568,
+        322932.82163
+      ],
+      "axis": [
+        -0.88096,
+        -0.4732
+      ],
+      "halfLength": 16.89494,
+      "halfWidth": 1.44441,
+      "height": 182.57986,
+      "gradient": [
+        -0.02986,
+        -0.00023
+      ],
+      "minLift": 1.72423,
+      "maxLift": 2.98078
+    },
+    {
+      "centre": [
+        198703.2021,
+        322917.97454
+      ],
+      "axis": [
+        -0.88096,
+        -0.4732
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 181.55205,
+      "gradient": [
+        -0.02986,
+        -0.00023
+      ],
+      "minLift": 1.1174,
+      "maxLift": 1.2374
     },
     {
       "centre": [
@@ -60,9 +193,9 @@
       ],
       "halfLength": 8.24,
       "halfWidth": 8.2,
-      "height": 183.245,
+      "height": 183.35644861633045,
       "gradient": [
-        0,
+        0.01332807012249297,
         0
       ],
       "minLift": 0.05,
@@ -91,27 +224,26 @@
       "osm": {
         "id": "way/613226366",
         "tags": {
+          "axle_load": "22.5",
           "bridge": "yes",
-          "description": "Heerlen",
+          "description": "Heerlen - Landgraaf",
           "electrified": "contact_line",
           "frequency": "0",
           "gauge": "1435",
           "layer": "1",
+          "loading_gauge": "TSI_GB",
           "maxspeed": "80",
           "operator": "ProRail",
-          "passenger_lines": "2",
+          "passenger_lines": "1",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:etcs": "no",
-          "railway:gnt": "no",
-          "railway:lzb": "no",
           "railway:maximum_current": "4000",
-          "railway:pzb": "no",
-          "railway:tbl": "no",
           "railway:track_class": "D4",
-          "ref": "504b",
-          "ref:ProRailID": "2887282.0",
-          "ref:ProRailSpoortak": "504_93R_18.7",
+          "railway:traffic_mode": "mixed",
+          "ref": "065",
+          "ref:ProRailID": "2887281.0",
+          "ref:ProRailSpoortak": "504_93L_18.7",
           "source": "BAG, PDOK and Survey 07-2018---->EOSfoto",
           "source:date": "2014-01-03",
           "usage": "branch",
@@ -125,7 +257,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,320000,200000,340000 --run nl-9_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map landgraaf-brug-c6a49b73 --plaats landgraaf --punt 198755,322937 --startdek L0004.c6a49b73e0c04e78b19fa493e43aea92 --type ligger --naam landgraaf-brug-c6a49b73",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -139,6 +271,63 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.21,
+            "dwars": 2.05,
+            "dip": 0.147,
+            "sprong": 0.036,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.18,
+            "dwars": -1.96,
+            "dip": 0.162,
+            "sprong": 0.036,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.74,
+            "dwars": 1.99,
+            "dip": 0.455,
+            "sprong": 0.077,
+            "dwarsverschil": 0.11,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.69,
+            "dwars": -2.02,
+            "dip": 0.307,
+            "sprong": 0.061,
+            "dwarsverschil": 0.111,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 7
+          },
+          {
+            "kant": 1,
+            "vlakken": 1,
+            "rand": 1.5,
+            "extra": [
+              "L0004.9197ada12a6a4bc7abb4dd957491c762"
+            ]
+          }
+        ]
+      },
       "oprithelling": 16.5,
       "doorstekend": [],
       "opritHoogtes": [
@@ -147,6 +336,6 @@
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

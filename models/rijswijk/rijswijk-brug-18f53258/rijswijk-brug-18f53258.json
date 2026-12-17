@@ -13,7 +13,7 @@
     -0.79425
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 43.877,
+  "groundHeight": 43.888,
   "groundSamplePoints": [
     [
       -52.18,
@@ -35,6 +35,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        82380.29682,
+        449843.09487
+      ],
+      "axis": [
+        -0.60759,
+        0.79425
+      ],
+      "halfLength": 3.20815,
+      "halfWidth": 6.20081,
+      "height": 43.85282,
+      "gradient": [
+        -0.00933,
+        -0.00166
+      ],
+      "minLift": 0.0888,
+      "maxLift": 0.29166
+    },
+    {
+      "centre": [
+        82378.24468,
+        449837.14703
+      ],
+      "axis": [
+        -0.60759,
+        0.79425
+      ],
+      "halfLength": 0.29453,
+      "halfWidth": 1.08182,
+      "height": 43.87652,
+      "gradient": [
+        -0.00933,
+        -0.00166
+      ],
+      "minLift": 0.15858,
+      "maxLift": 0.29464
+    },
+    {
+      "centre": [
         82412.29,
         449801.34
       ],
@@ -43,33 +81,14 @@
         -0.79425
       ],
       "halfLength": 46.18,
-      "halfWidth": 12.49,
-      "height": 42.588,
+      "halfWidth": 11.74,
+      "height": 42.602,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.49,
+      "minLift": -1.48,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        82373.3,
-        449852.31
-      ],
-      "axis": [
-        -0.607591,
-        0.79425
-      ],
-      "halfLength": 12,
-      "halfWidth": 13.99,
-      "height": 43.888,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -82,9 +101,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 13.99,
-      "height": 43.882,
+      "height": 43.902,
       "gradient": [
-        -0.00045,
+        0,
         0
       ],
       "minLift": 0.05,
@@ -141,8 +160,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "passenger",
           "ref": "112",
-          "ref:ProRailID": "2877962.0",
-          "ref:ProRailSpoortak": "112_351AL_62.5",
+          "ref:ProRailID": "2877956.0",
+          "ref:ProRailSpoortak": "536_349AL_62.3",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -159,7 +178,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rijswijk-brug-18f53258 --plaats rijswijk --punt 82412,449801 --startdek L0004.18f532589a0d484798032198aaef9d95 --type ligger --naam \"De Plaspoel\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -173,6 +192,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -50.4,
+            "dwars": 1.89,
+            "dip": 0.088,
+            "sprong": 0.029,
+            "dwarsverschil": 0.014,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -49.67,
+            "dwars": -2.2,
+            "dip": 0.118,
+            "sprong": 0.029,
+            "dwarsverschil": 0.017,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 49.75,
+            "dwars": 1.9,
+            "dip": 0.014,
+            "sprong": 0.046,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 50.55,
+            "dwars": -2.19,
+            "dip": 0.028,
+            "sprong": 0.037,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -180,19 +248,19 @@
           "klasse": "Forest",
           "oppervlak": 143.3,
           "onderDek": 0.31,
-          "bovenDekOnderkant": 0.49,
+          "bovenDekOnderkant": 0.48,
           "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
         43.888,
-        43.877
+        43.902
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -34,41 +34,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        146892.19,
-        488672.64
+        146929.37772,
+        488727.74755
       ],
       "axis": [
-        -0.567361,
-        -0.823469
+        0.56736,
+        0.82347
       ],
-      "halfLength": 12,
-      "halfWidth": 9.4,
-      "height": 43.497,
+      "halfLength": 9.03421,
+      "halfWidth": 6.81358,
+      "height": 43.40616,
       "gradient": [
-        -0.0007,
-        0
+        -0.00841,
+        0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.08973,
+      "maxLift": 2.15711
     },
     {
       "centre": [
-        146931.69,
-        488729.97
+        146921.31444,
+        488722.50609
       ],
       "axis": [
-        0.567361,
-        0.823469
+        0.56736,
+        0.82347
       ],
-      "halfLength": 12,
-      "halfWidth": 9.4,
-      "height": 43.506,
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 43.48099,
       "gradient": [
-        0,
-        0
+        -0.00841,
+        0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 2.09127,
+      "maxLift": 2.21127
+    },
+    {
+      "centre": [
+        146894.35402,
+        488676.078
+      ],
+      "axis": [
+        -0.56736,
+        -0.82347
+      ],
+      "halfLength": 8.08512,
+      "halfWidth": 7.27565,
+      "height": 43.35207,
+      "gradient": [
+        -0.01612,
+        -0.00007
+      ],
+      "minLift": -0.05402,
+      "maxLift": 2.017
     }
   ],
   "generated": {
@@ -122,8 +141,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "135",
-          "ref:ProRailID": "2889180.0",
-          "ref:ProRailSpoortak": "135_237V_15.4",
+          "ref:ProRailID": "2889183.0",
+          "ref:ProRailSpoortak": "135_241V_15.4",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -138,7 +157,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-alpacabrug-2 --plaats almere --punt 146912,488701 --startdek L0004.4542f9cdc0a742ce9d4d8d2d63eda053 --type ligger --naam Alpacabrug",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -155,6 +174,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -22.78,
+            "dwars": 2.16,
+            "dip": 0.138,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -22.76,
+            "dwars": -1.95,
+            "dip": 0.123,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 22.8,
+            "dwars": 2.11,
+            "dip": 0.093,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 22.8,
+            "dwars": -1.97,
+            "dip": 0.082,
+            "sprong": 0.027,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -165,6 +237,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

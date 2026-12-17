@@ -13,7 +13,7 @@
     -0.675808
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 47.793,
+  "groundHeight": 47.815,
   "groundSamplePoints": [
     [
       -15.97,
@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        94543.8721,
+        399043.76582
+      ],
+      "axis": [
+        -0.73708,
+        -0.67581
+      ],
+      "halfLength": 14.21625,
+      "halfWidth": 6.29718,
+      "height": 47.89661,
+      "gradient": [
+        0.00446,
+        0.00359
+      ],
+      "minLift": -0.15679,
+      "maxLift": 0.73457
+    },
+    {
+      "centre": [
+        94578.71129,
+        399075.26143
+      ],
+      "axis": [
+        0.73708,
+        0.67581
+      ],
+      "halfLength": 9.73382,
+      "halfWidth": 6.56955,
+      "height": 47.55433,
+      "gradient": [
+        -0.0217,
+        -0.01747
+      ],
+      "minLift": -0.18161,
+      "maxLift": 0.27644
+    },
+    {
+      "centre": [
+        94568.1907,
+        399066.68373
+      ],
+      "axis": [
+        0.73708,
+        0.67581
+      ],
+      "halfLength": 3.38161,
+      "halfWidth": 4.95514,
+      "height": 47.83468,
+      "gradient": [
+        -0.0217,
+        -0.01747
+      ],
+      "minLift": -0.02551,
+      "maxLift": 0.91572
+    },
+    {
+      "centre": [
         94560.38,
         399058.44
       ],
@@ -39,53 +96,15 @@
         -0.737078,
         -0.675808
       ],
-      "halfLength": 9.97,
-      "halfWidth": 6.66,
-      "height": 46.568,
+      "halfLength": 7.97,
+      "halfWidth": 5.91,
+      "height": 46.575,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.77,
+      "minLift": -1.76,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        94580.99,
-        399077.35
-      ],
-      "axis": [
-        0.737078,
-        0.675808
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.16,
-      "height": 47.83,
-      "gradient": [
-        -0.00315,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        94539.76,
-        399039.54
-      ],
-      "axis": [
-        -0.737078,
-        -0.675808
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.16,
-      "height": 47.868,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -141,7 +160,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,380000,100000,400000 --run nl-4_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map oudenbosch-brug-bac3f688 --plaats oudenbosch --punt 94560,399058 --startdek L0004.bac3f688770e407f9108985226260062 --type ligger --naam oudenbosch-brug-bac3f688",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -155,6 +174,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -9.79,
+            "dwars": -1.85,
+            "dip": 0.142,
+            "sprong": 0.031,
+            "dwarsverschil": 0.062,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.74,
+            "dwars": 1.82,
+            "dip": 0.156,
+            "sprong": 0.031,
+            "dwarsverschil": 0.062,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.7,
+            "dwars": -1.78,
+            "dip": 0.011,
+            "sprong": 0.024,
+            "dwarsverschil": 0.024,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.75,
+            "dwars": 1.88,
+            "dip": 0.01,
+            "sprong": 0.024,
+            "dwarsverschil": 0.024,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -162,7 +234,7 @@
           "klasse": "Separation",
           "oppervlak": 264.5,
           "onderDek": 0.11,
-          "bovenDekOnderkant": 0.77,
+          "bovenDekOnderkant": 0.76,
           "actie": "verlagen"
         },
         {
@@ -175,14 +247,14 @@
         }
       ],
       "opritHoogtes": [
-        47.793,
-        47.868
+        47.815,
+        47.875
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

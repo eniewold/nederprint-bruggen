@@ -34,41 +34,117 @@
   "terrainCorrections": [
     {
       "centre": [
-        133486.35,
-        396970.59
+        133532.20581,
+        396961.6672
       ],
       "axis": [
-        -0.981505,
-        0.191435
+        0.98151,
+        -0.19143
       ],
-      "halfLength": 12,
-      "halfWidth": 10.31,
-      "height": 61.451,
+      "halfLength": 3.41266,
+      "halfWidth": 8.2767,
+      "height": 61.30307,
       "gradient": [
-        -0.00012,
-        0
+        -0.04,
+        -0.00079
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.02263,
+      "maxLift": 3.2647
     },
     {
       "centre": [
-        133541.1,
-        396959.91
+        133537.50991,
+        396968.30246
       ],
       "axis": [
-        0.981505,
-        -0.191435
+        0.98151,
+        -0.19143
       ],
-      "halfLength": 12,
-      "halfWidth": 10.31,
-      "height": 61.452,
+      "halfLength": 0.12241,
+      "halfWidth": 0.12529,
+      "height": 61.13969,
       "gradient": [
-        0,
-        0
+        -0.04,
+        -0.00079
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.46606,
+      "maxLift": -0.33157
+    },
+    {
+      "centre": [
+        133493.38084,
+        396966.71637
+      ],
+      "axis": [
+        -0.98151,
+        0.19143
+      ],
+      "halfLength": 4.96221,
+      "halfWidth": 7.20369,
+      "height": 61.23617,
+      "gradient": [
+        -0.04,
+        -0.00158
+      ],
+      "minLift": 0.72037,
+      "maxLift": 3.48273
+    },
+    {
+      "centre": [
+        133497.14976,
+        396960.09809
+      ],
+      "axis": [
+        -0.98151,
+        0.19143
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 61.42572,
+      "gradient": [
+        -0.04,
+        -0.00158
+      ],
+      "minLift": 1.6002,
+      "maxLift": 1.7202
+    },
+    {
+      "centre": [
+        133497.14652,
+        396960.07957
+      ],
+      "axis": [
+        -0.98151,
+        0.19143
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 61.4257,
+      "gradient": [
+        -0.04,
+        -0.00158
+      ],
+      "minLift": 3.36781,
+      "maxLift": 3.48781
+    },
+    {
+      "centre": [
+        133494.59587,
+        396977.24696
+      ],
+      "axis": [
+        -0.98151,
+        0.19143
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 61.21989,
+      "gradient": [
+        -0.04,
+        -0.00158
+      ],
+      "minLift": 1.06423,
+      "maxLift": 1.18423
     }
   ],
   "generated": {
@@ -134,7 +210,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,380000,140000,400000 --run nl-6_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map tilburg-brug-6dd122eb --plaats tilburg --punt 133514,396965 --startdek G0855.6dd122ebef6d008ae0530a01fa8697f1 --type ligger --naam tilburg-brug-6dd122eb",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -148,6 +224,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -15.54,
+            "dwars": -0.6,
+            "dip": 0.195,
+            "sprong": 0.037,
+            "dwarsverschil": 0.004,
+            "ontbrekend": 1
+          },
+          {
+            "kant": -1,
+            "start": -15.39,
+            "dwars": -4.61,
+            "dip": 0.356,
+            "sprong": 0.104,
+            "dwarsverschil": 0.088,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.74,
+            "dwars": -0.49,
+            "dip": 0.218,
+            "sprong": 0.036,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 15.82,
+            "dwars": -4.49,
+            "dip": 0.227,
+            "sprong": 0.083,
+            "dwarsverschil": 0.053,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 4
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -156,8 +285,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

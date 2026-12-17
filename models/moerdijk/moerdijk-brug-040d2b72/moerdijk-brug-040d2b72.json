@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        102956.16757,
+        412923.72189
+      ],
+      "axis": [
+        0.18318,
+        0.98308
+      ],
+      "halfLength": 7.1172,
+      "halfWidth": 3.44585,
+      "height": 43.74949,
+      "gradient": [
+        -0.01317,
+        0
+      ],
+      "minLift": -0.02181,
+      "maxLift": 0.36997
+    },
+    {
+      "centre": [
+        102951.93299,
+        412916.97514
+      ],
+      "axis": [
+        0.18318,
+        0.98308
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 43.84709,
+      "gradient": [
+        -0.01317,
+        0
+      ],
+      "minLift": 0.18979,
+      "maxLift": 0.30979
+    },
+    {
+      "centre": [
         102953.38,
         412907.9
       ],
@@ -37,34 +75,15 @@
         -0.183179,
         -0.98308
       ],
-      "halfLength": 4.52,
-      "halfWidth": 3.66,
+      "halfLength": 4.51,
+      "halfWidth": 2.91,
       "height": 42.57,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.37,
+      "minLift": -1.36,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        102956.69,
-        412925.65
-      ],
-      "axis": [
-        0.183179,
-        0.98308
-      ],
-      "halfLength": 9.04,
-      "halfWidth": 4.74,
-      "height": 43.87,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -130,7 +149,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map moerdijk-brug-040d2b72 --plaats moerdijk --punt 102953,412908 --startdek L0004.040d2b72fe344721923f14a97169ccc9 --type ligger --naam \"Havenspoorlijn Moerdijk\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -147,20 +166,51 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.79,
+            "dwars": -0.43,
+            "dip": 0.12,
+            "sprong": 0.139,
+            "dwarsverschil": 0.111,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.98,
+            "dwars": -0.5,
+            "dip": 0.042,
+            "sprong": 0.289,
+            "dwarsverschil": 0.094,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 18.1,
       "doorstekend": [
         {
           "gmlId": "G1709.813544ac81696376e05332a1e90a7a68",
           "klasse": "Terrain",
-          "oppervlak": 7271.7,
-          "onderDek": 0.01,
-          "bovenDekOnderkant": 0.37,
+          "oppervlak": 596.2,
+          "onderDek": 0.02,
+          "bovenDekOnderkant": 0.36,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0004.6269af487b8d4788b41254ab68270fd4",
           "klasse": "Forest",
-          "oppervlak": 2780.5,
+          "oppervlak": 1036.1,
           "onderDek": 0,
           "bovenDekOnderkant": 0.28,
           "actie": "verlagen"
@@ -168,8 +218,8 @@
         {
           "gmlId": "G1709.79ec09e003ca0914e05332a1e90a6c3c",
           "klasse": "Terrain",
-          "oppervlak": 2400.3,
-          "onderDek": 0.02,
+          "oppervlak": 177.2,
+          "onderDek": 0.07,
           "bovenDekOnderkant": 0.22,
           "actie": "verlagen"
         }
@@ -183,6 +233,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

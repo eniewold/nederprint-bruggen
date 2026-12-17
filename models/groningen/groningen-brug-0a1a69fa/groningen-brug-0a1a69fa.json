@@ -32,6 +32,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        232218.35902,
+        582281.60194
+      ],
+      "axis": [
+        0.68309,
+        0.73034
+      ],
+      "halfLength": 10.51264,
+      "halfWidth": 3.58428,
+      "height": 43.37896,
+      "gradient": [
+        -0.00791,
+        0
+      ],
+      "minLift": -0.20389,
+      "maxLift": 0.39624
+    },
+    {
+      "centre": [
+        232195.52319,
+        582257.14546
+      ],
+      "axis": [
+        -0.68309,
+        -0.73034
+      ],
+      "halfLength": 3.08464,
+      "halfWidth": 3.65918,
+      "height": 43.39376,
+      "gradient": [
+        -0.02416,
+        0
+      ],
+      "minLift": 0.18407,
+      "maxLift": 1.22818
+    },
+    {
+      "centre": [
+        232195.12096,
+        582251.22477
+      ],
+      "axis": [
+        -0.68309,
+        -0.73034
+      ],
+      "halfLength": 1.78712,
+      "halfWidth": 0.1788,
+      "height": 43.28264,
+      "gradient": [
+        -0.02416,
+        0
+      ],
+      "minLift": 0.04155,
+      "maxLift": 0.33951
+    },
+    {
+      "centre": [
         232204.89,
         582269.58
       ],
@@ -39,53 +96,15 @@
         0.683088,
         0.730336
       ],
-      "halfLength": 12.47,
-      "halfWidth": 6.09,
-      "height": 42.173,
+      "halfLength": 7.49,
+      "halfWidth": 5.34,
+      "height": 42.171,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.92,
+      "minLift": -1.93,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        232184.08,
-        582247.33
-      ],
-      "axis": [
-        -0.683088,
-        -0.730336
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.59,
-      "height": 43.402,
-      "gradient": [
-        -0.00587,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        232225.71,
-        582291.84
-      ],
-      "axis": [
-        0.683088,
-        0.730336
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.59,
-      "height": 43.473,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -139,7 +158,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,580000,240000,600000 --run nl-11_14 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map groningen-brug-0a1a69fa --plaats groningen --punt 232205,582270 --startdek L0004.0a1a69fa6035410eba9cc552a0c4b7ac --type ligger --naam groningen-brug-0a1a69fa",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -153,6 +172,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -13.33,
+            "dwars": -2.06,
+            "dip": 0.037,
+            "sprong": 0.031,
+            "dwarsverschil": 0.048,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.52,
+            "dwars": -2,
+            "dip": 0.091,
+            "sprong": 0.035,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -160,7 +214,7 @@
           "klasse": "Terrain",
           "oppervlak": 357.7,
           "onderDek": 0.09,
-          "bovenDekOnderkant": 0.92,
+          "bovenDekOnderkant": 0.93,
           "actie": "verlagen"
         },
         {
@@ -168,19 +222,19 @@
           "klasse": "Forest",
           "oppervlak": 43.5,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.63,
+          "bovenDekOnderkant": 0.64,
           "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
         43.332,
-        43.473
+        43.471
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

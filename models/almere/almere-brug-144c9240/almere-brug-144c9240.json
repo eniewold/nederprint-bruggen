@@ -40,6 +40,82 @@
   "terrainCorrections": [
     {
       "centre": [
+        144188.826,
+        487628.71503
+      ],
+      "axis": [
+        -0.99845,
+        -0.05572
+      ],
+      "halfLength": 8.91745,
+      "halfWidth": 12.92874,
+      "height": 43.43461,
+      "gradient": [
+        -0.01064,
+        -0.00024
+      ],
+      "minLift": -0.27216,
+      "maxLift": 0.63853
+    },
+    {
+      "centre": [
+        144198.46039,
+        487618.80054
+      ],
+      "axis": [
+        -0.99845,
+        -0.05572
+      ],
+      "halfLength": 0.15206,
+      "halfWidth": 0.12489,
+      "height": 43.52857,
+      "gradient": [
+        -0.01064,
+        -0.00024
+      ],
+      "minLift": 0.56755,
+      "maxLift": 1.91704
+    },
+    {
+      "centre": [
+        144233.69066,
+        487631.37845
+      ],
+      "axis": [
+        0.99845,
+        0.05572
+      ],
+      "halfLength": 11.30154,
+      "halfWidth": 12.20065,
+      "height": 43.39149,
+      "gradient": [
+        -0.0124,
+        -0.0002
+      ],
+      "minLift": -0.46844,
+      "maxLift": 1.93353
+    },
+    {
+      "centre": [
+        144221.79919,
+        487640.61408
+      ],
+      "axis": [
+        0.99845,
+        0.05572
+      ],
+      "halfLength": 0.12015,
+      "halfWidth": 0.12081,
+      "height": 43.53031,
+      "gradient": [
+        -0.0124,
+        -0.0002
+      ],
+      "minLift": 0.25657,
+      "maxLift": 0.38088
+    },
+    {
+      "centre": [
         144209.97,
         487629.85
       ],
@@ -48,7 +124,7 @@
         -0.055723
       ],
       "halfLength": 9.91,
-      "halfWidth": 12.38,
+      "halfWidth": 11.13,
       "height": 42.254,
       "gradient": [
         0,
@@ -56,44 +132,6 @@
       ],
       "minLift": -1.99,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        144238.9,
-        487631.46
-      ],
-      "axis": [
-        0.998446,
-        0.055723
-      ],
-      "halfLength": 12,
-      "halfWidth": 13.88,
-      "height": 43.552,
-      "gradient": [
-        -0.00017,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        144181.04,
-        487628.23
-      ],
-      "axis": [
-        -0.998446,
-        -0.055723
-      ],
-      "halfLength": 12,
-      "halfWidth": 13.88,
-      "height": 43.554,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -148,7 +186,7 @@
         }
       ],
       "osm": {
-        "id": "way/438452134",
+        "id": "way/89877744",
         "tags": {
           "bridge": "yes",
           "description": "Weesp Aansl. - Lelystad Industrieterrein",
@@ -156,14 +194,20 @@
           "frequency": "0",
           "gauge": "1435",
           "layer": "1",
-          "maxspeed": "140",
+          "maxspeed": "40",
+          "name": "Flevolijn",
           "operator": "ProRail",
           "railway": "rail",
           "railway:atb": "yes",
+          "railway:atb-eg": "yes",
+          "railway:etcs": "no",
           "railway:maximum_current": "4000",
-          "railway:track_class": "D4",
           "ref": "135",
-          "usage": "main",
+          "ref:ProRailID": "2889178.0",
+          "ref:ProRailSpoortak": "135_237V_15.4",
+          "service": "siding",
+          "source": "ProRail",
+          "source:date": "2014-01-03",
           "voltage": "1500"
         }
       },
@@ -173,7 +217,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-144c9240 --plaats almere --punt 144210,487630 --startdek L0004.144c9240cb004a41a13126cb05874b2c --type ligger --naam almere-brug-144c9240",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -187,6 +231,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.74,
+            "dwars": 3.72,
+            "dip": 0.142,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.62,
+            "dwars": -3.63,
+            "dip": 0.122,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.52,
+            "dwars": -8.13,
+            "dip": 0.101,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -12.78,
+            "dwars": 7.72,
+            "dip": 0.123,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.24,
+            "dwars": 4.17,
+            "dip": 0.121,
+            "sprong": 0.029,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.44,
+            "dwars": -3.78,
+            "dip": 0.108,
+            "sprong": 0.029,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.46,
+            "dwars": -8.28,
+            "dip": 0.09,
+            "sprong": 0.028,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.09,
+            "dwars": 8.17,
+            "dip": 0.114,
+            "sprong": 0.028,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -207,6 +340,6 @@
       "geen FIS-brug binnen 35 m",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

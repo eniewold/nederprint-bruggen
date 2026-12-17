@@ -31,22 +31,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        261860.62,
-        471505.07
+        261863.36978,
+        471501.86668
       ],
       "axis": [
-        -0.989129,
-        0.147053
+        -0.98913,
+        0.14705
       ],
-      "halfLength": 3.08,
-      "halfWidth": 5.81,
-      "height": 87.582,
+      "halfLength": 0.17526,
+      "halfWidth": 3.12785,
+      "height": 87.55834,
       "gradient": [
-        0,
+        0.0147,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.41733,
+      "maxLift": 0.63783
     },
     {
       "centre": [
@@ -86,7 +86,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 260000,460000,280000,480000 --run nl-13_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map enschede-brug-5ab1a82c --plaats enschede --punt 261867,471504 --startdek L0004.5ab1a82c7ae34936ad3ef2c63d11fb24 --type ligger --naam enschede-brug-5ab1a82c",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -100,6 +100,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.9,
+            "dwars": -1.41,
+            "dip": 0.014,
+            "sprong": 0.059,
+            "dwarsverschil": 0.037,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3,
+            "dwars": -1.48,
+            "dip": 0.006,
+            "sprong": 0.17,
+            "dwarsverschil": 0.36,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6.2,
       "doorstekend": [
         {
@@ -118,8 +149,9 @@
     },
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "1 PDOK-vorm(en) door het dek: 1 verborgen, 0 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 1 verborgen, 0 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

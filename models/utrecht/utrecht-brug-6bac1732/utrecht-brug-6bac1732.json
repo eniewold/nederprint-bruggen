@@ -13,7 +13,7 @@
     0.120486
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 51.759,
+  "groundHeight": 51.745,
   "groundSamplePoints": [
     [
       -15.9,
@@ -30,41 +30,136 @@
   "terrainCorrections": [
     {
       "centre": [
-        132853.52,
-        456817.68
+        132815.94805,
+        456822.64827
       ],
       "axis": [
-        0.992715,
-        -0.120486
+        -0.99271,
+        0.12049
       ],
-      "halfLength": 12,
-      "halfWidth": 8.71,
-      "height": 51.999,
+      "halfLength": 6.48818,
+      "halfWidth": 5.44385,
+      "height": 51.71658,
       "gradient": [
-        0,
-        0
+        -0.02193,
+        -0.01256
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.3954,
+      "maxLift": 3.05244
     },
     {
       "centre": [
-        132798.13,
-        456824.4
+        132809.25626,
+        456829.72551
       ],
       "axis": [
-        -0.992715,
-        0.120486
+        -0.99271,
+        0.12049
       ],
-      "halfLength": 12,
-      "halfWidth": 8.71,
-      "height": 51.879,
+      "halfLength": 1.71109,
+      "halfWidth": 0.43919,
+      "height": 51.63032,
       "gradient": [
-        -0.01002,
-        0
+        -0.02193,
+        -0.01256
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.06036,
+      "maxLift": 0.42846
+    },
+    {
+      "centre": [
+        132819.75438,
+        456821.00428
+      ],
+      "axis": [
+        -0.99271,
+        0.12049
+      ],
+      "halfLength": 2.50807,
+      "halfWidth": 4.27262,
+      "height": 51.78905,
+      "gradient": [
+        -0.02193,
+        -0.01256
+      ],
+      "minLift": 4.43773,
+      "maxLift": 4.71135
+    },
+    {
+      "centre": [
+        132817.88268,
+        456825.43952
+      ],
+      "axis": [
+        -0.99271,
+        0.12049
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 51.78906,
+      "gradient": [
+        -0.02193,
+        -0.01256
+      ],
+      "minLift": 5.16379,
+      "maxLift": 5.28379
+    },
+    {
+      "centre": [
+        132841.02116,
+        456819.51111
+      ],
+      "axis": [
+        0.99271,
+        -0.12049
+      ],
+      "halfLength": 1.75141,
+      "halfWidth": 5.32245,
+      "height": 51.7938,
+      "gradient": [
+        -0.04,
+        -0.02336
+      ],
+      "minLift": 0.10006,
+      "maxLift": 5.15255
+    },
+    {
+      "centre": [
+        132836.13679,
+        456823.2266
+      ],
+      "axis": [
+        0.99271,
+        -0.12049
+      ],
+      "halfLength": 0.12629,
+      "halfWidth": 0.12403,
+      "height": 51.93324,
+      "gradient": [
+        -0.04,
+        -0.02336
+      ],
+      "minLift": 1.0379,
+      "maxLift": 2.843
+    },
+    {
+      "centre": [
+        132840.9088,
+        456824.93846
+      ],
+      "axis": [
+        0.99271,
+        -0.12049
+      ],
+      "halfLength": 0.53782,
+      "halfWidth": 0.12773,
+      "height": 51.69887,
+      "gradient": [
+        -0.04,
+        -0.02336
+      ],
+      "minLift": -0.05073,
+      "maxLift": 0.16705
     }
   ],
   "generated": {
@@ -120,7 +215,7 @@
       "naam": "Goudse lijn",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-6bac1732 --plaats utrecht --punt 132826,456821 --startdek L0004.6bac17324a1e4c48a5f16413f4338696 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -134,17 +229,71 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.15,
+            "dwars": -1.4,
+            "dip": 0.32,
+            "sprong": 0.033,
+            "dwarsverschil": 0.071,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -13.65,
+            "dwars": 2.89,
+            "dip": 0.224,
+            "sprong": 0.053,
+            "dwarsverschil": 0.307,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.25,
+            "dwars": -1.4,
+            "dip": 0.104,
+            "sprong": 0.032,
+            "dwarsverschil": 0.044,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.79,
+            "dwars": 2.91,
+            "dip": 0,
+            "sprong": 0.052,
+            "dwarsverschil": 0.063,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 4
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
-        51.999,
-        51.759
+        51.836,
+        51.745
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

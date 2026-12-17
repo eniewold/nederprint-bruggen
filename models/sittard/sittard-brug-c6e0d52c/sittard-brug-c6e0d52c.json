@@ -36,15 +36,53 @@
   "terrainCorrections": [
     {
       "centre": [
-        187644.1,
-        333363.18
+        187644.01954531932,
+        333374.44156059244
       ],
       "axis": [
         -0.007144,
         0.999974
       ],
-      "halfLength": 36.62,
+      "halfLength": 25.358146599341993,
       "halfWidth": 17.78,
+      "height": 98.494,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -2.14,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        187655.1684837917,
+        333337.9002937859
+      ],
+      "axis": [
+        -0.007144,
+        0.999974
+      ],
+      "halfLength": 11.261853400658005,
+      "halfWidth": 6.892391729802069,
+      "height": 98.494,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": -2.14,
+      "maxLift": -0.01
+    },
+    {
+      "centre": [
+        187632.8805186939,
+        333337.7410644233
+      ],
+      "axis": [
+        -0.007144,
+        0.999974
+      ],
+      "halfLength": 11.261853400658005,
+      "halfWidth": 6.379063670275022,
       "height": 98.494,
       "gradient": [
         0,
@@ -141,6 +179,7 @@
           "layer": "1",
           "loading_gauge": "TSI_GB",
           "maxspeed": "100",
+          "name": "Eggelspoel",
           "operator": "ProRail",
           "passenger_lines": "2",
           "railway": "rail",
@@ -150,8 +189,8 @@
           "railway:track_class": "D2",
           "railway:traffic_mode": "mixed",
           "ref": "064",
-          "ref:ProRailID": "2887209.0",
-          "ref:ProRailSpoortak": "504_13BR_17.1",
+          "ref:ProRailID": "2887199.0",
+          "ref:ProRailSpoortak": "504_13AV_17.0",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -166,7 +205,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,320000,200000,340000 --run nl-9_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map sittard-brug-c6e0d52c --plaats sittard --punt 187644,333363 --startdek G1883.c6e0d52ccf9d4090b8ffa7c889000e1c --type ligger --naam sittard-brug-c6e0d52c",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -180,12 +219,17 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "reden": "gemengd cluster, terreinverlaging begrensd bij spoor",
+        "beschermdeKant": -1
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.7c68ac3eadba4775b7811b6754a781f6",
           "klasse": "Forest",
-          "oppervlak": 371.1,
+          "oppervlak": 317.1,
           "onderDek": 0.01,
           "bovenDekOnderkant": 1.14,
           "actie": "verlagen"
@@ -193,7 +237,7 @@
         {
           "gmlId": "G1883.54abb08bb8e72e44e05301b51eac02c8",
           "klasse": "Forest",
-          "oppervlak": 967.3,
+          "oppervlak": 586.3,
           "onderDek": 0,
           "bovenDekOnderkant": 1.11,
           "actie": "verlagen"
@@ -201,7 +245,7 @@
         {
           "gmlId": "L0004.05535d0b05c14f8daae74e2a3bf14064",
           "klasse": "Forest",
-          "oppervlak": 427.8,
+          "oppervlak": 352.7,
           "onderDek": 0.01,
           "bovenDekOnderkant": 1.09,
           "actie": "verlagen"
@@ -241,7 +285,7 @@
         {
           "gmlId": "G1883.54abb08bb8e62e44e05301b51eac02c8",
           "klasse": "Road",
-          "oppervlak": 4048.3,
+          "oppervlak": 3727.4,
           "onderDek": 0,
           "bovenDekOnderkant": 0.71,
           "actie": "verlagen"
@@ -254,8 +298,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "8 PDOK-vorm(en) door het dek: 0 verborgen, 8 verlaagd"
+      "8 PDOK-vorm(en) door het dek: 0 verborgen, 8 verlaagd",
+      "spoorbrug controleren: gemengd cluster, terreinverlaging begrensd bij spoor"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

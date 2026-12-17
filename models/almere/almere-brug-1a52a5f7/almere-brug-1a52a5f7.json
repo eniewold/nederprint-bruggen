@@ -30,41 +30,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        144335.94,
-        487633.08
+        144366.85273,
+        487633.36755
       ],
       "axis": [
-        -0.999645,
-        -0.026628
+        0.99965,
+        0.02663
       ],
-      "halfLength": 6.59,
-      "halfWidth": 11.56,
-      "height": 43.56,
+      "halfLength": 11.3421,
+      "halfWidth": 9.3362,
+      "height": 43.34318,
       "gradient": [
-        0,
-        0
+        -0.0172,
+        -0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.25964,
+      "maxLift": 1.90085
     },
     {
       "centre": [
-        144362.29,
-        487633.78
+        144362.3646,
+        487643.17495
       ],
       "axis": [
-        0.999645,
-        0.026628
+        0.99965,
+        0.02663
       ],
-      "halfLength": 6.59,
-      "halfWidth": 11.56,
-      "height": 43.559,
+      "halfLength": 0.84637,
+      "halfWidth": 0.12767,
+      "height": 43.41581,
       "gradient": [
-        -0.00009,
-        0
+        -0.0172,
+        -0.00001
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.00431,
+      "maxLift": 0.15495
+    },
+    {
+      "centre": [
+        144333.78317,
+        487633.90802
+      ],
+      "axis": [
+        -0.99965,
+        -0.02663
+      ],
+      "halfLength": 8.83356,
+      "halfWidth": 10.62351,
+      "height": 43.43181,
+      "gradient": [
+        -0.01177,
+        0.00004
+      ],
+      "minLift": -0.07795,
+      "maxLift": 2.25562
     }
   ],
   "generated": {
@@ -102,8 +121,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "135",
-          "ref:ProRailID": "2889180.0",
-          "ref:ProRailSpoortak": "135_237V_15.4",
+          "ref:ProRailID": "2889183.0",
+          "ref:ProRailSpoortak": "135_241V_15.4",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -117,7 +136,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-1a52a5f7 --plaats almere --punt 144349,487633 --startdek L0004.1a52a5f73a484db6a7d0334e64a74ca8 --type ligger --naam Schipbeekpoort",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +150,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.56,
+            "dwars": 5.76,
+            "dip": 0.12,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -6.6,
+            "dwars": -5,
+            "dip": 0.1,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.56,
+            "dwars": 4.88,
+            "dip": 0.164,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.56,
+            "dwars": -5.1,
+            "dip": 0.141,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 13.2,
       "doorstekend": [],
       "opritHoogtes": [
@@ -141,6 +213,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

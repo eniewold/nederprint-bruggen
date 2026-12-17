@@ -37,41 +37,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        128303.67,
-        482898.33
+        127967.99037,
+        483089.80073
       ],
       "axis": [
-        0.887079,
-        -0.461618
+        -0.88708,
+        0.46162
       ],
-      "halfLength": 12,
-      "halfWidth": 22.79,
-      "height": 49.932,
-      "gradient": [
-        -0.00714,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        127950.35,
-        483082.19
-      ],
-      "axis": [
-        -0.887079,
-        0.461618
-      ],
-      "halfLength": 12,
-      "halfWidth": 22.79,
-      "height": 50.018,
+      "halfLength": 0.51155,
+      "halfWidth": 1.95013,
+      "height": 49.99406,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.09495,
+      "maxLift": 0.43136
+    },
+    {
+      "centre": [
+        127958.4828,
+        483094.10562
+      ],
+      "axis": [
+        -0.88708,
+        0.46162
+      ],
+      "halfLength": 10.15798,
+      "halfWidth": 7.77459,
+      "height": 49.82422,
+      "gradient": [
+        -0.01581,
+        0
+      ],
+      "minLift": -0.32481,
+      "maxLift": 0.30726
+    },
+    {
+      "centre": [
+        127969.37004,
+        483092.68826
+      ],
+      "axis": [
+        -0.88708,
+        0.46162
+      ],
+      "halfLength": 0.28306,
+      "halfWidth": 1.49998,
+      "height": 49.98726,
+      "gradient": [
+        -0.01581,
+        0
+      ],
+      "minLift": 0.07162,
+      "maxLift": 0.31317
+    },
+    {
+      "centre": [
+        128320.70473,
+        482904.75874
+      ],
+      "axis": [
+        0.88708,
+        -0.46162
+      ],
+      "halfLength": 24.774,
+      "halfWidth": 6.77228,
+      "height": 49.82294,
+      "gradient": [
+        0,
+        0
+      ],
+      "minLift": 4.66094,
+      "maxLift": 4.99061
     }
   ],
   "generated": {
@@ -107,7 +145,7 @@
         }
       ],
       "osm": {
-        "id": "way/632614635",
+        "id": "way/632614634",
         "tags": {
           "bridge": "yes",
           "description": "Diemen Aansl.",
@@ -118,15 +156,14 @@
           "loading_gauge": "TSI_GB",
           "maxspeed": "100",
           "operator": "ProRail",
-          "passenger_lines": "2",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "585",
-          "ref:ProRailID": "2890886.0",
-          "ref:ProRailSpoortak": "585_1165AL_8.4",
+          "ref:ProRailID": "2894322.0",
+          "ref:ProRailSpoortak": "585_1165BV_8.5",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -141,7 +178,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map diemen-brug-f9ca9ed9 --plaats diemen --punt 128127,482990 --startdek L0004.f9ca9ed997414f0ab960ab29636a6dc5 --type ligger --naam diemen-brug-f9ca9ed9",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -155,6 +192,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -186.77,
+            "dwars": -15.62,
+            "dip": 0.016,
+            "sprong": 0.174,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 186.79,
+            "dwars": -15.56,
+            "dip": 0.12,
+            "sprong": 0.176,
+            "dwarsverschil": 0.301,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -181,8 +253,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "2 PDOK-vorm(en) door het dek: 2 verborgen, 0 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 2 verborgen, 0 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

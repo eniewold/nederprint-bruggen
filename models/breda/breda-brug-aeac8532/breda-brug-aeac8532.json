@@ -30,41 +30,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        110875.8,
-        400650.49
+        110573.93367,
+        400686.1556
       ],
       "axis": [
-        0.994031,
-        -0.109096
+        -0.99403,
+        0.1091
       ],
-      "halfLength": 12,
-      "halfWidth": 8.24,
-      "height": 53.168,
+      "halfLength": 11.56025,
+      "halfWidth": 4.76703,
+      "height": 52.68517,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 3.80093,
+      "maxLift": 4.86758
+    },
+    {
+      "centre": [
+        110585.67772,
+        400685.94821
+      ],
+      "axis": [
+        -0.99403,
+        0.1091
+      ],
+      "halfLength": 0.12548,
+      "halfWidth": 0.12572,
+      "height": 53.15304,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 4.74517,
+      "maxLift": 4.87557
+    },
+    {
+      "centre": [
+        110890.79549,
+        400651.88734
+      ],
+      "axis": [
+        0.99403,
+        -0.1091
+      ],
+      "halfLength": 24.62136,
+      "halfWidth": 5.22457,
+      "height": 53.13772,
       "gradient": [
         0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 4.65444,
+      "maxLift": 5.67412
     },
     {
       "centre": [
-        110572.99,
-        400683.73
+        110864.01573,
+        400653.74065
       ],
       "axis": [
-        -0.994031,
-        0.109096
+        0.99403,
+        -0.1091
       ],
-      "halfLength": 12,
-      "halfWidth": 8.24,
-      "height": 53.168,
+      "halfLength": 0.17179,
+      "halfWidth": 2.27105,
+      "height": 53.13772,
       "gradient": [
-        -0.00006,
+        0,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 5.27149,
+      "maxLift": 5.85269
     }
   ],
   "generated": {
@@ -111,7 +149,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map breda-brug-aeac8532 --plaats breda --punt 110724,400667 --startdek L0004.aeac8532547248dea22cdfe7612b2f4b --type ligger --naam breda-brug-aeac8532",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -125,6 +163,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -140.24,
+            "dwars": -2.14,
+            "dip": 0,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 140.06,
+            "dwars": -1.78,
+            "dip": 0.192,
+            "sprong": 0.04,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -136,6 +209,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

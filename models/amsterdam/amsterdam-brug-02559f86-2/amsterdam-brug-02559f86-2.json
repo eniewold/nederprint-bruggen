@@ -30,6 +30,101 @@
   "terrainCorrections": [
     {
       "centre": [
+        125604.40512,
+        479413.55724
+      ],
+      "axis": [
+        0.48739,
+        -0.87319
+      ],
+      "halfLength": 10.78454,
+      "halfWidth": 5.62999,
+      "height": 47.57159,
+      "gradient": [
+        0.04,
+        0
+      ],
+      "minLift": -1.54706,
+      "maxLift": 0.44438
+    },
+    {
+      "centre": [
+        125599.4036,
+        479411.22211
+      ],
+      "axis": [
+        0.48739,
+        -0.87319
+      ],
+      "halfLength": 3.34663,
+      "halfWidth": 0.12881,
+      "height": 47.55565,
+      "gradient": [
+        0.04,
+        0
+      ],
+      "minLift": 0.613,
+      "maxLift": 0.9773
+    },
+    {
+      "centre": [
+        125597.44806,
+        479422.2612
+      ],
+      "axis": [
+        0.48739,
+        -0.87319
+      ],
+      "halfLength": 0.13581,
+      "halfWidth": 2.37505,
+      "height": 47.13195,
+      "gradient": [
+        0.04,
+        0
+      ],
+      "minLift": 0.42046,
+      "maxLift": 0.58562
+    },
+    {
+      "centre": [
+        125605.20144,
+        479423.87398
+      ],
+      "axis": [
+        0.48739,
+        -0.87319
+      ],
+      "halfLength": 0.12276,
+      "halfWidth": 0.12142,
+      "height": 47.22678,
+      "gradient": [
+        0.04,
+        0
+      ],
+      "minLift": -0.19745,
+      "maxLift": -0.07255
+    },
+    {
+      "centre": [
+        125606.33179,
+        479424.49119
+      ],
+      "axis": [
+        0.48739,
+        -0.87319
+      ],
+      "halfLength": 0.12464,
+      "halfWidth": 0.2618,
+      "height": 47.22726,
+      "gradient": [
+        0.04,
+        0
+      ],
+      "minLift": -0.21267,
+      "maxLift": -0.07995
+    },
+    {
+      "centre": [
         125577.87,
         479453.75
       ],
@@ -42,25 +137,6 @@
       "height": 47.157,
       "gradient": [
         -0.00014,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        125601.81,
-        479410.85
-      ],
-      "axis": [
-        0.487387,
-        -0.873186
-      ],
-      "halfLength": 12,
-      "halfWidth": 6.63,
-      "height": 47.159,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -114,7 +190,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,460000,140000,480000 --run nl-6_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-02559f86-2 --plaats amsterdam --punt 125590,479432 --startdek L0004.02559f86ffc73affe0630b29a8c01a39 --type ligger --naam amsterdam-brug-02559f86-2",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +204,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.56,
+            "dwars": 1.99,
+            "dip": 0.67,
+            "sprong": 5.115,
+            "dwarsverschil": 0.936,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.5,
+            "dwars": 1.99,
+            "dip": 0,
+            "sprong": 0.02,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 5
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -137,8 +244,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

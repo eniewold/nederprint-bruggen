@@ -30,6 +30,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        209899.20491,
+        523511.50178
+      ],
+      "axis": [
+        0.21452,
+        0.97672
+      ],
+      "halfLength": 10.40316,
+      "halfWidth": 7.88305,
+      "height": 44.31502,
+      "gradient": [
+        -0.00935,
+        0.00161
+      ],
+      "minLift": -0.0883,
+      "maxLift": 0.238
+    },
+    {
+      "centre": [
+        209890.72625,
+        523505.01441
+      ],
+      "axis": [
+        0.21452,
+        0.97672
+      ],
+      "halfLength": 0.12635,
+      "halfWidth": 0.1235,
+      "height": 44.40239,
+      "gradient": [
+        -0.00935,
+        0.00161
+      ],
+      "minLift": 0.60443,
+      "maxLift": 0.7352
+    },
+    {
+      "centre": [
+        209893.1944,
+        523486.56287
+      ],
+      "axis": [
+        -0.21452,
+        -0.97672
+      ],
+      "halfLength": 11.97953,
+      "halfWidth": 6.34364,
+      "height": 44.26735,
+      "gradient": [
+        -0.01262,
+        0.00216
+      ],
+      "minLift": -0.22208,
+      "maxLift": 1.11519
+    },
+    {
+      "centre": [
         209896.05,
         523499.8
       ],
@@ -37,8 +94,8 @@
         0.214521,
         0.976719
       ],
-      "halfLength": 2.16,
-      "halfWidth": 10.21,
+      "halfLength": 1.34,
+      "halfWidth": 8.21,
       "height": 43.128,
       "gradient": [
         0,
@@ -46,44 +103,6 @@
       ],
       "minLift": -2.2,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        209894.2,
-        523491.38
-      ],
-      "axis": [
-        -0.214521,
-        -0.976719
-      ],
-      "halfLength": 4.31,
-      "halfWidth": 11.71,
-      "height": 44.426,
-      "gradient": [
-        -0.00033,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        209897.9,
-        523508.23
-      ],
-      "axis": [
-        0.214521,
-        0.976719
-      ],
-      "halfLength": 4.31,
-      "halfWidth": 11.71,
-      "height": 44.428,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -104,7 +123,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,520000,220000,540000 --run nl-10_11 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map meppel-brug-388df289 --plaats meppel --punt 209896,523500 --startdek L0004.388df2890a4d426193e368d1aa86e390 --type ligger --naam meppel-brug-388df289",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,6 +137,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.32,
+            "dwars": 2.81,
+            "dip": 0.127,
+            "sprong": 0.031,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.58,
+            "dwars": 1.25,
+            "dip": 0.128,
+            "sprong": 0.031,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.95,
+            "dwars": -0.9,
+            "dip": 0.127,
+            "sprong": 0.031,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.32,
+            "dwars": -3.05,
+            "dip": 0.128,
+            "sprong": 0.031,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.34,
+            "dwars": 3.02,
+            "dip": 0.106,
+            "sprong": 0.263,
+            "dwarsverschil": 0.234,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.01,
+            "dwars": 1.1,
+            "dip": 0.109,
+            "sprong": 0.241,
+            "dwarsverschil": 0.214,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.7,
+            "dwars": -0.68,
+            "dip": 0.108,
+            "sprong": 0.221,
+            "dwarsverschil": 0.193,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.26,
+            "dwars": -3.21,
+            "dip": 0.103,
+            "sprong": 0.202,
+            "dwarsverschil": 0.174,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 8.6,
       "doorstekend": [
         {
@@ -162,6 +270,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "4 PDOK-vorm(en) door het dek: 0 verborgen, 4 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

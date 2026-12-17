@@ -30,6 +30,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        124582.85052,
+        501223.0171
+      ],
+      "axis": [
+        -0.88232,
+        -0.47065
+      ],
+      "halfLength": 12.73559,
+      "halfWidth": 6.00336,
+      "height": 44.49117,
+      "gradient": [
+        -0.0098,
+        0.0031
+      ],
+      "minLift": -0.07566,
+      "maxLift": 0.1782
+    },
+    {
+      "centre": [
+        124593.12296,
+        501233.15519
+      ],
+      "axis": [
+        -0.88232,
+        -0.47065
+      ],
+      "halfLength": 0.12373,
+      "halfWidth": 0.12024,
+      "height": 44.61402,
+      "gradient": [
+        -0.0098,
+        0.0031
+      ],
+      "minLift": 0.08081,
+      "maxLift": 0.2077
+    },
+    {
+      "centre": [
         124599.18,
         501231.83
       ],
@@ -38,7 +76,7 @@
         0.470647
       ],
       "halfLength": 3.91,
-      "halfWidth": 6.42,
+      "halfWidth": 5.67,
       "height": 43.339,
       "gradient": [
         0,
@@ -46,25 +84,6 @@
       ],
       "minLift": -1.82,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        124585.38,
-        501224.46
-      ],
-      "axis": [
-        -0.882322,
-        -0.470647
-      ],
-      "halfLength": 7.82,
-      "halfWidth": 7.92,
-      "height": 44.628,
-      "gradient": [
-        -0.00151,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -104,7 +123,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,500000,140000,520000 --run nl-6_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map purmerend-brug-a13e0d3d --plaats purmerend --punt 124599,501232 --startdek L0004.a13e0d3d272a4f82a8d563ef64264f54 --type ligger --naam purmerend-brug-a13e0d3d",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -118,6 +137,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.61,
+            "dwars": -2.08,
+            "dip": 0.043,
+            "sprong": 0.029,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -5.3,
+            "dwars": 2.05,
+            "dip": 0.014,
+            "sprong": 0.029,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.35,
+            "dwars": -1.99,
+            "dip": 0.045,
+            "sprong": 0.016,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.63,
+            "dwars": 2.11,
+            "dip": 0.047,
+            "sprong": 0.029,
+            "dwarsverschil": 0.02,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 15.6,
       "doorstekend": [
         {
@@ -138,6 +206,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -32,22 +32,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        139010.21,
-        484011.64
+        139011.88548,
+        484012.45886
       ],
       "axis": [
-        -0.266005,
-        -0.963972
+        -0.26601,
+        -0.96397
       ],
-      "halfLength": 12,
-      "halfWidth": 9.19,
-      "height": 44.181,
+      "halfLength": 11.3383,
+      "halfWidth": 5.50535,
+      "height": 44.36869,
       "gradient": [
-        -0.0006,
-        0
+        0.01719,
+        0.00249
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.18611,
+      "maxLift": 0.31457
+    },
+    {
+      "centre": [
+        139006.66223,
+        484016.50688
+      ],
+      "axis": [
+        -0.26601,
+        -0.96397
+      ],
+      "halfLength": 0.1228,
+      "halfWidth": 0.12029,
+      "height": 44.31024,
+      "gradient": [
+        0.01719,
+        0.00249
+      ],
+      "minLift": -0.16478,
+      "maxLift": -0.04115
+    },
+    {
+      "centre": [
+        139006.55387,
+        484019.22577
+      ],
+      "axis": [
+        -0.26601,
+        -0.96397
+      ],
+      "halfLength": 0.77698,
+      "halfWidth": 0.31188,
+      "height": 44.26361,
+      "gradient": [
+        0.01719,
+        0.00249
+      ],
+      "minLift": -0.19228,
+      "maxLift": -0.03714
+    },
+    {
+      "centre": [
+        139019.10094,
+        484023.45051
+      ],
+      "axis": [
+        -0.26601,
+        -0.96397
+      ],
+      "halfLength": 0.25439,
+      "halfWidth": 1.02481,
+      "height": 44.16358,
+      "gradient": [
+        0.01719,
+        0.00249
+      ],
+      "minLift": 0.20104,
+      "maxLift": 0.33285
     },
     {
       "centre": [
@@ -112,8 +169,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "135",
-          "ref:ProRailID": "2889152.0",
-          "ref:ProRailSpoortak": "541_143AL_2.3",
+          "ref:ProRailID": "2889155.0",
+          "ref:ProRailSpoortak": "135_143BV_2.4",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -128,7 +185,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-ddabbb2d --plaats almere --punt 139021,484052 --startdek L0004.ddabbb2d3d51401fb2990114c89914c2 --type ligger --naam Flevolijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -145,6 +202,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -28.51,
+            "dwars": -2.57,
+            "dip": 0,
+            "sprong": 0.064,
+            "dwarsverschil": 0.04,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -29.09,
+            "dwars": 1.47,
+            "dip": 0,
+            "sprong": 0.156,
+            "dwarsverschil": 0.093,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 29.15,
+            "dwars": -2.54,
+            "dip": 0,
+            "sprong": 0.503,
+            "dwarsverschil": 0.104,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 28.54,
+            "dwars": 1.51,
+            "dip": 0.339,
+            "sprong": 0.551,
+            "dwarsverschil": 0.104,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 4
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -153,8 +259,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

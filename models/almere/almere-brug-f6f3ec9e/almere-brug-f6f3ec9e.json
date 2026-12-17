@@ -34,41 +34,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        143229.69,
-        487422.87
+        143171.55838,
+        487414.38072
       ],
       "axis": [
-        0.971579,
-        0.236717
+        -0.97158,
+        -0.23672
       ],
-      "halfLength": 12,
-      "halfWidth": 12.06,
-      "height": 44.286,
+      "halfLength": 10.62105,
+      "halfWidth": 4.14262,
+      "height": 44.10985,
       "gradient": [
-        0,
+        -0.01435,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.18337,
+      "maxLift": 2.89593
     },
     {
       "centre": [
-        143171.38,
-        487408.67
+        143218.87625,
+        487425.98355
       ],
       "axis": [
-        -0.971579,
-        -0.236717
+        0.97158,
+        0.23672
       ],
-      "halfLength": 12,
-      "halfWidth": 12.06,
-      "height": 44.242,
+      "halfLength": 2.46943,
+      "halfWidth": 4.16082,
+      "height": 44.30398,
       "gradient": [
-        -0.00368,
+        0.01892,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.28918,
+      "maxLift": 2.39706
+    },
+    {
+      "centre": [
+        143231.60303,
+        487433.44939
+      ],
+      "axis": [
+        0.97158,
+        0.23672
+      ],
+      "halfLength": 5.04711,
+      "halfWidth": 0.12563,
+      "height": 44.5713,
+      "gradient": [
+        0.01892,
+        0
+      ],
+      "minLift": -0.22757,
+      "maxLift": 0.08102
     }
   ],
   "generated": {
@@ -110,24 +129,21 @@
           "layer": "1",
           "loading_gauge": "TSI_GB",
           "maxspeed": "80",
-          "name": "Landvoogdpoort",
           "operator": "ProRail",
-          "passenger_lines": "4",
           "railway": "rail",
           "railway:atb": "yes",
           "railway:atb-eg": "yes",
           "railway:atb-ng": "no",
           "railway:etcs": "no",
           "railway:maximum_current": "4000",
+          "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
-          "ref:ProRailID": "2889174.0",
-          "ref:ProRailSpoortak": "135_227L_14.8",
-          "service": "siding",
-          "source": "ProRail",
-          "source:date": "2014-01-03",
+          "ref": "135",
+          "usage": "main",
           "voltage": "1500",
           "bridge:structure": "beam",
-          "man_made": "bridge"
+          "man_made": "bridge",
+          "name": "Landvoogdpoort"
         }
       },
       "fis": null,
@@ -136,7 +152,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-brug-f6f3ec9e --plaats almere --punt 143201,487416 --startdek L0004.f6f3ec9e2572439c8bdb45f2f489f1b6 --type ligger --naam Landvoogdpoort",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -153,6 +169,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -17.96,
+            "dwars": -4.69,
+            "dip": 0.016,
+            "sprong": 0.02,
+            "dwarsverschil": 0.105,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.95,
+            "dwars": -4.64,
+            "dip": 0.056,
+            "sprong": 0.029,
+            "dwarsverschil": 0.018,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -163,6 +214,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

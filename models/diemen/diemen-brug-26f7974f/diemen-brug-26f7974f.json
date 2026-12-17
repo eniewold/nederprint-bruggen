@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        127742.53,
-        483279.86
+        127810.50061,
+        483218.20428
       ],
       "axis": [
-        -0.736126,
-        0.676845
+        0.73613,
+        -0.67684
       ],
-      "halfLength": 12,
-      "halfWidth": 8,
-      "height": 48.35,
+      "halfLength": 10.66687,
+      "halfWidth": 6.1904,
+      "height": 48.59358,
       "gradient": [
-        -0.02447,
+        -0.00227,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.10318,
+      "maxLift": 0.28166
     },
     {
       "centre": [
-        127811.32,
-        483216.6
+        127742.82812,
+        483279.88862
       ],
       "axis": [
-        0.736126,
-        -0.676845
+        -0.73613,
+        0.67684
       ],
-      "halfLength": 12,
-      "halfWidth": 8,
-      "height": 48.644,
+      "halfLength": 11.91447,
+      "halfWidth": 6.83246,
+      "height": 47.67295,
       "gradient": [
-        0,
+        -0.02929,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.19372,
+      "maxLift": 2.87532
     }
   ],
   "generated": {
@@ -82,23 +82,7 @@
         "id": "way/422956115",
         "tags": {
           "bridge": "viaduct",
-          "description": "Diemen Aansl.",
-          "electrified": "contact_line",
-          "frequency": "0",
-          "gauge": "1435",
           "layer": "1",
-          "maxspeed": "80",
-          "operator": "ProRail",
-          "railway": "rail",
-          "railway:atb": "yes",
-          "railway:maximum_current": "4000",
-          "ref": "585",
-          "ref:ProRailID": "2883863.0",
-          "ref:ProRailSpoortak": "585_1165AR_8.4",
-          "service": "crossover",
-          "source": "ProRail",
-          "source:date": "2014-01-03",
-          "voltage": "1500",
           "man_made": "bridge",
           "bridge:structure": "beam"
         }
@@ -109,7 +93,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map diemen-brug-26f7974f --plaats diemen --punt 127777,483248 --startdek L0004.26f7974fc54b404594a1bdd8b558efc7 --type ligger --naam diemen-brug-26f7974f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -123,6 +107,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -34.7,
+            "dwars": -1.99,
+            "dip": 0.178,
+            "sprong": 0.035,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 34.59,
+            "dwars": -2.01,
+            "dip": 0.11,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -134,6 +153,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

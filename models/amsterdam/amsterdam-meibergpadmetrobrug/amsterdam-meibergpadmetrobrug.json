@@ -30,22 +30,22 @@
   "terrainCorrections": [
     {
       "centre": [
-        125886.95,
-        478922.2
+        125892.0449,
+        478913.06865
       ],
       "axis": [
-        -0.484057,
-        0.875036
+        -0.48406,
+        0.87504
       ],
-      "halfLength": 10.5,
-      "halfWidth": 8.67,
-      "height": 47.281,
+      "halfLength": 0.12335,
+      "halfWidth": 2.50593,
+      "height": 47.25407,
       "gradient": [
-        0,
+        -0.04,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 1.68741,
+      "maxLift": 2.06074
     },
     {
       "centre": [
@@ -117,7 +117,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,460000,140000,480000 --run nl-6_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-meibergpadmetrobrug --plaats amsterdam --punt 125897,478904 --startdek L0004.3dcc7f0a11084f0cb5b7a3b0223bc03e --type ligger --naam Meibergpadmetrobrug",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +131,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -10.48,
+            "dwars": -0.55,
+            "dip": 0.02,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 10.49,
+            "dwars": -0.57,
+            "dip": 0.079,
+            "sprong": 0.089,
+            "dwarsverschil": 0.028,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 21,
       "doorstekend": [],
       "opritHoogtes": [
@@ -142,6 +173,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

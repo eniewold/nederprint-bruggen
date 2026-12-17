@@ -30,6 +30,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        234564.71185,
+        557125.25634
+      ],
+      "axis": [
+        -0.2222,
+        -0.975
+      ],
+      "halfLength": 8.72648,
+      "halfWidth": 8.69805,
+      "height": 51.72973,
+      "gradient": [
+        0.00141,
+        0.00014
+      ],
+      "minLift": -0.15907,
+      "maxLift": 0.09903
+    },
+    {
+      "centre": [
         234571.34,
         557160.76
       ],
@@ -42,25 +61,6 @@
       "height": 51.743,
       "gradient": [
         -0.00003,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        234562.65,
-        557122.63
-      ],
-      "axis": [
-        -0.222202,
-        -0.975001
-      ],
-      "halfLength": 9.78,
-      "halfWidth": 13.02,
-      "height": 51.744,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -113,7 +113,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,540000,240000,560000 --run nl-11_12 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map assen-brug-49a981ae --plaats assen --punt 234567,557142 --startdek L0004.49a981ae5eb94162ad5176293810e8d9 --type ligger --naam assen-brug-49a981ae",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -127,6 +127,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.67,
+            "dwars": -1.47,
+            "dip": 0.036,
+            "sprong": 0.062,
+            "dwarsverschil": 0.014,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.27,
+            "dwars": 4.32,
+            "dip": 0.04,
+            "sprong": 0.06,
+            "dwarsverschil": 0.035,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.01,
+            "dwars": -1.44,
+            "dip": 0.023,
+            "sprong": 0.025,
+            "dwarsverschil": 0.008,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.38,
+            "dwars": 5,
+            "dip": 0.023,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 19.6,
       "doorstekend": [],
       "opritHoogtes": [
@@ -137,6 +186,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

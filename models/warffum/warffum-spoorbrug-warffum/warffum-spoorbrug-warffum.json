@@ -30,22 +30,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        233078.06,
-        600608.81
+        233080.1424,
+        600609.46516
       ],
       "axis": [
-        -0.638097,
-        -0.769956
+        -0.6381,
+        -0.76996
       ],
-      "halfLength": 6.57,
-      "halfWidth": 3.21,
-      "height": 42.73,
+      "halfLength": 4.91211,
+      "halfWidth": 2.41264,
+      "height": 42.65368,
       "gradient": [
-        -0.00068,
+        -0.0116,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.08912,
+      "maxLift": 2.85705
+    },
+    {
+      "centre": [
+        233075.96713,
+        600606.06515
+      ],
+      "axis": [
+        -0.6381,
+        -0.76996
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 42.5924,
+      "gradient": [
+        -0.0116,
+        0
+      ],
+      "minLift": -0.48612,
+      "maxLift": -0.36612
+    },
+    {
+      "centre": [
+        233076.75209,
+        600604.55698
+      ],
+      "axis": [
+        -0.6381,
+        -0.76996
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 42.58474,
+      "gradient": [
+        -0.0116,
+        0
+      ],
+      "minLift": -0.4066,
+      "maxLift": -0.2866
+    },
+    {
+      "centre": [
+        233077.66017,
+        600612.10866
+      ],
+      "axis": [
+        -0.6381,
+        -0.76996
+      ],
+      "halfLength": 4.44663,
+      "halfWidth": 0.50868,
+      "height": 42.65892,
+      "gradient": [
+        -0.0116,
+        0
+      ],
+      "minLift": -0.28804,
+      "maxLift": 0.60437
+    },
+    {
+      "centre": [
+        233074.79096,
+        600607.31614
+      ],
+      "axis": [
+        -0.6381,
+        -0.76996
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 42.59487,
+      "gradient": [
+        -0.0116,
+        0
+      ],
+      "minLift": -0.36315,
+      "maxLift": -0.24315
     },
     {
       "centre": [
@@ -114,7 +190,7 @@
     "type": "ligger",
     "doorvaarthoogte": 3.3200000000000003,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 220000,600000,240000,620000 --run nl-11_15 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map warffum-spoorbrug-warffum --plaats warffum --punt 233086,600619 --startdek L0004.fe4c35efb6be45e498bfed9a0355cf8b --type ligger --naam \"Spoorbrug Warffum\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +207,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.55,
+            "dwars": -0.85,
+            "dip": 0.087,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.73,
+            "dwars": -0.86,
+            "dip": 0.112,
+            "sprong": 0.429,
+            "dwarsverschil": 0.781,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 5
+          }
+        ]
+      },
       "oprithelling": 13.1,
       "doorstekend": [],
       "opritHoogtes": [
@@ -139,8 +246,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

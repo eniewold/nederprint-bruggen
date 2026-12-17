@@ -30,41 +30,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        177083.78,
-        505357.37
+        177159.36083,
+        505342.31322
       ],
       "axis": [
-        -0.981397,
-        0.191988
+        0.9814,
+        -0.19199
       ],
-      "halfLength": 12,
-      "halfWidth": 8.46,
-      "height": 45.563,
+      "halfLength": 4.85457,
+      "halfWidth": 6.7419,
+      "height": 45.35561,
       "gradient": [
-        -0.0006,
-        0
+        -0.04,
+        0.00012
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.6474,
+      "maxLift": 1.96839
     },
     {
       "centre": [
-        177166.56,
-        505341.17
+        177152.91712,
+        505337.08783
       ],
       "axis": [
-        0.981397,
-        -0.191988
+        0.9814,
+        -0.19199
       ],
-      "halfLength": 12,
-      "halfWidth": 8.46,
-      "height": 45.57,
+      "halfLength": 0.12154,
+      "halfWidth": 0.3803,
+      "height": 45.56768,
       "gradient": [
-        0,
-        0
+        -0.04,
+        0.00012
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 1.69299,
+      "maxLift": 1.85095
+    },
+    {
+      "centre": [
+        177167.96672,
+        505347.52284
+      ],
+      "axis": [
+        0.9814,
+        -0.19199
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 45.0586,
+      "gradient": [
+        -0.04,
+        0.00012
+      ],
+      "minLift": 0.22519,
+      "maxLift": 0.34519
+    },
+    {
+      "centre": [
+        177091.97742,
+        505355.41912
+      ],
+      "axis": [
+        -0.9814,
+        0.19199
+      ],
+      "halfLength": 3.77145,
+      "halfWidth": 6.86849,
+      "height": 45.40157,
+      "gradient": [
+        -0.04,
+        0.00003
+      ],
+      "minLift": 0.64447,
+      "maxLift": 2.23765
     }
   ],
   "generated": {
@@ -79,7 +117,7 @@
         }
       ],
       "osm": {
-        "id": "way/426378882",
+        "id": "way/426378881",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -102,8 +140,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "161",
-          "ref:ProRailID": "2885219.0",
-          "ref:ProRailSpoortak": "161_2221V_9.4",
+          "ref:ProRailID": "2885221.0",
+          "ref:ProRailSpoortak": "161_2223V_9.4",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -122,7 +160,7 @@
     "type": "ligger",
     "doorvaarthoogte": 6.5,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,500000,180000,520000 --run nl-8_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map dronten-verkeersbrug-naast-hanzelijn-dronten-2 --plaats dronten --punt 177125,505349 --startdek L0004.155c71a15f6940b1bd302e802117ed37 --type ligger --naam \"Verkeersbrug naast Hanzelijn Dronten\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -139,6 +177,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -30.17,
+            "dwars": -2.17,
+            "dip": 0.297,
+            "sprong": 0.035,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -30.17,
+            "dwars": 2.08,
+            "dip": 0.31,
+            "sprong": 0.035,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 30.15,
+            "dwars": -2.14,
+            "dip": 0.324,
+            "sprong": 0.035,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 30.16,
+            "dwars": 2.11,
+            "dip": 0.357,
+            "sprong": 0.035,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -149,6 +240,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

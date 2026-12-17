@@ -37,11 +37,11 @@
         -0.136052,
         -0.990702
       ],
-      "halfLength": 29.4,
-      "halfWidth": 7.94,
-      "height": 43.93,
+      "halfLength": 23.46,
+      "halfWidth": 7.19,
+      "height": 43.50661748901407,
       "gradient": [
-        0,
+        0.012378257742126019,
         0
       ],
       "minLift": -2.03,
@@ -58,9 +58,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 9.44,
-      "height": 44.79,
+      "height": 44.183805686198085,
       "gradient": [
-        -0.03661,
+        -0.014228372731393435,
         0
       ],
       "minLift": 0.05,
@@ -77,9 +77,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 9.44,
-      "height": 45.23,
+      "height": 45.35717918680835,
       "gradient": [
-        0,
+        0.010520562088300581,
         0
       ],
       "minLift": 0.05,
@@ -136,7 +136,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,460000,120000,480000 --run nl-5_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map nieuw-vennep-brug-9d8b6307 --plaats nieuw-vennep --punt 103356,472126 --startdek L0004.9d8b630726b94dc1ad40d039946d3293 --type ligger --naam HSL-Zuid",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -150,12 +150,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -35.4,
+            "dwars": 2.67,
+            "dip": 0,
+            "sprong": 0.092,
+            "dwarsverschil": 0.081,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -24.54,
+            "dwars": -2.31,
+            "dip": 2.459,
+            "sprong": 1.809,
+            "dwarsverschil": 2.25,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 23.65,
+            "dwars": 2.75,
+            "dip": 1.025,
+            "sprong": 0.666,
+            "dwarsverschil": 0.724,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 35.39,
+            "dwars": -2.23,
+            "dip": 0.071,
+            "sprong": 0.171,
+            "dwarsverschil": 0.194,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.3b89acda47d77115e0630b29a8c0f1f0",
           "klasse": "Road",
-          "oppervlak": 3478.7,
+          "oppervlak": 1579.8,
           "onderDek": 0,
           "bovenDekOnderkant": 1.03,
           "actie": "verlagen"
@@ -163,8 +206,8 @@
         {
           "gmlId": "L0004.f8311d24fdc04c3c85322380cdd315d3",
           "klasse": "Forest",
-          "oppervlak": 10719.1,
-          "onderDek": 0.02,
+          "oppervlak": 6729.4,
+          "onderDek": 0.04,
           "bovenDekOnderkant": 0.29,
           "actie": "verlagen"
         }
@@ -177,8 +220,9 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -31,6 +31,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        104505.2104,
+        420658.38524
+      ],
+      "axis": [
+        0.49432,
+        0.86928
+      ],
+      "halfLength": 8.23002,
+      "halfWidth": 6.70129,
+      "height": 43.97715,
+      "gradient": [
+        -0.01245,
+        0.00008
+      ],
+      "minLift": -0.16701,
+      "maxLift": 0.33763
+    },
+    {
+      "centre": [
+        104491.37682,
+        420633.68261
+      ],
+      "axis": [
+        -0.49432,
+        -0.86928
+      ],
+      "halfLength": 11.64404,
+      "halfWidth": 6.63647,
+      "height": 44.00625,
+      "gradient": [
+        -0.00629,
+        0.00004
+      ],
+      "minLift": -0.14522,
+      "maxLift": 0.17575
+    },
+    {
+      "centre": [
         104498.86,
         420647.39
       ],
@@ -38,53 +76,15 @@
         0.494323,
         0.869279
       ],
-      "halfLength": 2.51,
-      "halfWidth": 6.22,
+      "halfLength": 2.5,
+      "halfWidth": 5.22,
       "height": 42.803,
       "gradient": [
         0,
         0
       ],
-      "minLift": -2.03,
+      "minLift": -2.01,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        104493.91,
-        420638.69
-      ],
-      "axis": [
-        -0.494323,
-        -0.869279
-      ],
-      "halfLength": 5.02,
-      "halfWidth": 7.72,
-      "height": 44.103,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        104503.84,
-        420656.15
-      ],
-      "axis": [
-        0.494323,
-        0.869279
-      ],
-      "halfLength": 5.02,
-      "halfWidth": 7.72,
-      "height": 44.1,
-      "gradient": [
-        -0.00055,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -110,7 +110,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,420000,120000,440000 --run nl-5_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map dordrecht-brug-b47c1459 --plaats dordrecht --punt 104499,420647 --startdek L0004.b47c1459a6314575b8a451e6ecb5d5dd --type ligger --naam dordrecht-brug-b47c1459",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -127,21 +127,74 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.19,
+            "dwars": -2.17,
+            "dip": 0.079,
+            "sprong": 0.158,
+            "dwarsverschil": 0.065,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -4.16,
+            "dwars": 1.98,
+            "dip": 0.046,
+            "sprong": 0.112,
+            "dwarsverschil": 0.085,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.56,
+            "dwars": -2.17,
+            "dip": 0.118,
+            "sprong": 0.28,
+            "dwarsverschil": 0.252,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.59,
+            "dwars": 1.98,
+            "dip": 0.095,
+            "sprong": 0.23,
+            "dwarsverschil": 0.046,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 10,
       "doorstekend": [
         {
           "gmlId": "L0004.c533655baa734d199a5f8d43a7d473f6",
           "klasse": "Forest",
-          "oppervlak": 7159.2,
-          "onderDek": 0.01,
-          "bovenDekOnderkant": 1.03,
+          "oppervlak": 404.8,
+          "onderDek": 0.04,
+          "bovenDekOnderkant": 1.01,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0004.997c13c822f3420498abee6857c16f9f",
           "klasse": "Forest",
-          "oppervlak": 2855.8,
-          "onderDek": 0.01,
+          "oppervlak": 537.5,
+          "onderDek": 0.03,
           "bovenDekOnderkant": 0.91,
           "actie": "verlagen"
         },
@@ -163,6 +216,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

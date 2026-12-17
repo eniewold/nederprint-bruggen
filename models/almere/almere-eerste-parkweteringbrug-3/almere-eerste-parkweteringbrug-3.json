@@ -30,41 +30,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        142577.52,
-        487246.76
+        142547.10452,
+        487235.88586
       ],
       "axis": [
-        0.942048,
-        0.335479
+        -0.94205,
+        -0.33548
       ],
-      "halfLength": 7.53,
-      "halfWidth": 8.59,
-      "height": 43.343,
+      "halfLength": 9.78199,
+      "halfWidth": 6.72066,
+      "height": 43.1968,
       "gradient": [
-        0,
-        0
+        -0.01247,
+        -0.00002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.16381,
+      "maxLift": 1.922
     },
     {
       "centre": [
-        142549.13,
-        487236.65
+        142581.4546,
+        487248.2763
       ],
       "axis": [
-        -0.942048,
-        -0.335479
+        0.94205,
+        0.33548
       ],
-      "halfLength": 7.53,
-      "halfWidth": 8.59,
-      "height": 43.343,
+      "halfLength": 12.06268,
+      "halfWidth": 6.67617,
+      "height": 43.16707,
       "gradient": [
-        -0.00003,
-        0
+        -0.01276,
+        -0.00013
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.29159,
+      "maxLift": 1.95133
+    },
+    {
+      "centre": [
+        142587.28325,
+        487243.17923
+      ],
+      "axis": [
+        0.94205,
+        0.33548
+      ],
+      "halfLength": 4.42663,
+      "halfWidth": 0.12239,
+      "height": 43.11972,
+      "gradient": [
+        -0.01276,
+        -0.00013
+      ],
+      "minLift": -0.0283,
+      "maxLift": 0.24943
     }
   ],
   "generated": {
@@ -102,8 +121,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "135",
-          "ref:ProRailID": "2889165.0",
-          "ref:ProRailSpoortak": "135_205BV_11.8",
+          "ref:ProRailID": "2889160.0",
+          "ref:ProRailSpoortak": "135_205AL_11.7",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -117,7 +136,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,480000,160000,500000 --run nl-7_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map almere-eerste-parkweteringbrug-3 --plaats almere --punt 142563,487242 --startdek L0004.f424d2b7def54207a968f0f1c34f608a --type ligger --naam \"Eerste Parkweteringbrug\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -131,6 +150,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -7.5,
+            "dwars": 1.92,
+            "dip": 0.079,
+            "sprong": 0.159,
+            "dwarsverschil": 0.131,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -7.46,
+            "dwars": -2.09,
+            "dip": 0.131,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.5,
+            "dwars": 1.96,
+            "dip": 0.075,
+            "sprong": 0.258,
+            "dwarsverschil": 0.23,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.51,
+            "dwars": -2.04,
+            "dip": 0.127,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 15.1,
       "doorstekend": [],
       "opritHoogtes": [
@@ -141,6 +213,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

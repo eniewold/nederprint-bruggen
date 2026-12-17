@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        104900.11566,
+        488604.40347
+      ],
+      "axis": [
+        0.93498,
+        -0.3547
+      ],
+      "halfLength": 10.83583,
+      "halfWidth": 8.69146,
+      "height": 46.44057,
+      "gradient": [
+        -0.01842,
+        -0.00012
+      ],
+      "minLift": -0.1135,
+      "maxLift": 0.29105
+    },
+    {
+      "centre": [
+        104874.41527,
+        488613.62836
+      ],
+      "axis": [
+        -0.93498,
+        0.3547
+      ],
+      "halfLength": 10.92743,
+      "halfWidth": 8.27765,
+      "height": 46.59819,
+      "gradient": [
+        -0.00361,
+        -0.00002
+      ],
+      "minLift": -0.15788,
+      "maxLift": 1.39964
+    },
+    {
+      "centre": [
         104887.18,
         488608.73
       ],
@@ -40,7 +78,7 @@
         -0.354705
       ],
       "halfLength": 1.52,
-      "halfWidth": 8.84,
+      "halfWidth": 8.09,
       "height": 45.362,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -2.31,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        104881.51,
-        488610.89
-      ],
-      "axis": [
-        -0.934978,
-        0.354705
-      ],
-      "halfLength": 3.03,
-      "halfWidth": 10.34,
-      "height": 46.662,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        104892.85,
-        488606.58
-      ],
-      "axis": [
-        0.934978,
-        -0.354705
-      ],
-      "halfLength": 3.03,
-      "halfWidth": 10.34,
-      "height": 46.647,
-      "gradient": [
-        -0.00478,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -114,7 +114,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map haarlem-brug-fc18b905 --plaats haarlem --punt 104887,488609 --startdek L0004.fc18b905a0b4452f93cd0608421017af --type ligger --naam haarlem-brug-fc18b905",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -128,6 +128,77 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 3,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -2.96,
+            "dwars": -3.85,
+            "dip": 0.136,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.98,
+            "dwars": 0.34,
+            "dip": 0.099,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -3.01,
+            "dwars": 4.35,
+            "dip": 0.08,
+            "sprong": 0.026,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.01,
+            "dwars": -3.83,
+            "dip": 0.139,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.98,
+            "dwars": 0.37,
+            "dip": 0.103,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 2.95,
+            "dwars": 4.38,
+            "dip": 0.086,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 6.1,
       "doorstekend": [
         {
@@ -155,6 +226,6 @@
     "waarschuwingen": [
       "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

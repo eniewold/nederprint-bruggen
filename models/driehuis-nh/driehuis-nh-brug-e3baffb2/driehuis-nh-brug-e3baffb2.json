@@ -30,41 +30,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        104165.22,
-        495298.44
+        104203.9663,
+        495327.76104
       ],
       "axis": [
-        -0.800349,
-        -0.599534
+        0.80035,
+        0.59953
       ],
-      "halfLength": 12,
-      "halfWidth": 5.4,
-      "height": 47.169,
+      "halfLength": 12.27064,
+      "halfWidth": 3.12889,
+      "height": 47.13544,
       "gradient": [
-        0,
+        -0.0008,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.15562,
+      "maxLift": 0.08184
     },
     {
       "centre": [
-        104205.3,
-        495328.47
+        104172.87165,
+        495303.89599
       ],
       "axis": [
-        0.800349,
-        0.599534
+        -0.80035,
+        -0.59953
       ],
-      "halfLength": 12,
-      "halfWidth": 5.4,
-      "height": 47.168,
+      "halfLength": 4.5995,
+      "halfWidth": 3.37355,
+      "height": 47.16241,
       "gradient": [
-        -0.00012,
+        0.0047,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.35263,
+      "maxLift": 3.12876
+    },
+    {
+      "centre": [
+        104162.16028,
+        495296.10449
+      ],
+      "axis": [
+        -0.80035,
+        -0.59953
+      ],
+      "halfLength": 3.20409,
+      "halfWidth": 2.87485,
+      "height": 47.2247,
+      "gradient": [
+        0.0047,
+        0
+      ],
+      "minLift": -0.34517,
+      "maxLift": 0.37383
     }
   ],
   "generated": {
@@ -92,7 +111,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,480000,120000,500000 --run nl-5_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map driehuis-nh-brug-e3baffb2 --plaats driehuis-nh --punt 104185,495313 --startdek L0004.e3baffb231d042f5b768ba192c8d7efd --type ligger --naam driehuis-nh-brug-e3baffb2",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -106,6 +125,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -11.83,
+            "dwars": 0.67,
+            "dip": 0.017,
+            "sprong": 0.024,
+            "dwarsverschil": 0.026,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.22,
+            "dwars": 0.66,
+            "dip": 0.026,
+            "sprong": 0.026,
+            "dwarsverschil": 0.025,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -117,6 +171,6 @@
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

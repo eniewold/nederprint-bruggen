@@ -30,22 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        195439.42,
-        469148.47
+        195428.94644,
+        469142.99242
       ],
       "axis": [
-        0.999061,
-        -0.043331
+        0.99906,
+        -0.04333
       ],
-      "halfLength": 12,
-      "halfWidth": 8.19,
-      "height": 60.104,
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 60.09968,
       "gradient": [
-        -0.00215,
-        0
+        -0.00299,
+        -0.00129
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.17154,
+      "maxLift": -0.05154
+    },
+    {
+      "centre": [
+        195423.12387,
+        469153.48775
+      ],
+      "axis": [
+        0.99906,
+        -0.04333
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 60.10525,
+      "gradient": [
+        -0.00299,
+        -0.00129
+      ],
+      "minLift": 0.1827,
+      "maxLift": 0.3027
     },
     {
       "centre": [
@@ -112,7 +131,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,460000,200000,480000 --run nl-9_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map apeldoorn-brug-84f1f66f --plaats apeldoorn --punt 195409,469150 --startdek L0004.84f1f66fc9534aa89fa322016509c592 --type ligger --naam apeldoorn-brug-84f1f66f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -126,6 +145,55 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -14.43,
+            "dwars": -2.02,
+            "dip": 0,
+            "sprong": 0.014,
+            "dwarsverschil": 0.013,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -16.15,
+            "dwars": 1.98,
+            "dip": 0,
+            "sprong": 0.023,
+            "dwarsverschil": 0.022,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.21,
+            "dwars": -2.12,
+            "dip": 0,
+            "sprong": 0.164,
+            "dwarsverschil": 0.188,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.47,
+            "dwars": 1.92,
+            "dip": 0,
+            "sprong": 0.351,
+            "dwarsverschil": 0.376,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -135,8 +203,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
+      "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

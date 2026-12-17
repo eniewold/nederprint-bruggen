@@ -45,9 +45,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 29.8,
-      "height": 52.227,
+      "height": 51.40530885886925,
       "gradient": [
-        -0.0599,
+        -0.008333650106811715,
         0
       ],
       "minLift": 0.05,
@@ -64,9 +64,9 @@
       ],
       "halfLength": 12,
       "halfWidth": 29.8,
-      "height": 52.946,
+      "height": 52.86042643414615,
       "gradient": [
-        0,
+        -0.006507748661323494,
         0
       ],
       "minLift": 0.05,
@@ -146,20 +146,102 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map amsterdam-brug-6bbf3802 --plaats amsterdam --punt 122318,482402 --startdek L0004.6bbf38024aeb4d059999549bd317cda5 --type ligger --naam \"Zuidelijke Ringspoorbaan\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
       "dekLengte": 542.1,
       "dekBreedte": 55.6,
       "brugLengte": 542.1,
-      "water": null,
+      "water": [
+        -234.9,
+        -229.4
+      ],
       "portaalhoogte": 50,
       "opritafstand": [
         0,
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -270.91,
+            "dwars": -5.32,
+            "dip": 0.154,
+            "sprong": 0.316,
+            "dwarsverschil": 0.086,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -270.83,
+            "dwars": 6.96,
+            "dip": 0,
+            "sprong": 0.593,
+            "dwarsverschil": 0.058,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -270.88,
+            "dwars": -1.28,
+            "dip": 0.246,
+            "sprong": 0.465,
+            "dwarsverschil": 0.086,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -270.8,
+            "dwars": 11.47,
+            "dip": 0.029,
+            "sprong": 0.468,
+            "dwarsverschil": 0.085,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 270.89,
+            "dwars": -5.38,
+            "dip": 0.019,
+            "sprong": 1.385,
+            "dwarsverschil": 0.244,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 267.86,
+            "dwars": 6.8,
+            "dip": 0.271,
+            "sprong": 0.293,
+            "dwarsverschil": 0.097,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 271.04,
+            "dwars": -1.35,
+            "dip": 0.005,
+            "sprong": 0.834,
+            "dwarsverschil": 0.239,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 267.96,
+            "dwars": 11.3,
+            "dip": 0.098,
+            "sprong": 0.111,
+            "dwarsverschil": 0.097,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -168,8 +250,9 @@
       ]
     },
     "waarschuwingen": [
-      "geen FIS-brug binnen 35 m"
+      "geen FIS-brug binnen 35 m",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

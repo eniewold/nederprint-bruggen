@@ -13,7 +13,7 @@
     -0.127983
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 44.674,
+  "groundHeight": 44.684,
   "groundSamplePoints": [
     [
       -15.77,
@@ -33,6 +33,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        126517.28716,
+        457602.87017
+      ],
+      "axis": [
+        -0.99178,
+        0.12798
+      ],
+      "halfLength": 15.16671,
+      "halfWidth": 13.30772,
+      "height": 44.6491,
+      "gradient": [
+        -0.00712,
+        0.00365
+      ],
+      "minLift": -0.16516,
+      "maxLift": 0.15378
+    },
+    {
+      "centre": [
         126533.6,
         457599.81
       ],
@@ -40,38 +59,19 @@
         0.991776,
         -0.127983
       ],
-      "halfLength": 9.76,
-      "halfWidth": 19.57,
-      "height": 43.431,
+      "halfLength": 3.86,
+      "halfWidth": 7.32,
+      "height": 43.441,
       "gradient": [
         0,
         0
       ],
-      "minLift": -3.26,
+      "minLift": -3.25,
       "maxLift": -0.01
     },
     {
       "centre": [
-        126506.05,
-        457603.36
-      ],
-      "axis": [
-        -0.991776,
-        0.127983
-      ],
-      "halfLength": 12,
-      "halfWidth": 21.07,
-      "height": 44.702,
-      "gradient": [
-        -0.00239,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        126561.12,
+        126561.13,
         457596.26
       ],
       "axis": [
@@ -80,7 +80,7 @@
       ],
       "halfLength": 12,
       "halfWidth": 21.07,
-      "height": 44.731,
+      "height": 44.741,
       "gradient": [
         0,
         0
@@ -110,7 +110,7 @@
       "naam": "harmelen-brug-a9d51663",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map harmelen-brug-a9d51663 --plaats harmelen --punt 126534,457600 --startdek L0004.a9d51663fd784141ae0332d712262161 --type ligger --naam harmelen-brug-a9d51663",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -124,6 +124,91 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.11,
+            "dwars": 3.09,
+            "dip": 0.035,
+            "sprong": 0.027,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -11.86,
+            "dwars": -8.13,
+            "dip": 0.003,
+            "sprong": 0.027,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.33,
+            "dwars": -1.24,
+            "dip": 0.003,
+            "sprong": 0.027,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -2.5,
+            "dwars": 10.12,
+            "dip": 0.071,
+            "sprong": 0.027,
+            "dwarsverschil": 0.031,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 9.31,
+            "dwars": 3.1,
+            "dip": 0,
+            "sprong": 0.569,
+            "dwarsverschil": 0.756,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.59,
+            "dwars": -8.13,
+            "dip": 0,
+            "sprong": 0.57,
+            "dwarsverschil": 0.467,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 7.11,
+            "dwars": -1.24,
+            "dip": 0,
+            "sprong": 0.651,
+            "dwarsverschil": 0.726,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.89,
+            "dwars": 10.13,
+            "dip": 0.05,
+            "sprong": 0.183,
+            "dwarsverschil": 0.276,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -139,7 +224,7 @@
           "klasse": "Road",
           "oppervlak": 107.8,
           "onderDek": 0.69,
-          "bovenDekOnderkant": 2.26,
+          "bovenDekOnderkant": 2.25,
           "actie": "verlagen"
         },
         {
@@ -147,7 +232,7 @@
           "klasse": "Road",
           "oppervlak": 238.3,
           "onderDek": 0.88,
-          "bovenDekOnderkant": 1.77,
+          "bovenDekOnderkant": 1.76,
           "actie": "verbergen"
         },
         {
@@ -155,7 +240,7 @@
           "klasse": "Separation",
           "oppervlak": 1,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.41,
+          "bovenDekOnderkant": 1.4,
           "actie": "verlagen"
         },
         {
@@ -163,7 +248,7 @@
           "klasse": "Separation",
           "oppervlak": 1.4,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.32,
+          "bovenDekOnderkant": 1.31,
           "actie": "verlagen"
         },
         {
@@ -171,7 +256,7 @@
           "klasse": "Terrain",
           "oppervlak": 55,
           "onderDek": 0.93,
-          "bovenDekOnderkant": 1.3,
+          "bovenDekOnderkant": 1.29,
           "actie": "verbergen"
         },
         {
@@ -179,7 +264,7 @@
           "klasse": "Forest",
           "oppervlak": 472.6,
           "onderDek": 0,
-          "bovenDekOnderkant": 1.22,
+          "bovenDekOnderkant": 1.21,
           "actie": "verlagen"
         },
         {
@@ -187,20 +272,21 @@
           "klasse": "Separation",
           "oppervlak": 1.1,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.72,
+          "bovenDekOnderkant": 0.71,
           "actie": "verlagen"
         }
       ],
       "opritHoogtes": [
-        44.674,
-        44.731
+        44.684,
+        44.741
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
-      "8 PDOK-vorm(en) door het dek: 3 verborgen, 5 verlaagd"
+      "8 PDOK-vorm(en) door het dek: 3 verborgen, 5 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

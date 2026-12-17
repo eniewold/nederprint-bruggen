@@ -33,41 +33,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        142751.45,
-        441886.9
+        143116.28878,
+        441270.31658
       ],
       "axis": [
-        -0.510417,
-        0.859927
+        0.51042,
+        -0.85993
       ],
-      "halfLength": 12,
-      "halfWidth": 9.28,
-      "height": 58.283,
+      "halfLength": 12.13603,
+      "halfWidth": 6.78184,
+      "height": 60.34397,
       "gradient": [
-        -0.18999,
-        0
+        -0.0167,
+        0.00018
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.23151,
+      "maxLift": 0.80895
     },
     {
       "centre": [
-        143117.22,
-        441270.66
+        142756.62873,
+        441876.33473
       ],
       "axis": [
-        0.510417,
-        -0.859927
+        -0.51042,
+        0.85993
       ],
-      "halfLength": 12,
-      "halfWidth": 9.28,
-      "height": 60.563,
+      "halfLength": 0.43389,
+      "halfWidth": 5.91015,
+      "height": 55.97142,
       "gradient": [
-        0,
-        0
+        -0.00897,
+        -0.00006
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.08107,
+      "maxLift": 1.9406
+    },
+    {
+      "centre": [
+        142753.06124,
+        441888.57231
+      ],
+      "axis": [
+        -0.51042,
+        0.85993
+      ],
+      "halfLength": 2.4796,
+      "halfWidth": 2.92205,
+      "height": 55.86092,
+      "gradient": [
+        -0.00897,
+        -0.00006
+      ],
+      "minLift": -0.20503,
+      "maxLift": 0.07071
     }
   ],
   "generated": {
@@ -96,32 +115,10 @@
       "osm": {
         "id": "way/500272601",
         "tags": {
-          "axle_load": "22.5",
           "bridge": "viaduct",
           "bridge:material": "steel",
-          "bridge:name": "Kuilenburgse spoorbrug",
           "bridge:structure": "beam",
-          "description": "Lunetten - Geldermalsen",
-          "electrified": "contact_line",
-          "frequency": "0",
-          "gauge": "1435",
           "layer": "1",
-          "loading_gauge": "TSI_GB",
-          "maxspeed": "130",
-          "operator": "ProRail",
-          "passenger_lines": "2",
-          "railway": "rail",
-          "railway:atb": "yes",
-          "railway:maximum_current": "4000",
-          "railway:track_class": "D4",
-          "railway:traffic_mode": "mixed",
-          "ref": "117",
-          "ref:ProRailID": "2887510.0",
-          "ref:ProRailSpoortak": "117_1BV_15.5",
-          "source": "ProRail",
-          "source:date": "2014-01-03",
-          "usage": "main",
-          "voltage": "1500",
           "man_made": "bridge",
           "name": "Kuilenburgse spoorbrug",
           "start_date": "1983",
@@ -135,7 +132,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 140000,440000,160000,460000 --run nl-7_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map schalkwijk-kuilenburgse-spoorbrug --plaats schalkwijk --punt 142934,441579 --startdek L0004.3393bdd7958b42bc87d014025576d0b0 --type ligger --naam \"Kuilenburgse spoorbrug\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -143,7 +140,7 @@
       "dekBreedte": 14.6,
       "brugLengte": 692.6,
       "water": [
-        172.2,
+        -263.8,
         311.2
       ],
       "portaalhoogte": 13.1,
@@ -152,6 +149,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -346.25,
+            "dwars": -2.5,
+            "dip": 0.03,
+            "sprong": 0.03,
+            "dwarsverschil": 0.024,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -346.28,
+            "dwars": 1.51,
+            "dip": 0.02,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 346.22,
+            "dwars": -2.5,
+            "dip": 0.089,
+            "sprong": 0.032,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 346.26,
+            "dwars": 1.51,
+            "dip": 0.091,
+            "sprong": 0.032,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -162,6 +212,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

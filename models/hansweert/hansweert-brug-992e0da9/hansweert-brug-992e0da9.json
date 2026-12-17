@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        60107.1503,
+        387624.48325
+      ],
+      "axis": [
+        -0.99527,
+        0.09711
+      ],
+      "halfLength": 10.55036,
+      "halfWidth": 6.98894,
+      "height": 49.09915,
+      "gradient": [
+        -0.01059,
+        0.00004
+      ],
+      "minLift": -0.18923,
+      "maxLift": 0.34927
+    },
+    {
+      "centre": [
+        60154.92291,
+        387620.06628
+      ],
+      "axis": [
+        0.99527,
+        -0.09711
+      ],
+      "halfLength": 10.77246,
+      "halfWidth": 6.82961,
+      "height": 48.94309,
+      "gradient": [
+        -0.02475,
+        -0.00002
+      ],
+      "minLift": -0.16864,
+      "maxLift": 0.42293
+    },
+    {
+      "centre": [
         60130.9,
         387622.96
       ],
@@ -40,52 +78,14 @@
         0.097112
       ],
       "halfLength": 7.49,
-      "halfWidth": 7.18,
+      "halfWidth": 6.43,
       "height": 47.933,
       "gradient": [
         0,
         0
       ],
-      "minLift": -1.2,
+      "minLift": -1.29,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        60156.28,
-        387620.49
-      ],
-      "axis": [
-        0.995273,
-        -0.097112
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.68,
-      "height": 49.174,
-      "gradient": [
-        -0.00499,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        60105.54,
-        387625.44
-      ],
-      "axis": [
-        -0.995273,
-        0.097112
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.68,
-      "height": 49.233,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -144,7 +144,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 60000,380000,80000,400000 --run nl-3_4 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map hansweert-brug-992e0da9 --plaats hansweert --punt 60131,387623 --startdek L0004.992e0da9ad78422894ddb3d7a309025c --type ligger --naam \"Zeeuwse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -158,14 +158,67 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -13.47,
+            "dwars": 2.38,
+            "dip": 0.033,
+            "sprong": 0.031,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -13.46,
+            "dwars": -1.61,
+            "dip": 0.069,
+            "sprong": 0.031,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.47,
+            "dwars": 2.45,
+            "dip": 0.113,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 13.45,
+            "dwars": -1.55,
+            "dip": 0.14,
+            "sprong": 0.028,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.124ce5c7560a4f43aa0b3c393e7f2cf3",
           "klasse": "Forest",
-          "oppervlak": 12299.3,
+          "oppervlak": 2845.4,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.2,
+          "bovenDekOnderkant": 0.29,
           "actie": "verlagen"
         }
       ],
@@ -178,6 +231,6 @@
       "geen FIS-brug binnen 35 m",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

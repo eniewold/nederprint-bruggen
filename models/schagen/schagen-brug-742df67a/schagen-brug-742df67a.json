@@ -32,6 +32,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        115719.82478,
+        533624.24624
+      ],
+      "axis": [
+        -0.04855,
+        0.99882
+      ],
+      "halfLength": 6.85644,
+      "halfWidth": 4.82353,
+      "height": 43.28632,
+      "gradient": [
+        0.00206,
+        0
+      ],
+      "minLift": -0.30549,
+      "maxLift": 0.20256
+    },
+    {
+      "centre": [
         115720.03,
         533612.36
       ],
@@ -40,7 +59,7 @@
         -0.998821
       ],
       "halfLength": 2.92,
-      "halfWidth": 4.26,
+      "halfWidth": 3.51,
       "height": 41.998,
       "gradient": [
         0,
@@ -48,25 +67,6 @@
       ],
       "minLift": -2.2,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        115719.47,
-        533624.02
-      ],
-      "axis": [
-        -0.048554,
-        0.998821
-      ],
-      "halfLength": 5.84,
-      "halfWidth": 5.64,
-      "height": 43.298,
-      "gradient": [
-        -0.00001,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     },
     {
       "centre": [
@@ -139,7 +139,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,520000,120000,540000 --run nl-5_11 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map schagen-brug-742df67a --plaats schagen --punt 115720,533612 --startdek L0004.742df67a876e40af86baaa3ccdbc829f --type ligger --naam schagen-brug-742df67a",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -156,6 +156,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.49,
+            "dwars": 0.04,
+            "dip": 0.021,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.69,
+            "dwars": 0.03,
+            "dip": 0,
+            "sprong": 0.334,
+            "dwarsverschil": 0.052,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 11.7,
       "doorstekend": [
         {
@@ -173,8 +204,9 @@
       ]
     },
     "waarschuwingen": [
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

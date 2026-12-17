@@ -34,6 +34,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        104527.22871,
+        413035.86296
+      ],
+      "axis": [
+        -0.03865,
+        0.99925
+      ],
+      "halfLength": 0.1579,
+      "halfWidth": 3.1553,
+      "height": 43.77669,
+      "gradient": [
+        0.01015,
+        0
+      ],
+      "minLift": -0.3614,
+      "maxLift": -0.13045
+    },
+    {
+      "centre": [
         104527.5,
         413026.9
       ],
@@ -42,7 +61,7 @@
         0.999253
       ],
       "halfLength": 4.47,
-      "halfWidth": 3.59,
+      "halfWidth": 2.84,
       "height": 42.501,
       "gradient": [
         0,
@@ -65,25 +84,6 @@
       "height": 43.799,
       "gradient": [
         -0.00024,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        104526.81,
-        413044.77
-      ],
-      "axis": [
-        -0.038653,
-        0.999253
-      ],
-      "halfLength": 8.94,
-      "halfWidth": 4.64,
-      "height": 43.801,
-      "gradient": [
-        0,
         0
       ],
       "minLift": 0.05,
@@ -150,7 +150,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,400000,120000,420000 --run nl-5_5 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map zevenbergschen-hoek-brug-05523674 --plaats zevenbergschen-hoek --punt 104528,413027 --startdek L0004.05523674fc6b475691983b8eecb961d1 --type ligger --naam \"Havenspoorlijn Moerdijk\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -167,12 +167,43 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.91,
+            "dwars": 0.31,
+            "dip": 0,
+            "sprong": 0.326,
+            "dwarsverschil": 0.076,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.92,
+            "dwars": 0.31,
+            "dip": 0.018,
+            "sprong": 0.024,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 17.9,
       "doorstekend": [
         {
           "gmlId": "G1709.2613417bb74e6803e05332a1e90a7128",
           "klasse": "Forest",
-          "oppervlak": 5068.2,
+          "oppervlak": 1732.7,
           "onderDek": 0,
           "bovenDekOnderkant": 1.08,
           "actie": "verlagen"
@@ -180,8 +211,8 @@
         {
           "gmlId": "G1709.813544ac7f5d6376e05332a1e90a7a68",
           "klasse": "Terrain",
-          "oppervlak": 1443.8,
-          "onderDek": 0.02,
+          "oppervlak": 223.6,
+          "onderDek": 0.05,
           "bovenDekOnderkant": 0.55,
           "actie": "verlagen"
         }
@@ -192,8 +223,9 @@
       ]
     },
     "waarschuwingen": [
-      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd"
+      "2 PDOK-vorm(en) door het dek: 0 verborgen, 2 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

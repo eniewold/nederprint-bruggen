@@ -33,6 +33,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        136291.87666,
+        457670.88216
+      ],
+      "axis": [
+        -0.83227,
+        -0.55436
+      ],
+      "halfLength": 10.44954,
+      "halfWidth": 11.59203,
+      "height": 48.27712,
+      "gradient": [
+        -0.01597,
+        -0.00012
+      ],
+      "minLift": -0.1764,
+      "maxLift": 2.40245
+    },
+    {
+      "centre": [
+        136284.87701,
+        457680.42687
+      ],
+      "axis": [
+        -0.83227,
+        -0.55436
+      ],
+      "halfLength": 6.55543,
+      "halfWidth": 0.28084,
+      "height": 48.27005,
+      "gradient": [
+        -0.01597,
+        -0.00012
+      ],
+      "minLift": -0.337,
+      "maxLift": 0.05691
+    },
+    {
+      "centre": [
+        136333.05537,
+        457699.85165
+      ],
+      "axis": [
+        0.83227,
+        0.55436
+      ],
+      "halfLength": 10.55777,
+      "halfWidth": 11.69552,
+      "height": 48.23776,
+      "gradient": [
+        -0.0198,
+        0.00031
+      ],
+      "minLift": -0.15069,
+      "maxLift": 3.54475
+    },
+    {
+      "centre": [
         136334,
         457701.92
       ],
@@ -104,7 +161,7 @@
           "gauge": "1435",
           "layer": "1",
           "loading_gauge": "TSI_GB",
-          "maxspeed": "100",
+          "maxspeed": "130",
           "operator": "ProRail",
           "passenger_lines": "4",
           "railway": "rail",
@@ -112,8 +169,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "ref": "094",
-          "ref:ProRailID": "2887950.0",
-          "ref:ProRailSpoortak": "094_1091BL_2.7",
+          "ref:ProRailID": "2887949.0",
+          "ref:ProRailSpoortak": "094_1091AV_2.5",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -131,7 +188,7 @@
       "naam": "utrecht-brug-67755e24",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 126435,448710,141834,461610 --run utrecht-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map utrecht-brug-67755e24 --plaats utrecht --punt 136312,457687 --startdek L0004.67755e245c7848628f28e792f6755163 --type ligger --naam utrecht-brug-67755e24",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -145,6 +202,95 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 4,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -14.68,
+            "dwars": 8.28,
+            "dip": 0.031,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -14.74,
+            "dwars": 4.28,
+            "dip": 0.056,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -14.9,
+            "dwars": -5.72,
+            "dip": 0.068,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -14.84,
+            "dwars": -1.72,
+            "dip": 0.042,
+            "sprong": 0.03,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.95,
+            "dwars": 8.34,
+            "dip": 0.157,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.98,
+            "dwars": 4.34,
+            "dip": 0.187,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.06,
+            "dwars": -5.67,
+            "dip": 0.193,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 15.03,
+            "dwars": -1.67,
+            "dip": 0.168,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 2
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -155,6 +301,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

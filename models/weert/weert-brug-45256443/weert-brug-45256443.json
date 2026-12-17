@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        176104.36284,
+        362289.56715
+      ],
+      "axis": [
+        -0.99682,
+        0.07974
+      ],
+      "halfLength": 10.38987,
+      "halfWidth": 13.20938,
+      "height": 82.41061,
+      "gradient": [
+        -0.02983,
+        -0.01583
+      ],
+      "minLift": -0.24644,
+      "maxLift": 0.38183
+    },
+    {
+      "centre": [
+        176141.948,
+        362286.96493
+      ],
+      "axis": [
+        0.99682,
+        -0.07974
+      ],
+      "halfLength": 6.86676,
+      "halfWidth": 13.20716,
+      "height": 82.51458,
+      "gradient": [
+        -0.01888,
+        -0.00982
+      ],
+      "minLift": -0.25183,
+      "maxLift": 0.30041
+    },
+    {
+      "centre": [
         176124.63,
         362288.5
       ],
@@ -39,8 +77,8 @@
         -0.996815,
         0.079745
       ],
-      "halfLength": 18,
-      "halfWidth": 13.81,
+      "halfLength": 9.98,
+      "halfWidth": 13.06,
       "height": 81.243,
       "gradient": [
         0,
@@ -48,44 +86,6 @@
       ],
       "minLift": -1.95,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        176160.52,
-        362285.63
-      ],
-      "axis": [
-        0.996815,
-        -0.079745
-      ],
-      "halfLength": 12,
-      "halfWidth": 15.31,
-      "height": 82.539,
-      "gradient": [
-        -0.00027,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        176088.75,
-        362291.37
-      ],
-      "axis": [
-        -0.996815,
-        0.079745
-      ],
-      "halfLength": 12,
-      "halfWidth": 15.31,
-      "height": 82.543,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -141,7 +141,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 160000,360000,180000,380000 --run nl-8_3 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map weert-brug-45256443 --plaats weert --punt 176125,362289 --startdek L0004.45256443dc74460fadc31a955b71b2b4 --type ligger --naam \"IJzeren Rijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -155,6 +155,77 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 3,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -12.32,
+            "dwars": -9.26,
+            "dip": 0.057,
+            "sprong": 0.03,
+            "dwarsverschil": 0.042,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -19.34,
+            "dwars": 4.23,
+            "dip": 0.037,
+            "sprong": 0.03,
+            "dwarsverschil": 0.041,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -21.85,
+            "dwars": 9.07,
+            "dip": 0.033,
+            "sprong": 0.03,
+            "dwarsverschil": 0.038,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 21.87,
+            "dwars": -9.18,
+            "dip": 0.24,
+            "sprong": 0.032,
+            "dwarsverschil": 0.049,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 14.71,
+            "dwars": 4.3,
+            "dip": 0.165,
+            "sprong": 0.032,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 12.13,
+            "dwars": 9.18,
+            "dip": 0.108,
+            "sprong": 0.033,
+            "dwarsverschil": 0.051,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -216,6 +287,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "6 PDOK-vorm(en) door het dek: 2 verborgen, 4 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

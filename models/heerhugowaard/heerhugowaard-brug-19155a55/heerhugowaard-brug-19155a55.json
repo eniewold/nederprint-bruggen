@@ -35,6 +35,63 @@
   "terrainCorrections": [
     {
       "centre": [
+        118265.52613,
+        525672.4675
+      ],
+      "axis": [
+        0.06488,
+        0.99789
+      ],
+      "halfLength": 11.65944,
+      "halfWidth": 6.33063,
+      "height": 44.97827,
+      "gradient": [
+        -0.00458,
+        -0.0011
+      ],
+      "minLift": -0.11918,
+      "maxLift": 0.15652
+    },
+    {
+      "centre": [
+        118261.76345,
+        525620.2962
+      ],
+      "axis": [
+        -0.06488,
+        -0.99789
+      ],
+      "halfLength": 10.5277,
+      "halfWidth": 5.99713,
+      "height": 44.88224,
+      "gradient": [
+        -0.01551,
+        -0.00376
+      ],
+      "minLift": -0.1764,
+      "maxLift": 0.67476
+    },
+    {
+      "centre": [
+        118267.82288,
+        525615.20266
+      ],
+      "axis": [
+        -0.06488,
+        -0.99789
+      ],
+      "halfLength": 0.9529,
+      "halfWidth": 0.15359,
+      "height": 44.78553,
+      "gradient": [
+        -0.01551,
+        -0.00376
+      ],
+      "minLift": -0.16298,
+      "maxLift": 0.00498
+    },
+    {
+      "centre": [
         118263.78,
         525644.85
       ],
@@ -42,8 +99,8 @@
         0.064876,
         0.997893
       ],
-      "halfLength": 14.5,
-      "halfWidth": 6.34,
+      "halfLength": 14.19,
+      "halfWidth": 5.59,
       "height": 43.752,
       "gradient": [
         0,
@@ -51,44 +108,6 @@
       ],
       "minLift": -1.74,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        118261.68,
-        525612.43
-      ],
-      "axis": [
-        -0.064876,
-        -0.997893
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.84,
-      "height": 44.984,
-      "gradient": [
-        -0.00568,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        118265.89,
-        525677.29
-      ],
-      "axis": [
-        0.064876,
-        0.997893
-      ],
-      "halfLength": 12,
-      "halfWidth": 7.84,
-      "height": 45.052,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -154,7 +173,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,520000,120000,540000 --run nl-5_11 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map heerhugowaard-brug-19155a55 --plaats heerhugowaard --punt 118264,525645 --startdek L0004.19155a55044f49ac87d32ee085ee17de --type ligger --naam heerhugowaard-brug-19155a55",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -168,6 +187,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -14.74,
+            "dwars": -1.96,
+            "dip": 0.011,
+            "sprong": 0.032,
+            "dwarsverschil": 0.033,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -15.73,
+            "dwars": 2.11,
+            "dip": 0.01,
+            "sprong": 0.032,
+            "dwarsverschil": 0.033,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 17.58,
+            "dwars": -1.99,
+            "dip": 0.075,
+            "sprong": 0.027,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.61,
+            "dwars": 2.02,
+            "dip": 0.087,
+            "sprong": 0.027,
+            "dwarsverschil": 0.027,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -188,6 +260,6 @@
       "geen FIS-brug binnen 35 m",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

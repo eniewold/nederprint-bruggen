@@ -13,7 +13,7 @@
     0.49602
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 49.781,
+  "groundHeight": 49.773,
   "groundSamplePoints": [
     [
       -53.85,
@@ -38,41 +38,98 @@
   "terrainCorrections": [
     {
       "centre": [
-        84283.21,
-        453785.98
+        84173.91794,
+        453848.17194
       ],
       "axis": [
-        0.868311,
-        -0.49602
+        -0.86831,
+        0.49602
       ],
-      "halfLength": 12,
-      "halfWidth": 8.27,
-      "height": 49.838,
+      "halfLength": 11.17888,
+      "halfWidth": 6.53306,
+      "height": 49.64464,
       "gradient": [
-        0,
-        0
+        -0.01632,
+        0.00796
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.23424,
+      "maxLift": 0.38084
     },
     {
       "centre": [
-        84168.86,
-        453851.3
+        84177.84363,
+        453841.51229
       ],
       "axis": [
-        -0.868311,
+        -0.86831,
         0.49602
       ],
-      "halfLength": 12,
-      "halfWidth": 8.27,
-      "height": 49.81,
+      "halfLength": 0.12918,
+      "halfWidth": 0.12377,
+      "height": 49.78474,
       "gradient": [
-        -0.00235,
-        0
+        -0.01632,
+        0.00796
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.81698,
+      "maxLift": 0.95089
+    },
+    {
+      "centre": [
+        84186.03472,
+        453847.08312
+      ],
+      "axis": [
+        -0.86831,
+        0.49602
+      ],
+      "halfLength": 0.12623,
+      "halfWidth": 0.12427,
+      "height": 49.78488,
+      "gradient": [
+        -0.01632,
+        0.00796
+      ],
+      "minLift": 1.55193,
+      "maxLift": 1.68151
+    },
+    {
+      "centre": [
+        84278.21495,
+        453788.07735
+      ],
+      "axis": [
+        0.86831,
+        -0.49602
+      ],
+      "halfLength": 8.19493,
+      "halfWidth": 7.18633,
+      "height": 49.91838,
+      "gradient": [
+        0.01333,
+        -0.00664
+      ],
+      "minLift": -0.44805,
+      "maxLift": 0.78502
+    },
+    {
+      "centre": [
+        84267.23662,
+        453789.25831
+      ],
+      "axis": [
+        0.86831,
+        -0.49602
+      ],
+      "halfLength": 2.15561,
+      "halfWidth": 0.23569,
+      "height": 49.81288,
+      "gradient": [
+        0.01333,
+        -0.00664
+      ],
+      "minLift": 0.87512,
+      "maxLift": 1.11924
     }
   ],
   "generated": {
@@ -159,7 +216,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map s-gravenhage-goudse-lijn --plaats s-gravenhage --punt 84226,453819 --startdek L0004.be81988716464199b67c2752670fb8e4 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -176,16 +233,69 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -49.47,
+            "dwars": 2.69,
+            "dip": 0.008,
+            "sprong": 0.023,
+            "dwarsverschil": 0.022,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -52.05,
+            "dwars": -2.49,
+            "dip": 0.003,
+            "sprong": 0.023,
+            "dwarsverschil": 0.068,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 52.04,
+            "dwars": 1.75,
+            "dip": 0.095,
+            "sprong": 0.029,
+            "dwarsverschil": 0.039,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 49.96,
+            "dwars": -2.51,
+            "dip": 0.095,
+            "sprong": 0.029,
+            "dwarsverschil": 0.039,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
-        49.838,
-        49.781
+        49.81,
+        49.773
       ]
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

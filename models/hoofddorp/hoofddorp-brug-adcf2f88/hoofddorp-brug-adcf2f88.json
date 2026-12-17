@@ -65,6 +65,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        108926.5857,
+        478852.60435
+      ],
+      "axis": [
+        0.96689,
+        0.2552
+      ],
+      "halfLength": 14.86532,
+      "halfWidth": 11.67109,
+      "height": 45.9355,
+      "gradient": [
+        -0.01672,
+        -0.01107
+      ],
+      "minLift": -0.15123,
+      "maxLift": 0.40642
+    },
+    {
+      "centre": [
+        108831.04312,
+        478827.24579
+      ],
+      "axis": [
+        -0.96689,
+        -0.2552
+      ],
+      "halfLength": 10.23836,
+      "halfWidth": 10.89535,
+      "height": 46.22654,
+      "gradient": [
+        -0.01361,
+        -0.00855
+      ],
+      "minLift": -0.12997,
+      "maxLift": 0.20032
+    },
+    {
+      "centre": [
         108873.92,
         478840.84
       ],
@@ -72,53 +110,15 @@
         0.966889,
         0.255197
       ],
-      "halfLength": 47.46,
-      "halfWidth": 16.3,
-      "height": 44.929,
+      "halfLength": 33.84,
+      "halfWidth": 13.05,
+      "height": 44.93322762513404,
       "gradient": [
-        0,
+        -0.002474191734591388,
         0
       ],
       "minLift": -1.97,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        108810.72,
-        478824.16
-      ],
-      "axis": [
-        -0.966889,
-        -0.255197
-      ],
-      "halfLength": 12,
-      "halfWidth": 17.8,
-      "height": 46.229,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        108937.32,
-        478857.57
-      ],
-      "axis": [
-        0.966889,
-        0.255197
-      ],
-      "halfLength": 12,
-      "halfWidth": 17.8,
-      "height": 46.151,
-      "gradient": [
-        -0.00651,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -311,7 +311,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,460000,120000,480000 --run nl-5_8 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map hoofddorp-brug-adcf2f88 --plaats hoofddorp --punt 108874,478841 --startdek L0004.adcf2f88f9d3460f8f30323997defb2e --type ligger --naam Schiphollijn",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -325,12 +325,65 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -42.6,
+            "dwars": 0.74,
+            "dip": 0.12,
+            "sprong": 0.023,
+            "dwarsverschil": 0.032,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -38.85,
+            "dwars": -5.22,
+            "dip": 0.069,
+            "sprong": 0.029,
+            "dwarsverschil": 0.038,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 43.76,
+            "dwars": 1.07,
+            "dip": 0.159,
+            "sprong": 0.046,
+            "dwarsverschil": 0.064,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 47.95,
+            "dwars": -5.25,
+            "dip": 0.137,
+            "sprong": 0.03,
+            "dwarsverschil": 0.048,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.6b69fb221ebc4dae98707800c92f2289",
           "klasse": "Road",
-          "oppervlak": 63983.3,
+          "oppervlak": 6530,
           "onderDek": 0,
           "bovenDekOnderkant": 0.97,
           "actie": "verlagen"
@@ -338,16 +391,16 @@
         {
           "gmlId": "L0004.2b4a093ea2ab49369beb749803d20191",
           "klasse": "Forest",
-          "oppervlak": 12790.4,
-          "onderDek": 0.05,
+          "oppervlak": 4945.5,
+          "onderDek": 0.07,
           "bovenDekOnderkant": 0.5,
           "actie": "verlagen"
         },
         {
           "gmlId": "L0004.29151712114348aab386392192fb293b",
           "klasse": "Forest",
-          "oppervlak": 6330.6,
-          "onderDek": 0.06,
+          "oppervlak": 3493.7,
+          "onderDek": 0.11,
           "bovenDekOnderkant": 0.44,
           "actie": "verlagen"
         }
@@ -361,6 +414,6 @@
       "geen FIS-brug binnen 35 m",
       "3 PDOK-vorm(en) door het dek: 0 verborgen, 3 verlaagd"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

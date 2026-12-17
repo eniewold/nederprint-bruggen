@@ -32,41 +32,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        96498.27,
-        431909.01
+        96479.32019,
+        431946.85976
       ],
       "axis": [
-        0.455586,
-        -0.890192
+        -0.45559,
+        0.89019
       ],
-      "halfLength": 11.22,
-      "halfWidth": 9.63,
-      "height": 43.106,
+      "halfLength": 11.08816,
+      "halfWidth": 8.57161,
+      "height": 43.06752,
       "gradient": [
-        -0.00044,
+        -0.00166,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.22654,
+      "maxLift": 0.6826
     },
     {
       "centre": [
-        96477.82,
-        431948.97
+        96495.02865,
+        431915.85869
       ],
       "axis": [
-        -0.455586,
-        0.890192
+        0.45559,
+        -0.89019
       ],
-      "halfLength": 11.22,
-      "halfWidth": 9.63,
-      "height": 43.111,
+      "halfLength": 3.8129,
+      "halfWidth": 7.78308,
+      "height": 42.93184,
       "gradient": [
-        0,
-        0
+        -0.02597,
+        0.00008
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.0952,
+      "maxLift": 1.53077
+    },
+    {
+      "centre": [
+        96486.35446,
+        431916.00037
+      ],
+      "axis": [
+        0.45559,
+        -0.89019
+      ],
+      "halfLength": 0.12035,
+      "halfWidth": 0.12155,
+      "height": 43.03718,
+      "gradient": [
+        -0.02597,
+        0.00008
+      ],
+      "minLift": 1.40573,
+      "maxLift": 1.54091
+    },
+    {
+      "centre": [
+        96491.7142,
+        431920.63877
+      ],
+      "axis": [
+        0.45559,
+        -0.89019
+      ],
+      "halfLength": 0.28703,
+      "halfWidth": 6.55952,
+      "height": 43.08152,
+      "gradient": [
+        -0.02597,
+        0.00008
+      ],
+      "minLift": 0.60549,
+      "maxLift": 1.57101
     }
   ],
   "generated": {
@@ -123,7 +161,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,420000,100000,440000 --run nl-4_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-brug-d848b72f --plaats rotterdam --punt 96488,431929 --startdek L0004.d848b72f365b4d94aed0f9a00b80bc4d --type ligger --naam \"Staatslijn I\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -137,6 +175,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.96,
+            "dwars": -3.18,
+            "dip": 0.188,
+            "sprong": 0.032,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.94,
+            "dwars": 3.52,
+            "dip": 0.186,
+            "sprong": 0.032,
+            "dwarsverschil": 0.01,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.94,
+            "dwars": -3.27,
+            "dip": 0.013,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.96,
+            "dwars": 3.43,
+            "dip": 0.03,
+            "sprong": 0.025,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 22.4,
       "doorstekend": [],
       "opritHoogtes": [
@@ -147,6 +238,6 @@
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

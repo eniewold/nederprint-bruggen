@@ -32,6 +32,44 @@
   "terrainCorrections": [
     {
       "centre": [
+        256430.33597,
+        531110.9976
+      ],
+      "axis": [
+        0.69824,
+        0.71586
+      ],
+      "halfLength": 9.43133,
+      "halfWidth": 4.21092,
+      "height": 62.09854,
+      "gradient": [
+        -0.00274,
+        0
+      ],
+      "minLift": -0.17663,
+      "maxLift": 0.34528
+    },
+    {
+      "centre": [
+        256347.75621,
+        531027.00986
+      ],
+      "axis": [
+        -0.69824,
+        -0.71586
+      ],
+      "halfLength": 11.79545,
+      "halfWidth": 4.31675,
+      "height": 61.44881,
+      "gradient": [
+        -0.01536,
+        0
+      ],
+      "minLift": -0.18262,
+      "maxLift": 1.55093
+    },
+    {
+      "centre": [
         256392.31,
         531069.51
       ],
@@ -39,53 +77,15 @@
         0.698241,
         0.715863
       ],
-      "halfLength": 46.47,
-      "halfWidth": 6.73,
-      "height": 60.875,
+      "halfLength": 39.36,
+      "halfWidth": 5.98,
+      "height": 60.615506950100176,
       "gradient": [
-        0,
+        0.005002431439417005,
         0
       ],
-      "minLift": -1.11,
+      "minLift": -1.1,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        256347.3,
-        531023.35
-      ],
-      "axis": [
-        -0.698241,
-        -0.715863
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.23,
-      "height": 61.906,
-      "gradient": [
-        -0.02243,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        256437.33,
-        531115.66
-      ],
-      "axis": [
-        0.698241,
-        0.715863
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.23,
-      "height": 62.175,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -143,7 +143,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 240000,520000,260000,540000 --run nl-12_11 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map emmen-brug-281deeac --plaats emmen --punt 256392,531070 --startdek L0004.281deeacf8f94f5a89dc088af710cfcf --type ligger --naam emmen-brug-281deeac",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -157,14 +157,49 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -49.91,
+            "dwars": 2.16,
+            "dip": 0.098,
+            "sprong": 0.17,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 46.96,
+            "dwars": 2.27,
+            "dip": 0.087,
+            "sprong": 0.175,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.fb5415fbfa83401497ef7409371fa805",
           "klasse": "Forest",
-          "oppervlak": 15615.1,
+          "oppervlak": 3383.5,
           "onderDek": 0,
-          "bovenDekOnderkant": 0.11,
+          "bovenDekOnderkant": 0.1,
           "actie": "verlagen"
         }
       ],
@@ -178,6 +213,6 @@
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen",
       "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

@@ -37,41 +37,79 @@
   "terrainCorrections": [
     {
       "centre": [
-        208188.31,
-        504014.36
-      ],
-      "axis": [
-        0.78271,
-        0.622387
-      ],
-      "halfLength": 12,
-      "halfWidth": 8.79,
-      "height": 47.438,
-      "gradient": [
-        -0.00441,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        208027.6,
-        503886.56
+        208035.20034,
+        503892.9875
       ],
       "axis": [
         -0.78271,
-        -0.622387
+        -0.62239
       ],
-      "halfLength": 12,
-      "halfWidth": 8.79,
-      "height": 47.491,
+      "halfLength": 10.63367,
+      "halfWidth": 7.72074,
+      "height": 47.37596,
       "gradient": [
-        0,
+        -0.01329,
         0
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.3,
+      "maxLift": 3.02763
+    },
+    {
+      "centre": [
+        208186.58447,
+        504013.13924
+      ],
+      "axis": [
+        0.78271,
+        0.62239
+      ],
+      "halfLength": 10.02715,
+      "halfWidth": 7.82199,
+      "height": 47.23298,
+      "gradient": [
+        -0.01282,
+        0
+      ],
+      "minLift": -0.14157,
+      "maxLift": 0.20312
+    },
+    {
+      "centre": [
+        208179.79292,
+        504005.78719
+      ],
+      "axis": [
+        0.78271,
+        0.62239
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 47.35976,
+      "gradient": [
+        -0.01282,
+        0
+      ],
+      "minLift": -0.20742,
+      "maxLift": -0.08742
+    },
+    {
+      "centre": [
+        208200.36325,
+        504015.14647
+      ],
+      "axis": [
+        0.78271,
+        0.62239
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 47.07876,
+      "gradient": [
+        -0.01282,
+        0
+      ],
+      "minLift": -0.18919,
+      "maxLift": -0.06919
     }
   ],
   "generated": {
@@ -115,7 +153,7 @@
         }
       ],
       "osm": {
-        "id": "way/1532853363",
+        "id": "way/1532853365",
         "tags": {
           "axle_load": "22.5",
           "bridge": "yes",
@@ -154,7 +192,7 @@
     "type": "ligger",
     "doorvaarthoogte": 4.800000000000001,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 200000,500000,220000,520000 --run nl-10_10 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map zwolle-spoorbrug-zwolle-overijsselsche-vecht --plaats zwolle --punt 208111,503953 --startdek L0004.357f510aa8f2411c93b51aea216f1302 --type ligger --naam \"Spoorbrug Zwolle (Overijsselsche Vecht)\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -171,6 +209,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -86.44,
+            "dwars": 2.72,
+            "dip": 0.076,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -86.43,
+            "dwars": -3.51,
+            "dip": 0.081,
+            "sprong": 0.03,
+            "dwarsverschil": 0,
+            "ontbrekend": 1
+          },
+          {
+            "kant": 1,
+            "start": 86.43,
+            "dwars": 2.8,
+            "dip": 0.079,
+            "sprong": 0.029,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 86.44,
+            "dwars": -3.44,
+            "dip": 0.088,
+            "sprong": 0.171,
+            "dwarsverschil": 0.2,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 3
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [],
       "opritHoogtes": [
@@ -178,7 +269,9 @@
         47.491
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

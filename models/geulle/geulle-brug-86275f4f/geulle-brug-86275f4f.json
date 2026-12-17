@@ -32,41 +32,60 @@
   "terrainCorrections": [
     {
       "centre": [
-        180653.06,
-        325957.52
+        180651.71304,
+        325936.38368
       ],
       "axis": [
-        0.032462,
-        0.999473
+        -0.03246,
+        -0.99947
       ],
-      "halfLength": 4.53,
-      "halfWidth": 8.17,
-      "height": 106.328,
+      "halfLength": 8.20989,
+      "halfWidth": 6.73597,
+      "height": 106.324,
       "gradient": [
-        0,
-        0
+        -0.02274,
+        0.00082
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.06452,
+      "maxLift": 0.40234
     },
     {
       "centre": [
-        180652.47,
-        325939.41
+        180652.97195,
+        325956.28426
       ],
       "axis": [
-        -0.032462,
-        -0.999473
+        0.03246,
+        0.99947
       ],
-      "halfLength": 4.53,
-      "halfWidth": 8.17,
-      "height": 106.305,
+      "halfLength": 3.85403,
+      "halfWidth": 5.93007,
+      "height": 106.43518,
       "gradient": [
-        -0.00516,
-        0
+        -0.02864,
+        0.00124
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.15643,
+      "maxLift": 0.5872
+    },
+    {
+      "centre": [
+        180653.20381,
+        325962.21284
+      ],
+      "axis": [
+        0.03246,
+        0.99947
+      ],
+      "halfLength": 0.12703,
+      "halfWidth": 4.52457,
+      "height": 106.26522,
+      "gradient": [
+        -0.02864,
+        0.00124
+      ],
+      "minLift": -0.16725,
+      "maxLift": 0.10981
     }
   ],
   "generated": {
@@ -108,8 +127,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "mixed",
           "ref": "063",
-          "ref:ProRailID": "2885725.0",
-          "ref:ProRailSpoortak": "063_1BV_5.8",
+          "ref:ProRailID": "2885718.0",
+          "ref:ProRailSpoortak": "063_1AR_5.7",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -123,7 +142,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 180000,320000,200000,340000 --run nl-9_1 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map geulle-brug-86275f4f --plaats geulle --punt 180653,325948 --startdek L0004.86275f4ffa5748fdb86aa57b43665716 --type ligger --naam geulle-brug-86275f4f",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -137,6 +156,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -4.19,
+            "dwars": 1.92,
+            "dip": 0.28,
+            "sprong": 0.033,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 3
+          },
+          {
+            "kant": -1,
+            "start": -4.36,
+            "dwars": -1.89,
+            "dip": 0.04,
+            "sprong": 0.033,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 3
+          },
+          {
+            "kant": 1,
+            "start": 4.38,
+            "dwars": 1.74,
+            "dip": 0.18,
+            "sprong": 0.033,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 4.24,
+            "dwars": -2.07,
+            "dip": 0,
+            "sprong": 0.033,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": true,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 2
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 9.1,
       "doorstekend": [],
       "opritHoogtes": [
@@ -144,7 +216,9 @@
         106.281
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

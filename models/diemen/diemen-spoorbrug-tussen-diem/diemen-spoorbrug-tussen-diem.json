@@ -30,41 +30,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        127526.1,
-        483517.39
+        127547.38453,
+        483497.46858
       ],
       "axis": [
-        -0.737321,
-        0.675542
+        0.73732,
+        -0.67554
       ],
-      "halfLength": 6.24,
-      "halfWidth": 7.45,
-      "height": 44.476,
+      "halfLength": 10.93074,
+      "halfWidth": 7.01442,
+      "height": 44.3189,
       "gradient": [
-        -0.001,
-        0
+        -0.01311,
+        -0.0004
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.23179,
+      "maxLift": 0.33017
     },
     {
       "centre": [
-        127544.51,
-        483500.51
+        127525.7604,
+        483518.36634
       ],
       "axis": [
-        0.737321,
-        -0.675542
+        -0.73732,
+        0.67554
       ],
-      "halfLength": 6.24,
-      "halfWidth": 7.45,
-      "height": 44.483,
+      "halfLength": 7.75491,
+      "halfWidth": 6.42175,
+      "height": 44.42653,
       "gradient": [
-        0,
-        0
+        -0.00413,
+        0.00021
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.27318,
+      "maxLift": 0.29777
     }
   ],
   "generated": {
@@ -90,7 +90,6 @@
           "layer": "1",
           "loading_gauge": "TSI_GB",
           "maxspeed": "130",
-          "maxspeed:source": "https://www.youtube.com/watch?v=jisqqrYSGrA",
           "name": "Spoorbrug Tussen Diem",
           "operator": "ProRail",
           "passenger_lines": "2",
@@ -99,8 +98,8 @@
           "railway:maximum_current": "4000",
           "railway:track_class": "D4",
           "ref": "587a",
-          "ref:ProRailID": "2893342.0",
-          "ref:ProRailSpoortak": "587_1179V_7.6",
+          "ref:ProRailID": "2879109.0",
+          "ref:ProRailSpoortak": "587_1183V_7.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -116,7 +115,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 120000,480000,140000,500000 --run nl-6_9 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map diemen-spoorbrug-tussen-diem --plaats diemen --punt 127535,483509 --startdek L0004.b9341df1d6524121835208b8191e3ce7 --type ligger --naam \"Spoorbrug Tussen Diem\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -133,6 +132,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -5.99,
+            "dwars": -2.17,
+            "dip": 0,
+            "sprong": 0.026,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -5.76,
+            "dwars": 2.35,
+            "dip": 0.035,
+            "sprong": 0.026,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.18,
+            "dwars": -2.2,
+            "dip": 0.095,
+            "sprong": 0.029,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.04,
+            "dwars": 2.33,
+            "dip": 0.136,
+            "sprong": 0.029,
+            "dwarsverschil": 0.001,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 12.5,
       "doorstekend": [],
       "opritHoogtes": [
@@ -143,6 +195,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

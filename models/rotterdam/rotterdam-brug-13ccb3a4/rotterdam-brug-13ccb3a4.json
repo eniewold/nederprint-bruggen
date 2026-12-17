@@ -36,6 +36,139 @@
   "terrainCorrections": [
     {
       "centre": [
+        96442.55563,
+        431860.98668
+      ],
+      "axis": [
+        0.37425,
+        -0.92733
+      ],
+      "halfLength": 7.85484,
+      "halfWidth": 4.57394,
+      "height": 43.73512,
+      "gradient": [
+        -0.03306,
+        0
+      ],
+      "minLift": -0.05015,
+      "maxLift": 0.82062
+    },
+    {
+      "centre": [
+        96441.97332,
+        431868.93868
+      ],
+      "axis": [
+        0.37425,
+        -0.92733
+      ],
+      "halfLength": 0.1203,
+      "halfWidth": 0.12219,
+      "height": 43.98611,
+      "gradient": [
+        -0.03306,
+        0
+      ],
+      "minLift": 0.75659,
+      "maxLift": 0.88187
+    },
+    {
+      "centre": [
+        96443.32556,
+        431869.64337
+      ],
+      "axis": [
+        0.37425,
+        -0.92733
+      ],
+      "halfLength": 0.1252,
+      "halfWidth": 0.12329,
+      "height": 43.99099,
+      "gradient": [
+        -0.03306,
+        0
+      ],
+      "minLift": 0.79306,
+      "maxLift": 0.92543
+    },
+    {
+      "centre": [
+        96426.08221,
+        431902.87626
+      ],
+      "axis": [
+        -0.37425,
+        0.92733
+      ],
+      "halfLength": 2.94972,
+      "halfWidth": 3.77836,
+      "height": 43.79113,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": -0.61073,
+      "maxLift": 1.04824
+    },
+    {
+      "centre": [
+        96429.58672,
+        431905.3107
+      ],
+      "axis": [
+        -0.37425,
+        0.92733
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 43.75329,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 0.04983,
+      "maxLift": 0.16983
+    },
+    {
+      "centre": [
+        96429.36264,
+        431900.41981
+      ],
+      "axis": [
+        -0.37425,
+        0.92733
+      ],
+      "halfLength": 0.29155,
+      "halfWidth": 0.12359,
+      "height": 43.93136,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 0.83554,
+      "maxLift": 1.0671
+    },
+    {
+      "centre": [
+        96426.36412,
+        431897.72844
+      ],
+      "axis": [
+        -0.37425,
+        0.92733
+      ],
+      "halfLength": 0.12,
+      "halfWidth": 0.12,
+      "height": 43.9863,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 1.10695,
+      "maxLift": 1.22695
+    },
+    {
+      "centre": [
         96434.13,
         431883.3
       ],
@@ -164,7 +297,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,420000,100000,440000 --run nl-4_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map rotterdam-brug-13ccb3a4 --plaats rotterdam --punt 96434,431883 --startdek L0004.13ccb3a445e94872a6ec74fa34386394 --type ligger --naam rotterdam-brug-13ccb3a4",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -178,6 +311,41 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -16.83,
+            "dwars": -0.15,
+            "dip": 0.223,
+            "sprong": 0.38,
+            "dwarsverschil": 0.167,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 16.91,
+            "dwars": -0.24,
+            "dip": 0.266,
+            "sprong": 0.05,
+            "dwarsverschil": 0.033,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 4
+          },
+          {
+            "kant": 1,
+            "vlakken": 3
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
@@ -196,8 +364,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

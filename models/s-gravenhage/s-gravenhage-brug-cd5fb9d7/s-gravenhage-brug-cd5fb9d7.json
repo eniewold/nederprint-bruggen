@@ -13,7 +13,7 @@
     0.498228
   ],
   "groundOffsetMetres": 0,
-  "groundHeight": 43.795,
+  "groundHeight": 43.772,
   "groundSamplePoints": [
     [
       -8.02,
@@ -32,41 +32,117 @@
   "terrainCorrections": [
     {
       "centre": [
-        86177.2,
-        452688.41
+        86146.27058,
+        452706.06937
       ],
       "axis": [
-        0.867046,
-        -0.498228
+        -0.86705,
+        0.49823
       ],
-      "halfLength": 8.02,
-      "halfWidth": 7.99,
-      "height": 43.8,
+      "halfLength": 11.69918,
+      "halfWidth": 6.219,
+      "height": 43.87039,
       "gradient": [
-        -0.00067,
-        0
+        0.00954,
+        0.00002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": -0.46653,
+      "maxLift": 0.02649
     },
     {
       "centre": [
-        86149.39,
-        452704.39
+        86173.36653,
+        452697.38732
       ],
       "axis": [
-        -0.867046,
-        0.498228
+        0.86705,
+        -0.49823
       ],
-      "halfLength": 8.02,
-      "halfWidth": 7.99,
-      "height": 43.806,
+      "halfLength": 0.12713,
+      "halfWidth": 0.27577,
+      "height": 43.75697,
       "gradient": [
-        0,
-        0
+        -0.0126,
+        -0.00002
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.1471,
+      "maxLift": 0.29349
+    },
+    {
+      "centre": [
+        86176.21918,
+        452682.03887
+      ],
+      "axis": [
+        0.86705,
+        -0.49823
+      ],
+      "halfLength": 10.2304,
+      "halfWidth": 0.35996,
+      "height": 43.62966,
+      "gradient": [
+        -0.0126,
+        -0.00002
+      ],
+      "minLift": -0.15391,
+      "maxLift": 0.20241
+    },
+    {
+      "centre": [
+        86167.64928,
+        452687.40426
+      ],
+      "axis": [
+        0.86705,
+        -0.49823
+      ],
+      "halfLength": 0.12446,
+      "halfWidth": 0.129,
+      "height": 43.75699,
+      "gradient": [
+        -0.0126,
+        -0.00002
+      ],
+      "minLift": 0.21365,
+      "maxLift": 0.34808
+    },
+    {
+      "centre": [
+        86172.81855,
+        452696.93482
+      ],
+      "axis": [
+        0.86705,
+        -0.49823
+      ],
+      "halfLength": 0.13054,
+      "halfWidth": 0.94037,
+      "height": 43.76013,
+      "gradient": [
+        -0.0126,
+        -0.00002
+      ],
+      "minLift": 0.15384,
+      "maxLift": 0.29669
+    },
+    {
+      "centre": [
+        86167.3575,
+        452687.40047
+      ],
+      "axis": [
+        0.86705,
+        -0.49823
+      ],
+      "halfLength": 0.1303,
+      "halfWidth": 0.27541,
+      "height": 43.76016,
+      "gradient": [
+        -0.0126,
+        -0.00002
+      ],
+      "minLift": 0.07588,
+      "maxLift": 0.22574
     }
   ],
   "generated": {
@@ -107,8 +183,8 @@
           "railway:track_class": "D4",
           "railway:traffic_mode": "passenger",
           "ref": "107a",
-          "ref:ProRailID": "2883577.0",
-          "ref:ProRailSpoortak": "107_195V_20.1",
+          "ref:ProRailID": "2883575.0",
+          "ref:ProRailSpoortak": "107_191BV_20.0",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "source:name": "http://www.commissiemer.nl/docs/mer/p24/p2426/2426-008vervolgwerkzaamheden.pdf",
@@ -127,7 +203,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 80000,440000,100000,460000 --run nl-4_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map s-gravenhage-brug-cd5fb9d7 --plaats s-gravenhage --punt 86163,452696 --startdek L0004.cd5fb9d71ea44a36bcebd5080e1cddf4 --type ligger --naam \"Goudse lijn\"",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -144,14 +220,67 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.01,
+            "dwars": 1.85,
+            "dip": 0.106,
+            "sprong": 0.028,
+            "dwarsverschil": 0.003,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -8.01,
+            "dwars": -1.87,
+            "dip": 0.112,
+            "sprong": 0.028,
+            "dwarsverschil": 0.006,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.01,
+            "dwars": 1.87,
+            "dip": 0.006,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 8.01,
+            "dwars": -1.84,
+            "dip": 0.008,
+            "sprong": 0.023,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 5
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 16,
       "doorstekend": [],
       "opritHoogtes": [
-        43.795,
-        43.806
+        43.772,
+        43.785
       ]
     },
     "waarschuwingen": [],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }

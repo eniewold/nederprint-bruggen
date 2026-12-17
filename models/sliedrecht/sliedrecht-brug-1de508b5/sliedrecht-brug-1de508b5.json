@@ -10,7 +10,7 @@
   ],
   "xAxis": [
     -0.99088,
-    0.134748
+    0.134746
   ],
   "groundOffsetMetres": 0,
   "groundHeight": 44.934,
@@ -32,41 +32,41 @@
   "terrainCorrections": [
     {
       "centre": [
-        111377.45,
-        427475.83
-      ],
-      "axis": [
-        0.99088,
-        -0.134748
-      ],
-      "halfLength": 6.7,
-      "halfWidth": 9.13,
-      "height": 44.938,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        111350.89,
-        427479.44
+        111356.04755,
+        427478.95387
       ],
       "axis": [
         -0.99088,
-        0.134748
+        0.13475
       ],
-      "halfLength": 6.7,
-      "halfWidth": 9.13,
-      "height": 44.936,
+      "halfLength": 2.2404,
+      "halfWidth": 7.11268,
+      "height": 44.83715,
       "gradient": [
-        -0.0003,
-        0
+        -0.04,
+        -0.00209
       ],
-      "minLift": 0.05,
-      "maxLift": 4
+      "minLift": 0.61758,
+      "maxLift": 3.24082
+    },
+    {
+      "centre": [
+        111387.28743,
+        427474.55386
+      ],
+      "axis": [
+        0.99088,
+        -0.13475
+      ],
+      "halfLength": 17.07954,
+      "halfWidth": 7.34759,
+      "height": 44.32252,
+      "gradient": [
+        -0.03508,
+        -0.00096
+      ],
+      "minLift": -0.11889,
+      "maxLift": 3.13519
     }
   ],
   "generated": {
@@ -89,7 +89,7 @@
         }
       ],
       "osm": {
-        "id": "way/436769572",
+        "id": "way/436769579",
         "tags": {
           "bridge": "yes",
           "description": "Kijfhoek - Meteren Aansl.",
@@ -109,11 +109,11 @@
           "railway:etcs": "2",
           "railway:maximum_current": "500",
           "railway:track_class": "E5",
-          "railway:track_ref": "ZB",
+          "railway:track_ref": "KB",
           "railway:traffic_mode": "freight",
           "ref": "152a",
-          "ref:ProRailID": "2890772.0",
-          "ref:ProRailSpoortak": "152_4027V_6.9",
+          "ref:ProRailID": "2892253.0",
+          "ref:ProRailSpoortak": "152_4025L_6.8",
           "source": "ProRail",
           "source:date": "2014-01-03",
           "usage": "main",
@@ -126,7 +126,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,420000,120000,440000 --run nl-5_6 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map sliedrecht-brug-1de508b5 --plaats sliedrecht --punt 111364,427478 --startdek L0004.1de508b555844aa0b67c2c3fec46c684 --type ligger --naam Betuweroute",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -140,6 +140,59 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "profiel",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -6.56,
+            "dwars": 1.89,
+            "dip": 0.267,
+            "sprong": 0.035,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -6.44,
+            "dwars": -2.32,
+            "dip": 0.307,
+            "sprong": 0.035,
+            "dwarsverschil": 0.002,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.23,
+            "dwars": 1.89,
+            "dip": 0.24,
+            "sprong": 0.038,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 6.45,
+            "dwars": -2.31,
+            "dip": 0.285,
+            "sprong": 0.038,
+            "dwarsverschil": 0.005,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 13.4,
       "doorstekend": [],
       "opritHoogtes": [
@@ -150,6 +203,6 @@
     "waarschuwingen": [
       "geen landhoofd of pijler in de BGT: landhoofden aan de dekeinden aangenomen"
     ],
-    "gegenereerd": "2026-10-19"
+    "gegenereerd": "2026-12-17"
   }
 }

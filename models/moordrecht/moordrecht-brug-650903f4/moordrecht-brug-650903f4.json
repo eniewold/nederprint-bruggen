@@ -32,6 +32,25 @@
   "terrainCorrections": [
     {
       "centre": [
+        105561.37297,
+        447376.94007
+      ],
+      "axis": [
+        -0.83105,
+        -0.5562
+      ],
+      "halfLength": 11.31437,
+      "halfWidth": 4.17778,
+      "height": 43.83707,
+      "gradient": [
+        0.0048,
+        0
+      ],
+      "minLift": -0.23439,
+      "maxLift": 1.26173
+    },
+    {
+      "centre": [
         105586.93,
         447395.82
       ],
@@ -44,25 +63,6 @@
       "height": 43.809,
       "gradient": [
         0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        105559.24,
-        447377.29
-      ],
-      "axis": [
-        -0.831049,
-        -0.556199
-      ],
-      "halfLength": 8.33,
-      "halfWidth": 5.33,
-      "height": 43.808,
-      "gradient": [
-        -0.00009,
         0
       ],
       "minLift": 0.05,
@@ -121,7 +121,7 @@
     "type": "ligger",
     "doorvaarthoogte": null,
     "opties": {},
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 100000,440000,120000,460000 --run nl-5_7 --parallel 4",
+    "opdracht": "node scripts/bridges/genereer.mjs --map moordrecht-brug-650903f4 --plaats moordrecht --punt 105573,447387 --startdek L0004.650903f42499413186787dab0336c412 --type ligger --naam moordrecht-brug-650903f4",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -138,6 +138,37 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 1,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -8.11,
+            "dwars": 0.14,
+            "dip": 0.275,
+            "sprong": 0.336,
+            "dwarsverschil": 0.02,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 3.91,
+            "dwars": 0.22,
+            "dip": 0.017,
+            "sprong": 0.024,
+            "dwarsverschil": 0,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": 1,
+            "vlakken": 1
+          }
+        ]
+      },
       "oprithelling": 16.7,
       "doorstekend": [],
       "opritHoogtes": [
@@ -145,7 +176,9 @@
         43.807
       ]
     },
-    "waarschuwingen": [],
-    "gegenereerd": "2026-10-19"
+    "waarschuwingen": [
+      "spoorbrug controleren: aansluiting niet overal stabiel"
+    ],
+    "gegenereerd": "2026-12-17"
   }
 }

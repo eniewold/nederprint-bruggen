@@ -32,6 +32,177 @@
   "terrainCorrections": [
     {
       "centre": [
+        92345.10587,
+        463816.68532
+      ],
+      "axis": [
+        -0.64216,
+        -0.76657
+      ],
+      "halfLength": 1.46845,
+      "halfWidth": 0.38798,
+      "height": 48.13668,
+      "gradient": [
+        -0.04,
+        -0.02701
+      ],
+      "minLift": 0.75194,
+      "maxLift": 1.09593
+    },
+    {
+      "centre": [
+        92341.07072,
+        463814.1464
+      ],
+      "axis": [
+        -0.64216,
+        -0.76657
+      ],
+      "halfLength": 4.17714,
+      "halfWidth": 0.47488,
+      "height": 47.9947,
+      "gradient": [
+        -0.04,
+        -0.02701
+      ],
+      "minLift": 0.11308,
+      "maxLift": 0.71029
+    },
+    {
+      "centre": [
+        92354.95159,
+        463821.93245
+      ],
+      "axis": [
+        -0.64216,
+        -0.76657
+      ],
+      "halfLength": 0.12397,
+      "halfWidth": 0.12416,
+      "height": 48.43761,
+      "gradient": [
+        -0.04,
+        -0.02701
+      ],
+      "minLift": 2.90792,
+      "maxLift": 3.03865
+    },
+    {
+      "centre": [
+        92355.92537,
+        463822.17133
+      ],
+      "axis": [
+        -0.64216,
+        -0.76657
+      ],
+      "halfLength": 0.12687,
+      "halfWidth": 0.12312,
+      "height": 48.45393,
+      "gradient": [
+        -0.04,
+        -0.02701
+      ],
+      "minLift": 3.10807,
+      "maxLift": 3.22866
+    },
+    {
+      "centre": [
+        92379.61227,
+        463816.21301
+      ],
+      "axis": [
+        -0.64216,
+        -0.76657
+      ],
+      "halfLength": 0.14098,
+      "halfWidth": 0.80929,
+      "height": 48.2858,
+      "gradient": [
+        -0.04,
+        -0.02701
+      ],
+      "minLift": 4.28353,
+      "maxLift": 4.43258
+    },
+    {
+      "centre": [
+        92377.31172,
+        463818.69178
+      ],
+      "axis": [
+        -0.64216,
+        -0.76657
+      ],
+      "halfLength": 0.61381,
+      "halfWidth": 2.80107,
+      "height": 48.39335,
+      "gradient": [
+        -0.04,
+        -0.02701
+      ],
+      "minLift": 4.56406,
+      "maxLift": 4.84424
+    },
+    {
+      "centre": [
+        92373.80724,
+        463820.3774
+      ],
+      "axis": [
+        -0.64216,
+        -0.76657
+      ],
+      "halfLength": 0.13113,
+      "halfWidth": 0.12056,
+      "height": 48.45683,
+      "gradient": [
+        -0.04,
+        -0.02701
+      ],
+      "minLift": 4.70445,
+      "maxLift": 4.82856
+    },
+    {
+      "centre": [
+        92377.28381,
+        463819.36591
+      ],
+      "axis": [
+        -0.64216,
+        -0.76657
+      ],
+      "halfLength": 0.12166,
+      "halfWidth": 0.12458,
+      "height": 48.42557,
+      "gradient": [
+        -0.04,
+        -0.02701
+      ],
+      "minLift": 4.52019,
+      "maxLift": 4.64569
+    },
+    {
+      "centre": [
+        92374.83357,
+        463847.79319
+      ],
+      "axis": [
+        0.64216,
+        0.76657
+      ],
+      "halfLength": 7.7526,
+      "halfWidth": 4.56995,
+      "height": 48.1662,
+      "gradient": [
+        -0.04,
+        0
+      ],
+      "minLift": 0.19829,
+      "maxLift": 1.72382
+    },
+    {
+      "centre": [
         92373.45,
         463829.63
       ],
@@ -39,8 +210,8 @@
         -0.642157,
         -0.766573
       ],
-      "halfLength": 20.87,
-      "halfWidth": 15.04,
+      "halfLength": 5.39,
+      "halfWidth": 13.79,
       "height": 47.121,
       "gradient": [
         0,
@@ -48,44 +219,6 @@
       ],
       "minLift": -1.32,
       "maxLift": -0.01
-    },
-    {
-      "centre": [
-        92398.41,
-        463859.43
-      ],
-      "axis": [
-        0.642157,
-        0.766573
-      ],
-      "halfLength": 12,
-      "halfWidth": 16.54,
-      "height": 48.421,
-      "gradient": [
-        0,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
-    },
-    {
-      "centre": [
-        92348.49,
-        463799.83
-      ],
-      "axis": [
-        -0.642157,
-        -0.766573
-      ],
-      "halfLength": 12,
-      "halfWidth": 16.54,
-      "height": 48.373,
-      "gradient": [
-        -0.00398,
-        0
-      ],
-      "minLift": 0.05,
-      "maxLift": 4
     }
   ],
   "generated": {
@@ -150,7 +283,7 @@
       "naam": "Morsviaduct",
       "straal": 40
     },
-    "opdracht": "node scripts/bridges/genereer.mjs --bbox 90100,459364,95921,466645 --run leiden-2026-10-20 --overschrijf 1 --parallel 5",
+    "opdracht": "node scripts/bridges/genereer.mjs --map leiden-morsviaduct --plaats leiden --punt 92373,463830 --startdek L0004.f03a56305d054c1d93de445678b54a0e --type ligger --naam Morsviaduct",
     "parameters": {
       "dekverhoging": 0.3,
       "dekdikte": 1,
@@ -164,12 +297,65 @@
         0
       ],
       "spoorhoogteBron": "prorail-pvs",
+      "spoorprofiel": {
+        "status": "controle",
+        "sporen": 2,
+        "aansluitingen": [
+          {
+            "kant": -1,
+            "start": -16.61,
+            "dwars": 10.65,
+            "dip": 1.43,
+            "sprong": 4.568,
+            "dwarsverschil": 4.292,
+            "ontbrekend": 0
+          },
+          {
+            "kant": -1,
+            "start": -9.07,
+            "dwars": -10.53,
+            "dip": 0.368,
+            "sprong": 0.075,
+            "dwarsverschil": 0.11,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 5.46,
+            "dwars": 10.57,
+            "dip": 2.01,
+            "sprong": 1.777,
+            "dwarsverschil": 1.094,
+            "ontbrekend": 0
+          },
+          {
+            "kant": 1,
+            "start": 19.78,
+            "dwars": -10.64,
+            "dip": 1.738,
+            "sprong": 1.758,
+            "dwarsverschil": 1.987,
+            "ontbrekend": 0
+          }
+        ],
+        "dekGevormd": false,
+        "terrein": [
+          {
+            "kant": -1,
+            "vlakken": 1
+          },
+          {
+            "kant": 1,
+            "vlakken": 8
+          }
+        ]
+      },
       "oprithelling": 24,
       "doorstekend": [
         {
           "gmlId": "L0004.f724dcf1fd6343f0acdd3466ca24cba4",
           "klasse": "Road",
-          "oppervlak": 19499.5,
+          "oppervlak": 10876.7,
           "onderDek": 0,
           "bovenDekOnderkant": 0.32,
           "actie": "verlagen"
@@ -182,8 +368,9 @@
     },
     "waarschuwingen": [
       "geen FIS-brug binnen 35 m",
-      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd"
+      "1 PDOK-vorm(en) door het dek: 0 verborgen, 1 verlaagd",
+      "spoorbrug controleren: aansluiting niet overal stabiel"
     ],
-    "gegenereerd": "2026-10-20"
+    "gegenereerd": "2026-12-17"
   }
 }
